@@ -398,6 +398,52 @@ function encodeHuntingVideos() {
   writeFileSync(stamp, '2\n');
 }
 
+/**
+ * Owner-edited 1080×1080 films for /la-calerilla/ (music track kept, played on demand).
+ * 720×720 is enough for a ~30rem column on retina; poster = still at `poster` seconds.
+ */
+const calerillaFilms = [
+  { id: 'calerilla-dia-de-ojeo', poster: 17 },
+  { id: 'calerilla-campo-y-mesa', poster: 17 },
+];
+
+function encodeCalerillaFilms() {
+  if (!ffmpeg) {
+    console.warn('ffmpeg-static not found; skipping calerilla films');
+    return;
+  }
+  const outDir = join(root, 'public', 'videos', 'opt');
+  mkdirSyncSafe(outDir);
+  for (const film of calerillaFilms) {
+    const source = join(root, 'media-src', 'videos', `${film.id}.mp4`);
+    if (!existsSync(source)) {
+      console.warn(`skip calerilla film ${film.id}: source missing`);
+      continue;
+    }
+    const video = join(outDir, `${film.id}.mp4`);
+    const poster = join(root, 'public', 'images', `${film.id}-poster.jpg`);
+    if (!isFresh(video, [source])) {
+      console.log(`calerilla film ${film.id} 720`);
+      runFfmpeg([
+        '-y',
+        '-i', source,
+        '-vf', 'scale=720:720,setsar=1',
+        '-c:v', 'libx264',
+        '-pix_fmt', 'yuv420p',
+        '-crf', '24',
+        '-preset', 'medium',
+        '-c:a', 'aac',
+        '-b:a', '128k',
+        '-movflags', '+faststart',
+        video,
+      ]);
+    }
+    if (!isFresh(poster, [source])) {
+      runFfmpeg(['-y', '-ss', String(film.poster), '-i', source, '-frames:v', '1', '-vf', 'scale=720:720', '-q:v', '3', '-update', '1', poster]);
+    }
+  }
+}
+
 function encodeHomeHeroLoop() {
   if (!ffmpeg) {
     console.warn('ffmpeg-static not found; skipping home hero loop');
@@ -476,6 +522,7 @@ const imagesOnly = process.argv.includes('--images-only');
 if (!imagesOnly) {
   encodeHuntingVideos();
   encodeHomeHeroLoop();
+  encodeCalerillaFilms();
 }
 if (!huntingOnly) {
   await optimizeImages();

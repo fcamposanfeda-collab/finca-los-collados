@@ -1,0 +1,134 @@
+---
+interface Film {
+  src: string;
+  poster: string;
+  title: string;
+  caption: string;
+  aria: string;
+}
+
+interface Props {
+  title: string;
+  text: string;
+  soundNote: string;
+  films: Film[];
+}
+
+const { title, text, soundNote, films } = Astro.props;
+---
+
+<section class="section hunting-films" aria-labelledby="hunting-films-title">
+  <div class="container hunting-films__inner">
+    <header class="hunting-films__header">
+      <h2 id="hunting-films-title" class="section__title">{title}</h2>
+      <p class="hunting-films__lead">{text}</p>
+    </header>
+    <div class="hunting-films__grid">
+      {
+        films.map((film) => (
+          <figure class="hunting-films__item">
+            <video
+              class="hunting-films__video"
+              controls
+              playsinline
+              preload="none"
+              poster={film.poster}
+              aria-label={film.aria}
+              width="720"
+              height="720"
+            >
+              <source src={film.src} type="video/mp4" />
+            </video>
+            <figcaption class="hunting-films__caption">
+              <span class="hunting-films__name">{film.title}</span>
+              <span class="hunting-films__text">{film.caption}</span>
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+    <p class="hunting-films__note">{soundNote}</p>
+  </div>
+</section>
+
+<script>
+  // Only one film plays at a time.
+  const films = document.querySelectorAll<HTMLVideoElement>('.hunting-films__video');
+  films.forEach((video) => {
+    video.addEventListener('play', () => {
+      films.forEach((other) => {
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
+  });
+</script>
+
+<style>
+  .hunting-films__inner {
+    max-width: 68rem;
+  }
+
+  .hunting-films__header {
+    max-width: var(--measure);
+    margin: 0 0 2rem;
+  }
+
+  .hunting-films__lead {
+    margin: 0;
+    color: var(--color-muted);
+  }
+
+  .hunting-films__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  @media (min-width: 768px) {
+    .hunting-films__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.5rem;
+    }
+  }
+
+  .hunting-films__item {
+    margin: 0;
+  }
+
+  .hunting-films__video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    background: var(--color-footer-bg);
+    border-radius: var(--radius);
+  }
+
+  .hunting-films__caption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: 0.9rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--color-accent);
+  }
+
+  .hunting-films__name {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    color: var(--color-text);
+  }
+
+  .hunting-films__text {
+    font-size: 0.9375rem;
+    color: var(--color-muted);
+  }
+
+  .hunting-films__note {
+    margin: 1.5rem 0 0;
+    font-size: 0.8125rem;
+    letter-spacing: 0.02em;
+    color: var(--color-muted);
+  }
+</style>

@@ -71,8 +71,27 @@
     "title": "Solicitar dossier",
     "intro": "Fechas preferidas, número de tiradores y si desea Bungalow Suite o mesa. Las fechas de temporada se solicitan con antelación."
   },
-  "jornada": {
-    "loopName": "La Calerilla · ojeo de perdiz roja",
-    "loopDescription": "Bucle de una jornada de ojeo en La Calerilla: encinas, ojeadores y bandos de perdiz roja."
+  "films": {
+    "title": "Una jornada en La Calerilla",
+    "text": "Del recibimiento en la finca al último bando de perdiz roja y la mesa al aire libre, en dos vídeos.",
+    "soundNote": "Con música: activa el sonido al reproducir.",
+    "items": [
+      {
+        "id": "calerilla-dia-de-ojeo",
+        "title": "El ojeo",
+        "caption": "Recibimiento, puestos y perdiz roja.",
+        "aria": "Vídeo del recibimiento y el ojeo de perdiz roja en La Calerilla",
+        "description": "Recibimiento en la finca, salida al campo, puestos y bandos de perdiz roja en La Calerilla.",
+        "duration": "PT30S"
+      },
+      {
+        "id": "calerilla-campo-y-mesa",
+        "title": "Campo y mesa",
+        "caption": "La jornada en el campo y el almuerzo en la finca.",
+        "aria": "Vídeo de la jornada de caza y el almuerzo en la finca",
+        "description": "Jornada de caza de perdiz roja en el campo y almuerzo al aire libre en Finca Los Collados.",
+        "duration": "PT37S"
+      }
+    ]
   }
 }

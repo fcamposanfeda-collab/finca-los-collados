@@ -11,7 +11,7 @@ import {
   visibleFaqItems,
 } from './hunting';
 import { images } from './images';
-import { getHuntingHeroLoop, getHuntingJornada } from './media';
+import { getCalerillaFilm, getHuntingJornada, type CalerillaFilmId } from './media';
 import { absoluteUrl, localeMeta, msg, pagePathname, type Locale, type PageKey } from '../i18n';
 import { withBase } from '../utils/paths';
 
@@ -311,22 +311,24 @@ export function huntingVideoJsonLd(locale: Locale, pageKey: PageKey): JsonLd[] {
   const items: JsonLd[] = [];
 
   if (pageKey === 'la-calerilla') {
-    const loopCopy = (msg(locale)['la-calerilla'] as {
-      jornada?: { loopName: string; loopDescription: string };
-    }).jornada;
-    const loop = getHuntingHeroLoop();
-    if (loopCopy && loop.desktop) {
+    const filmsCopy = (msg(locale)['la-calerilla'] as {
+      films?: {
+        items: { id: CalerillaFilmId; title: string; description: string; duration: string }[];
+      };
+    }).films;
+    for (const film of filmsCopy?.items ?? []) {
+      const media = getCalerillaFilm(film.id);
+      if (!media.src) continue;
       items.push({
         '@context': 'https://schema.org',
         '@type': 'VideoObject',
-        name: loopCopy.loopName,
-        description: loopCopy.loopDescription,
-        thumbnailUrl: absoluteAsset(images.hero.laCalerillaLoop),
-        uploadDate: hunting.videoPublished,
-        duration: hunting.loopDuration,
-        contentUrl: absoluteAsset(loop.desktop),
+        name: film.title,
+        description: film.description,
+        thumbnailUrl: absoluteAsset(media.poster),
+        uploadDate: hunting.filmsPublished,
+        duration: film.duration,
+        contentUrl: absoluteAsset(media.src),
         inLanguage: localeMeta[locale].bcp47,
-        creditText: credit,
       });
     }
   }

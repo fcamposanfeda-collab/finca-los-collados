@@ -92,3 +92,13 @@ export function getHuntingJornada(): { src?: string } {
     src: existsSync(srcPath) ? withBase('/videos/opt/calerilla-jornada.mp4') : undefined,
   };
 }
+
+export type CalerillaFilmId = 'calerilla-dia-de-ojeo' | 'calerilla-campo-y-mesa';
+
+export function getCalerillaFilm(id: CalerillaFilmId): { src?: string; poster: string } {
+  const srcPath = join(root, 'public', 'videos', 'opt', `${id}.mp4`);
+  return {
+    src: existsSync(srcPath) ? withBase(`/videos/opt/${id}.mp4`) : undefined,
+    poster: withBase(`/images/${id}-poster.jpg`),
+  };
+}
