@@ -71,8 +71,27 @@
     "title": "Request a dossier",
     "intro": "Preferred dates, number of guns and whether you want a Bungalow Suite or dining. In-season dates should be requested early."
   },
-  "jornada": {
-    "loopName": "La Calerilla · driven red-legged partridge",
-    "loopDescription": "A loop of a driven day at La Calerilla: holm oaks, beaters and coveys of red-legged partridge."
+  "films": {
+    "title": "A day at La Calerilla",
+    "text": "From arrival at the estate to the last covey of red-legged partridge and lunch outdoors, in two films.",
+    "soundNote": "With music: turn the sound on when you play.",
+    "items": [
+      {
+        "id": "calerilla-dia-de-ojeo",
+        "title": "The driven day",
+        "caption": "Arrival, butts and red-legged partridge.",
+        "aria": "Film of the arrival and the driven partridge day at La Calerilla",
+        "description": "Arrival at the estate, heading out to the field, butts and coveys of red-legged partridge at La Calerilla.",
+        "duration": "PT30S"
+      },
+      {
+        "id": "calerilla-campo-y-mesa",
+        "title": "Field and table",
+        "caption": "A day in the field and lunch at the estate.",
+        "aria": "Film of the shooting day and lunch at the estate",
+        "description": "A red-legged partridge shooting day in the field and lunch outdoors at Finca Los Collados.",
+        "duration": "PT37S"
+      }
+    ]
   }
 }

@@ -1,10 +1,10 @@
 ---
 import ContentPage from '../components/ui/ContentPage.astro';
 import ImageCarousel from '../components/ui/ImageCarousel.astro';
-import HuntingLoop from '../components/sections/HuntingLoop.astro';
+import HuntingFilms from '../components/sections/HuntingFilms.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
-import { getHuntingHeroLoop } from '../data/media';
+import { getCalerillaFilm, type CalerillaFilmId } from '../data/media';
 import ContactForm from '../components/forms/ContactForm.astro';
 import TrustBlock from '../components/conversion/TrustBlock.astro';
 import { buildPageWhatsAppUrl } from '../data/booking';
@@ -17,7 +17,6 @@ import { useI18n, type PageKey } from '../i18n';
 
 const { locale, copy, t, href, meta: localeMeta } = useI18n(Astro);
 const meta = getPageMeta('la-calerilla', locale);
-const heroLoop = getHuntingHeroLoop();
 const page = copy['la-calerilla'] as {
   hero: { eyebrow: string; title: string; subtitle: string };
   intro: string;
@@ -36,8 +35,17 @@ const page = copy['la-calerilla'] as {
   galleryTitle: string;
   cta: { title: string; text: string; buttonLabel: string };
   form: { title: string; intro: string };
-  jornada: { loopName: string; loopDescription: string };
+  films: {
+    title: string;
+    text: string;
+    soundNote: string;
+    items: { id: CalerillaFilmId; title: string; caption: string; aria: string }[];
+  };
 };
+const films = page.films.items.flatMap((item) => {
+  const media = getCalerillaFilm(item.id);
+  return media.src ? [{ ...item, src: media.src, poster: media.poster }] : [];
+});
 const seasonTitle = page.seasonTitle.replace('{season}', hunting.seasonLabel);
 const seasonBody = page.seasonBody
   .replace('{start}', formatHuntingDay(hunting.general.start, localeMeta.bcp47))
@@ -89,13 +97,12 @@ const slides = images.laCalerilla.gallery.map((src, index) => ({
     </div>
   </section>
   {
-    heroLoop.desktop && (
-      <HuntingLoop
-        src={heroLoop.desktop}
-        poster={images.hero.laCalerillaLoop}
-        title={page.jornada.loopName}
-        text={page.jornada.loopDescription}
-        credit={t('conversion.videoCredit')}
+    films.length > 0 && (
+      <HuntingFilms
+        title={page.films.title}
+        text={page.films.text}
+        soundNote={page.films.soundNote}
+        films={films}
       />
     )
   }

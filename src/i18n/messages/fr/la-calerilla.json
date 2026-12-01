@@ -71,8 +71,27 @@
     "title": "Demander un dossier",
     "intro": "Dates souhaitées, nombre de fusils et si vous souhaitez une Bungalow Suite ou la table. Les dates de saison se demandent tôt."
   },
-  "jornada": {
-    "loopName": "La Calerilla · battue de perdreaux rouges",
-    "loopDescription": "Boucle d’une battue à La Calerilla : chênes verts, rabatteurs et compagnies de perdrix rouge."
+  "films": {
+    "title": "Une journée à La Calerilla",
+    "text": "De l'accueil au domaine jusqu'à la dernière compagnie de perdrix rouges et au déjeuner en plein air, en deux vidéos.",
+    "soundNote": "Avec musique : activez le son à la lecture.",
+    "items": [
+      {
+        "id": "calerilla-dia-de-ojeo",
+        "title": "La battue",
+        "caption": "Accueil, postes et perdrix rouge.",
+        "aria": "Vidéo de l'accueil et de la battue de perdrix rouge à La Calerilla",
+        "description": "Accueil au domaine, départ sur le terrain, postes et compagnies de perdrix rouges à La Calerilla.",
+        "duration": "PT30S"
+      },
+      {
+        "id": "calerilla-campo-y-mesa",
+        "title": "Terrain et table",
+        "caption": "La journée sur le terrain et le déjeuner au domaine.",
+        "aria": "Vidéo de la journée de chasse et du déjeuner au domaine",
+        "description": "Journée de chasse à la perdrix rouge sur le terrain et déjeuner en plein air à Finca Los Collados.",
+        "duration": "PT37S"
+      }
+    ]
   }
 }
