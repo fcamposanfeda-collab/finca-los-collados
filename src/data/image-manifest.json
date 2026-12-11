@@ -2370,9 +2370,9 @@
     ]
   },
   "/images/gastronomia-milhojas.jpg": {
-    "width": 1454,
-    "height": 1800,
-    "fallback": "/images/opt/gastronomia-milhojas/1100.jpg",
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-milhojas/1080.jpg",
     "avif": [
       {
         "w": 480,
@@ -2381,10 +2381,6 @@
       {
         "w": 768,
         "src": "/images/opt/gastronomia-milhojas/768.avif"
-      },
-      {
-        "w": 1100,
-        "src": "/images/opt/gastronomia-milhojas/1100.avif"
       }
     ],
     "webp": [
@@ -2395,17 +2391,188 @@
       {
         "w": 768,
         "src": "/images/opt/gastronomia-milhojas/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-migas.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-migas/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-migas/480.avif"
       },
       {
-        "w": 1100,
-        "src": "/images/opt/gastronomia-milhojas/1100.webp"
+        "w": 768,
+        "src": "/images/opt/gastronomia-migas/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-migas/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-migas/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-galeria-01.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-galeria-01/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-01/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-01/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-01/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-01/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-galeria-03.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-galeria-03/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-03/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-03/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-03/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-03/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-galeria-04.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-galeria-04/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-04/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-04/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-04/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-04/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-galeria-06.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-galeria-06/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-06/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-06/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-06/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-06/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-galeria-07.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-galeria-07/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-07/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-07/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-07/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-07/768.webp"
+      }
+    ]
+  },
+  "/images/gastronomia-galeria-10.jpg": {
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-galeria-10/1080.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-10/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-10/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/gastronomia-galeria-10/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/gastronomia-galeria-10/768.webp"
       }
     ]
   },
   "/images/gastronomia-perdiz.jpg": {
-    "width": 1430,
-    "height": 1800,
-    "fallback": "/images/opt/gastronomia-perdiz/1100.jpg",
+    "width": 1080,
+    "height": 1350,
+    "fallback": "/images/opt/gastronomia-perdiz/1080.jpg",
     "avif": [
       {
         "w": 480,
@@ -2414,10 +2581,6 @@
       {
         "w": 768,
         "src": "/images/opt/gastronomia-perdiz/768.avif"
-      },
-      {
-        "w": 1100,
-        "src": "/images/opt/gastronomia-perdiz/1100.avif"
       }
     ],
     "webp": [
@@ -2428,10 +2591,6 @@
       {
         "w": 768,
         "src": "/images/opt/gastronomia-perdiz/768.webp"
-      },
-      {
-        "w": 1100,
-        "src": "/images/opt/gastronomia-perdiz/1100.webp"
       }
     ]
   }

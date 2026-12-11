@@ -6,7 +6,12 @@
   "barDossier": "Dossier",
   "barWhatsapp": "WhatsApp",
   "barCall": "Appeler",
-  "directPerk": {"label": "Remise pour réservation directe.", "whatsapp": "Réservez par WhatsApp", "or": " ou par ", "phone": "téléphone"},
+  "directPerk": {
+    "label": "Remise pour réservation directe.",
+    "whatsapp": "Réservez par WhatsApp",
+    "or": " ou par ",
+    "phone": "téléphone"
+  },
   "playVideo": "Lire la vidéo",
   "pauseVideo": "Mettre la vidéo en pause",
   "videoCredit": "Vidéo : Certeros Ballesteros · Huntser",
@@ -14,19 +19,71 @@
   "breadcrumbHome": "Accueil",
   "relatedTitle": "Vous aimerez aussi",
   "related": {
-    "alojamiento": ["packs", "gastronomia", "la-calerilla"],
-    "la-calerilla": ["caza-ojeo-perdiz", "caza-estancia", "alojamiento"],
-    "caza-ojeo-perdiz": ["caza-en-mano", "caza-estancia", "alojamiento"],
-    "caza-en-mano": ["caza-ojeo-perdiz", "caza-estancia", "alojamiento"],
-    "caza-estancia": ["caza-ojeo-perdiz", "alojamiento", "gastronomia"],
-    "caza-como-llegar": ["la-calerilla", "entorno", "alojamiento"],
-    "eventos": ["empresas", "la-finca", "gastronomia"],
-    "empresas": ["eventos", "alojamiento", "la-calerilla"],
-    "packs": ["alojamiento", "gastronomia", "la-calerilla"],
-    "la-finca": ["alojamiento", "eventos", "la-calerilla"],
-    "gastronomia": ["packs", "alojamiento", "la-calerilla"],
-    "experiencias": ["entorno", "packs", "alojamiento"],
-    "entorno": ["experiencias", "la-calerilla", "alojamiento"]
+    "alojamiento": [
+      "packs",
+      "gastronomia",
+      "la-calerilla"
+    ],
+    "la-calerilla": [
+      "caza-ojeo-perdiz",
+      "caza-estancia",
+      "alojamiento"
+    ],
+    "caza-ojeo-perdiz": [
+      "caza-en-mano",
+      "caza-estancia",
+      "alojamiento"
+    ],
+    "caza-en-mano": [
+      "caza-ojeo-perdiz",
+      "caza-estancia",
+      "alojamiento"
+    ],
+    "caza-estancia": [
+      "caza-ojeo-perdiz",
+      "alojamiento",
+      "gastronomia"
+    ],
+    "caza-como-llegar": [
+      "la-calerilla",
+      "entorno",
+      "alojamiento"
+    ],
+    "eventos": [
+      "empresas",
+      "la-finca",
+      "gastronomia"
+    ],
+    "empresas": [
+      "eventos",
+      "alojamiento",
+      "la-calerilla"
+    ],
+    "packs": [
+      "alojamiento",
+      "gastronomia",
+      "la-calerilla"
+    ],
+    "la-finca": [
+      "alojamiento",
+      "eventos",
+      "la-calerilla"
+    ],
+    "gastronomia": [
+      "packs",
+      "alojamiento",
+      "la-calerilla"
+    ],
+    "experiencias": [
+      "entorno",
+      "packs",
+      "alojamiento"
+    ],
+    "entorno": [
+      "experiencias",
+      "la-calerilla",
+      "alojamiento"
+    ]
   },
   "updatedOn": "Mis à jour le {date}",
   "whatsappMessages": {
@@ -55,7 +112,12 @@
     "rating": "9,7 / 10 · 105 avis sur Booking.com.",
     "ratingLink": "Voir la fiche Booking.com",
     "includesTitle": "Le séjour comprend",
-    "includes": ["Petit-déjeuner", "Piscine", "Wi-Fi gratuit", "Animaux acceptés"],
+    "includes": [
+      "Petit-déjeuner",
+      "Piscine",
+      "Wi-Fi gratuit",
+      "Animaux acceptés"
+    ],
     "cancelTitle": "Annulation",
     "cancelText": "Les séjours en bungalow suivent l’annulation Booking.com (gratuite sur les tarifs qui l’indiquent ; le délai précis figure sur votre confirmation).",
     "cancelLink": "Conditions de réservation",
@@ -68,5 +130,6 @@
       "Booking 9,7/10",
       "Chiens bienvenus"
     ]
-  }
+  },
+  "barReserveDirect": "Réserver en direct"
 }

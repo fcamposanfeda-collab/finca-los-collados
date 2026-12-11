@@ -5,6 +5,7 @@ import HuntingFilms from '../components/sections/HuntingFilms.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
 import { getCalerillaFilm, type CalerillaFilmId } from '../data/media';
+import HuntingQuickRequest from '../components/forms/HuntingQuickRequest.astro';
 import ContactForm from '../components/forms/ContactForm.astro';
 import TrustBlock from '../components/conversion/TrustBlock.astro';
 import { buildPageWhatsAppUrl } from '../data/booking';
@@ -96,6 +97,7 @@ const slides = images.laCalerilla.gallery.map((src, index) => ({
       <p class="page-content__lead">{page.intro}</p>
     </div>
   </section>
+  <HuntingQuickRequest source="quick-la-calerilla" />
   {
     films.length > 0 && (
       <HuntingFilms

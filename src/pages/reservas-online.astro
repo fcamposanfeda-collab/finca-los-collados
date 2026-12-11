@@ -3,12 +3,11 @@ import ContentPage from '../components/ui/ContentPage.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { isWidgetConfigured, buildWhatsAppUrl } from '../data/booking';
 import { images } from '../data/images';
-import BookingSearch from '../components/booking/BookingSearch.astro';
+import StaySearch from '../components/booking/StaySearch.astro';
 import BookingWidget from '../components/booking/BookingWidget.astro';
 import BookingAlternatives from '../components/booking/BookingAlternatives.astro';
 import BookingSyncInfo from '../components/booking/BookingSyncInfo.astro';
 import ContactForm from '../components/forms/ContactForm.astro';
-import DirectPerk from '../components/conversion/DirectPerk.astro';
 import { useI18n } from '../i18n';
 
 const { locale, copy } = useI18n(Astro);
@@ -18,6 +17,7 @@ const page = copy.booking.page as {
   heroSubtitle: string;
   heroEyebrow: string;
 };
+const stay = (copy.booking as { stay: { label: string } }).stay;
 const cta = copy.booking.cta as { title: string; text: string; button: string };
 const form = copy.booking.form as { title: string; intro: string };
 ---
@@ -35,8 +35,11 @@ const form = copy.booking.form as { title: string; intro: string };
   ctaButtonLabel={cta.button}
   ctaButtonHref={buildWhatsAppUrl({}, locale)}
 >
-  <div class="container reserve-perk"><DirectPerk source="reservas-perk" /></div>
-  <BookingSearch />
+  <section class="reserve-search" aria-label={stay.label}>
+    <div class="container">
+      <StaySearch variant="light" source="reservas" id="reservar" />
+    </div>
+  </section>
   {isWidgetConfigured() && <BookingWidget />}
   <BookingAlternatives />
   <BookingSyncInfo />
@@ -52,7 +55,13 @@ const form = copy.booking.form as { title: string; intro: string };
 </ContentPage>
 
 <style>
-  .reserve-perk {
-    padding-top: 1.5rem;
+  .reserve-search {
+    padding-block: 2rem 1rem;
+  }
+
+  .reserve-search :global(.stay-search) {
+    padding: 1.25rem;
+    background: var(--color-bg-alt);
+    border-radius: var(--radius);
   }
 </style>

@@ -54,5 +54,16 @@
     "title": "Direct booking engine",
     "pending": "Direct booking coming soon.",
     "pendingText": "Please use the date search above, Booking.com, WhatsApp or the telephone. Once we connect the calendar synced with Booking.com, the engine will appear here automatically."
+  },
+  "stay": {
+    "label": "Plan your stay",
+    "checkIn": "Arrival",
+    "checkOut": "Departure",
+    "adults": "Adults",
+    "submit": "Book direct",
+    "perk": "Direct booking discount: we confirm availability and the final price on WhatsApp.",
+    "bookingLink": "See rates on Booking.com",
+    "dateError": "Departure must be after arrival.",
+    "directRequest": "Hello, I would like to book directly with the estate (direct booking discount)."
   }
 }

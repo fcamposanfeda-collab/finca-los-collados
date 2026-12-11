@@ -77,6 +77,13 @@ const imageFiles = [
   'gastronomia-albondigas.jpg',
   'gastronomia-mesa-vino.jpg',
   'gastronomia-milhojas.jpg',
+  'gastronomia-migas.jpg',
+  'gastronomia-galeria-01.jpg',
+  'gastronomia-galeria-03.jpg',
+  'gastronomia-galeria-04.jpg',
+  'gastronomia-galeria-06.jpg',
+  'gastronomia-galeria-07.jpg',
+  'gastronomia-galeria-10.jpg',
   'gastronomia-perdiz.jpg',
 ];
 

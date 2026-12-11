@@ -189,7 +189,7 @@
     },
     {
       "q": "¿Cuántas personas puede alojar un equipo?",
-      "a": "Hasta 16 adultos en 8 bungalows. Los espacios de la finca admiten grupos mayores para la actividad diurna. TODO_DATO: aforo exacto de salas y exteriores."
+      "a": "Hasta 16 adultos en 8 bungalows. Los espacios de la finca admiten grupos mayores para la actividad diurna. El aforo de salas y exteriores se confirma al pedir presupuesto."
     },
     {
       "q": "¿Se pueden hacer rodajes y sesiones foto?",
@@ -215,7 +215,7 @@
     },
     {
       "q": "¿Los precios de los packs están publicados?",
-      "a": "TODO_DATO: precios o ‘desde’. Mientras tanto, el precio es a consultar."
+      "a": "El precio se confirma al pedir fechas, según temporada, número de personas y servicios."
     },
     {
       "q": "¿Son pet friendly?",

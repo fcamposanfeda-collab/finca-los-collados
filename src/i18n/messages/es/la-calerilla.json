@@ -58,7 +58,7 @@
   "seasonBody": "Temporada general de caza: del {start} al {end}.",
   "seasonItems": [
     "Reclamo de macho: del 10 de enero al 20 de febrero de 2027 por debajo de 800 m, o del 23 de enero al 5 de marzo de 2027 en el resto de tramos de la orden de vedas.",
-    "TODO_DATO: qué tramo de altitud corresponde a Villamanrique.",
+    "Las fechas exactas de reclamo en Villamanrique se confirman al solicitar la jornada.",
     "Contacto caza: info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
   "galleryTitle": "La Calerilla",
@@ -93,5 +93,20 @@
         "duration": "PT37S"
       }
     ]
+  },
+  "quick": {
+    "title": "Solicitud rápida",
+    "intro": "Tres datos y le respondemos por WhatsApp con disponibilidad y dossier. El precio se confirma al pedir fechas.",
+    "date": "Fecha preferida",
+    "pegs": "Puestos",
+    "lodging": "¿Con alojamiento?",
+    "yes": "Sí, en la finca",
+    "no": "Sin alojamiento",
+    "submit": "Solicitar jornada",
+    "full": "Prefiero la solicitud completa",
+    "message": "Hola, quiero solicitar una jornada en La Calerilla.",
+    "lineDate": "Fecha: {value}",
+    "linePegs": "Puestos: {value}",
+    "lineLodging": "Alojamiento: {value}"
   }
 }

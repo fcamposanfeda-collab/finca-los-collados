@@ -100,6 +100,12 @@ function itemLabel(item: (typeof mainNav)[number]) {
           )
         }
       </ul>
+      <a
+        href={href('contacto')}
+        class:list={['site-header__link', 'site-header__contact', { 'is-active': pageKey === 'contacto' }]}
+      >
+        {navLabels.contacto}
+      </a>
       <a href={href('reservas-online')} class="btn site-header__cta">{t('common.bookings')}</a>
       <LanguageSwitcher />
     </nav>
@@ -351,6 +357,13 @@ function itemLabel(item: (typeof mainNav)[number]) {
     color: var(--color-primary);
   }
 
+  .site-header__link:focus-visible,
+  .site-header__sublink:focus-visible,
+  .site-header__cta:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
   .site-header__cta {
     padding: 0.625rem 1rem;
     font-size: 0.8125rem;
@@ -455,6 +468,10 @@ function itemLabel(item: (typeof mainNav)[number]) {
       padding: 0.625rem 0;
       border-bottom: 1px solid var(--color-border);
       white-space: normal;
+    }
+
+    .site-header__contact {
+      border-bottom: 1px solid var(--color-border);
     }
 
     .site-header__cta {

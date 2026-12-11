@@ -22,8 +22,8 @@
   ],
   "notes": [
     "Reserva con señal del 50 %.",
-    "TODO_DATO: horarios de la jornada.",
-    "TODO_DATO: idiomas del equipo."
+    "El horario de la jornada se concreta en el dossier.",
+    "Indique su idioma en la solicitud y le confirmamos la atención durante la jornada."
   ],
   "jornada": {
     "title": "Así es una jornada de ojeo",

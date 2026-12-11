@@ -1,6 +1,7 @@
 ---
 import ContentPage from '../../components/ui/ContentPage.astro';
 import TrustBlock from '../../components/conversion/TrustBlock.astro';
+import HuntingQuickRequest from '../../components/forms/HuntingQuickRequest.astro';
 import ContactForm from '../../components/forms/ContactForm.astro';
 import { getPageMeta } from '../../data/pages-meta';
 import { images } from '../../data/images';
@@ -67,6 +68,7 @@ const notes = visibleLines(page.notes);
       }
     </div>
   </section>
+  <HuntingQuickRequest source="quick-caza-y-alojamiento" />
   <TrustBlock variant="hunting" />
   <div id="solicitud-caza">
     <ContactForm
