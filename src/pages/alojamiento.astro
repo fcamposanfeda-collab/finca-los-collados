@@ -1,9 +1,10 @@
 ---
 import ContentPage from '../components/ui/ContentPage.astro';
-import TextImageMedia from '../components/ui/TextImageMedia.astro';
+import ContentImage from '../components/ui/ContentImage.astro';
 import TrustBlock from '../components/conversion/TrustBlock.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
+import { business } from '../data/business';
 import { bookingComPropertyUrl, buildPageWhatsAppUrl } from '../data/booking';
 import { useI18n } from '../i18n';
 
@@ -11,17 +12,52 @@ const { locale, copy, t, href } = useI18n(Astro);
 const meta = getPageMeta('alojamiento', locale);
 const page = copy.alojamiento as {
   hero: { eyebrow: string; title: string; subtitle: string };
-  intro: string;
-  capacity: { title: string; items: string[] };
-  amenitiesTitle: string;
-  amenities: string[];
-  huntingLink: { text: string; label: string };
+  intro: {
+    eyebrow: string;
+    title: string;
+    text: string;
+    facts: { rooms: string; guests: string; rating: string };
+  };
+  room: { eyebrow: string; title: string; text: string; inside: string; estate: string };
+  amenitiesRoom: string[];
+  amenitiesEstate: string[];
+  life: { eyebrow: string; title: string; text: string };
+  ways: {
+    eyebrow: string;
+    title: string;
+    items: { title: string; text: string; link: string }[];
+    note: string;
+  };
   cta: { title: string; text: string };
-  alts: { interior: string; exterior: string; amenities: string; closing: string };
+  alts: Record<string, string>;
 };
-const mid = Math.ceil(page.amenities.length / 2);
-const col1 = page.amenities.slice(0, mid);
-const col2 = page.amenities.slice(mid);
+const bookingLabel = (copy.booking as { bookingComLabel: string }).bookingComLabel;
+const whatsapp = buildPageWhatsAppUrl('alojamiento', locale);
+const facts = [
+  { value: String(business.numberOfRooms), label: page.intro.facts.rooms },
+  { value: String(business.maxAdults), label: page.intro.facts.guests },
+  {
+    value: locale === 'en' ? business.bookingRating.value : business.bookingRating.value.replace('.', ','),
+    label: page.intro.facts.rating.replace('{count}', business.bookingRating.count),
+  },
+];
+const a = images.alojamiento;
+const roomGallery = [
+  { src: a.suite, alt: page.alts.suite },
+  { src: a.exterior, alt: page.alts.exterior },
+];
+const lifeMosaic = [
+  { src: a.salon, alt: page.alts.salon },
+  { src: a.piscina, alt: page.alts.pool },
+  { src: a.caballo, alt: page.alts.horse },
+  { src: a.terraza, alt: page.alts.terrace },
+  { src: a.jardin, alt: page.alts.garden },
+];
+const wayLinks = [
+  { href: bookingComPropertyUrl(locale), track: 'booking', external: true },
+  { href: whatsapp, track: 'whatsapp', external: true },
+  { href: href('caza-estancia'), track: 'nav', external: false },
+];
 ---
 
 <ContentPage
@@ -31,59 +67,405 @@ const col2 = page.amenities.slice(mid);
   heroSubtitle={page.hero.subtitle}
   heroEyebrow={page.hero.eyebrow}
   heroImage={images.hero.alojamiento}
-  heroImageAlt={page.alts.interior}
-  heroCtaLabel={(copy.booking as { bookingComLabel: string }).bookingComLabel}
+  heroImageAlt={page.alts.hero}
+  heroCtaLabel={bookingLabel}
   heroCtaHref={bookingComPropertyUrl(locale)}
   heroCtaTrack="booking"
   heroSecondaryLabel={t('common.whatsapp')}
-  heroSecondaryHref={buildPageWhatsAppUrl('alojamiento', locale)}
+  heroSecondaryHref={whatsapp}
   heroSecondaryTrack="whatsapp"
   ctaTitle={page.cta.title}
   ctaText={page.cta.text}
-  ctaButtonLabel={(copy.booking as { bookingComLabel: string }).bookingComLabel}
+  ctaButtonLabel={bookingLabel}
   ctaButtonHref={bookingComPropertyUrl(locale)}
   ctaPrimaryTrack="booking"
   extraLabel={t('common.whatsapp')}
-  extraHref={buildPageWhatsAppUrl('alojamiento', locale)}
+  extraHref={whatsapp}
   extraTrack="whatsapp"
-  closingImage={images.alojamiento.fachada}
-  closingImageAlt={page.alts.closing}
-  closingImagePosition="center 62%"
 >
-  <section class="page-content">
-    <div class="container text-image text-image--portrait">
-      <div class="page-content__intro">
-        <p class="page-content__lead">{page.intro}</p>
-        <p>
-          {page.huntingLink.text}{' '}
-          <a href={href('la-calerilla')}>{page.huntingLink.label}</a>
-        </p>
+  <section class="section stay-intro">
+    <div class="container stay-intro__grid">
+      <div class="stay-intro__copy">
+        <p class="eyebrow stay-eyebrow">{page.intro.eyebrow}</p>
+        <h2 class="stay-title">{page.intro.title}</h2>
+        <p class="stay-text">{page.intro.text}</p>
+        <dl class="stay-facts">
+          {
+            facts.map((fact) => (
+              <div class="stay-facts__item">
+                <dt>{fact.value}</dt>
+                <dd>{fact.label}</dd>
+              </div>
+            ))
+          }
+        </dl>
       </div>
-      <div class="page-content__inner">
-        <h2>{page.capacity.title}</h2>
-        <ul class="capacity-list">
-          {page.capacity.items.map((item) => <li>{item}</li>)}
-        </ul>
+      <div class="stay-intro__media">
+        <ContentImage src={a.porche} alt={page.alts.porch} aspect="portrait" />
       </div>
-      <TextImageMedia video={images.videos.bungalowInterior} alt={page.alts.exterior} aspect="portrait" />
     </div>
   </section>
 
-  <section class="page-content page-content--alt section--alt">
-    <div class="container text-image text-image--media-left text-image--amenities">
-      <div class="page-content__inner">
-        <h2 class="section__title">{page.amenitiesTitle}</h2>
-        <div class="amenities-list">
-          <ul>{col1.map((item) => <li>{item}</li>)}</ul>
-          <ul>{col2.map((item) => <li>{item}</li>)}</ul>
+  <section class="section section--alt stay-room">
+    <div class="container">
+      <div class="stay-room__head">
+        <p class="eyebrow stay-eyebrow">{page.room.eyebrow}</p>
+        <h2 class="stay-title">{page.room.title}</h2>
+        <p class="stay-text">{page.room.text}</p>
+      </div>
+      <div class="stay-room__gallery">
+        {
+          roomGallery.map((item) => (
+            <div class="stay-room__tile">
+              <ContentImage src={item.src} alt={item.alt} aspect="natural" />
+            </div>
+          ))
+        }
+      </div>
+      <div class="stay-amenities">
+        <div class="stay-amenities__col">
+          <h3>{page.room.inside}</h3>
+          <ul>{page.amenitiesRoom.map((item) => <li>{item}</li>)}</ul>
+        </div>
+        <div class="stay-amenities__col">
+          <h3>{page.room.estate}</h3>
+          <ul>{page.amenitiesEstate.map((item) => <li>{item}</li>)}</ul>
         </div>
       </div>
-      <TextImageMedia
-        src={images.alojamiento.habitacion}
-        alt={page.alts.amenities}
-        aspect="landscape"
-      />
     </div>
   </section>
+
+  <section class="section stay-life">
+    <div class="container">
+      <div class="stay-life__head">
+        <p class="eyebrow stay-eyebrow">{page.life.eyebrow}</p>
+        <h2 class="stay-title">{page.life.title}</h2>
+        <p class="stay-text">{page.life.text}</p>
+      </div>
+      <ul class="stay-mosaic">
+        {
+          lifeMosaic.map((item, index) => (
+            <li class={`stay-mosaic__tile stay-mosaic__tile--${index + 1}`}>
+              <ContentImage src={item.src} alt={item.alt} aspect="natural" />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt stay-ways">
+    <div class="container">
+      <div class="stay-ways__head">
+        <p class="eyebrow stay-eyebrow">{page.ways.eyebrow}</p>
+        <h2 class="stay-title">{page.ways.title}</h2>
+      </div>
+      <ol class="stay-ways__list">
+        {
+          page.ways.items.map((item, index) => (
+            <li class="stay-ways__item">
+              <span class="stay-ways__num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+              <a
+                class="stay-ways__link"
+                href={wayLinks[index].href}
+                data-track={wayLinks[index].track}
+                data-track-source="alojamiento-ways"
+                {...(wayLinks[index].external ? { target: '_blank', rel: 'noopener' } : {})}
+              >
+                {item.link}
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="stay-ways__note">{page.ways.note}</p>
+    </div>
+  </section>
+
   <TrustBlock />
 </ContentPage>
+
+<style>
+  .stay-eyebrow {
+    color: var(--color-secondary);
+  }
+
+  .stay-title {
+    margin: 0 0 1.25rem;
+    font-size: clamp(1.875rem, 3.8vw, 3rem);
+    font-weight: 400;
+    line-height: 1.14;
+    max-width: 18ch;
+  }
+
+  .stay-text {
+    margin: 0;
+    max-width: 36rem;
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: var(--color-muted);
+  }
+
+  /* Intro */
+  .stay-intro__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .stay-intro__media :global(.content-image) {
+    max-height: 40rem;
+  }
+
+  .stay-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 34rem;
+    margin: 2.5rem 0 0;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .stay-facts dt {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3.2vw, 2.25rem);
+    line-height: 1.05;
+    color: var(--color-primary);
+  }
+
+  .stay-facts dd {
+    margin: 0.5rem 0 0;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--color-muted);
+  }
+
+  /* Room */
+  .stay-room__head,
+  .stay-life__head,
+  .stay-ways__head {
+    margin-bottom: 2.5rem;
+  }
+
+  .stay-room__gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .stay-room__tile {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--radius);
+  }
+
+  .stay-room__tile :global(.content-image),
+  .stay-room__tile :global(picture) {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+  }
+
+  .stay-room__gallery .stay-room__tile :global(img),
+  .stay-mosaic .stay-mosaic__tile :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .stay-amenities {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .stay-amenities h3 {
+    margin: 0 0 1.25rem;
+    padding-bottom: 0.9rem;
+    font-size: 0.8125rem;
+    font-family: var(--font-primary);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    border-bottom: 1px solid var(--color-accent);
+  }
+
+  .stay-amenities ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .stay-amenities li {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--color-text);
+  }
+
+  /* Life mosaic */
+  .stay-mosaic {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 9.5rem;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .stay-mosaic__tile {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius);
+  }
+
+  .stay-mosaic__tile :global(.content-image),
+  .stay-mosaic__tile :global(picture) {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+  }
+
+  .stay-mosaic__tile--1 {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  /* Ways */
+  .stay-ways__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .stay-ways__item {
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-accent);
+  }
+
+  .stay-ways__num {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-family: var(--font-heading);
+    font-size: 0.9375rem;
+    color: var(--color-secondary);
+  }
+
+  .stay-ways__item h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .stay-ways__item p {
+    margin: 0 0 1.25rem;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  .stay-ways__link {
+    display: inline-flex;
+    gap: 0.6rem;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color-primary);
+  }
+
+  .stay-ways__link span {
+    transition: transform var(--transition-fast);
+  }
+
+  .stay-ways__link:hover span {
+    transform: translateX(4px);
+  }
+
+  .stay-ways__note {
+    margin: 2.5rem 0 0;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+  }
+
+  @media (min-width: 768px) {
+    .stay-room__gallery {
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      grid-auto-rows: clamp(20rem, 34vw, 32rem);
+      gap: 1rem;
+    }
+
+    .stay-room__tile {
+      aspect-ratio: auto;
+    }
+
+    .stay-amenities {
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 4rem;
+    }
+
+    .stay-amenities__col:last-child ul {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .stay-ways__list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2.5rem;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .stay-intro__grid {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 5rem;
+    }
+
+    .stay-room__head,
+    .stay-life__head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: 5rem;
+      align-items: end;
+    }
+
+    .stay-room__head .stay-eyebrow,
+    .stay-life__head .stay-eyebrow {
+      grid-column: 1;
+    }
+
+    .stay-room__head .stay-title,
+    .stay-life__head .stay-title {
+      grid-column: 1;
+      margin-bottom: 0;
+    }
+
+    .stay-room__head .stay-text,
+    .stay-life__head .stay-text {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      align-self: end;
+    }
+
+    .stay-mosaic {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: 13rem;
+      gap: 1rem;
+    }
+  }
+</style>

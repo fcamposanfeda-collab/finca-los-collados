@@ -70,6 +70,10 @@ const imageFiles = [
   'finca-noche.jpg',
   'salon-chimenea.jpg',
   'suite-dormitorio.jpg',
+  'alojamiento-dormitorio.jpg',
+  'alojamiento-bungalow-porche.jpg',
+  'finca-salon-chimenea-olivar.jpg',
+  'finca-caballo-olivar.jpg',
 ];
 
 const videoFiles = [

@@ -49,9 +49,9 @@ const page = copy.packs as {
                 <ContentImage src={images.packs[pack.slug] ?? images.hero.packs} alt={pack.title} />
               </div>
               <div class="card-body">
-                <h3>
+                <h2 class="packs-grid__title">
                   {pack.slug === 'caza' ? <a href={href('la-calerilla')}>{pack.title}</a> : pack.title}
-                </h3>
+                </h2>
                 <p>{pack.description}</p>
                 <ul class="packs-grid__highlights">
                   {pack.highlights.map((item) => <li>{item}</li>)}

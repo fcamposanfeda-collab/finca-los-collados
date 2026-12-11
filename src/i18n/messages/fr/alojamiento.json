@@ -4,47 +4,82 @@
     "title": "Au cœur de la Manche, loin de tout",
     "subtitle": "Des bungalows pensés pour le repos et l’intimité, en pleine nature de La Mancha. Animaux acceptés."
   },
-  "intro": "Finca Los Collados de San Miguel est un domaine rural privé de 8 bungalows, animaux acceptés, à Villamanrique, Ciudad Real, dans le Campo de Montiel. Capacité de 16 adultes, avec petit-déjeuner, Wi-Fi et piscine. Réservez sur Booking.com ou écrivez-nous sur WhatsApp.",
-  "capacity": {
-    "title": "Capacité",
-    "items": [
-      "Jusqu’à 16 adultes en hébergement (8 bungalows)",
-      "Bungalows indépendants : 2 adultes par unité",
-      "Enfants possibles selon la configuration de la réservation",
-      "Animaux acceptés (pet friendly)",
-      "Idéal pour les petits groupes, les familles et les entreprises",
-      "Possibilité de louer le domaine en entier"
-    ]
+  "intro": {
+    "eyebrow": "Huit bungalows indépendants",
+    "title": "L’intimité d’une maison, le service d’un domaine",
+    "text": "Chaque bungalow a sa propre entrée, son porche parmi les oliviers et une cheminée dans la chambre. Dehors, huit bungalows partagent le salon, la piscine et le silence du Campo de Montiel. Nous accueillons jusqu’à 16 adultes, petit-déjeuner inclus et animaux bienvenus.",
+    "facts": {
+      "rooms": "bungalows indépendants",
+      "guests": "adultes au total",
+      "rating": "note sur Booking.com ({count} avis)"
+    }
   },
-  "amenitiesTitle": "Prestations incluses",
-  "amenities": [
+  "room": {
+    "eyebrow": "Le bungalow",
+    "title": "Pensé pour le repos",
+    "text": "Bois, lin et lumière naturelle. Un lit double avec carte des oreillers, une cheminée pour les soirs d’hiver et une douche à effet pluie. Dehors, le porche et l’oliveraie.",
+    "inside": "Dans chaque bungalow",
+    "estate": "Au domaine"
+  },
+  "amenitiesRoom": [
     "Lit double",
-    "Nécessaire de toilette",
-    "Smart TV",
     "Cheminée dans la chambre",
-    "Wi-Fi gratuit",
-    "Minibar",
     "Douche à effet pluie",
-    "Carte des oreillers\n(sous réserve de disponibilité)",
-    "Climatisation",
-    "Chauffage",
-    "Porche extérieur",
+    "Carte des oreillers (selon disponibilité)",
+    "Nécessaire de toilette",
+    "Minibar",
+    "Smart TV",
     "Téléphone",
-    "Petit-déjeuner inclus",
-    "Espaces communs et piscine"
+    "Climatisation et chauffage",
+    "Porche extérieur"
   ],
-  "huntingLink": {
-    "text": "En saison, la battue de perdreaux au domaine comprend la Bungalow Suite.",
-    "label": "Chasse de la perdrix rouge à La Calerilla"
+  "amenitiesEstate": [
+    "Petit-déjeuner inclus",
+    "Wi-Fi gratuit",
+    "Salon avec cheminée",
+    "Piscine et espaces communs",
+    "Animaux bienvenus"
+  ],
+  "life": {
+    "eyebrow": "Autour",
+    "title": "Le domaine fait partie du séjour",
+    "text": "Le salon vitré et sa cheminée, la piscine face aux champs, les chevaux parmi les oliviers et des chemins à parcourir sans prendre la voiture."
+  },
+  "ways": {
+    "eyebrow": "Séjourner",
+    "title": "Trois façons de vivre Los Collados",
+    "items": [
+      {
+        "title": "Escapade",
+        "text": "Un bungalow pour deux, petit-déjeuner inclus. Quelques jours de repos dans La Mancha, seuls ou avec votre chien.",
+        "link": "Voir les disponibilités"
+      },
+      {
+        "title": "Le domaine en exclusivité",
+        "text": "Les 8 bungalows et les espaces communs rien que pour votre groupe : familles, amis ou réunions d’entreprise.",
+        "link": "Demander sur WhatsApp"
+      },
+      {
+        "title": "Chasse et hébergement",
+        "text": "En saison, la battue de perdrix rouge à La Calerilla comprend l’hébergement en Bungalow Suite.",
+        "link": "Voir chasse et hébergement"
+      }
+    ],
+    "note": "Bungalows pour 2 adultes chacun. Enfants selon la configuration de la réservation."
   },
   "cta": {
     "title": "Réservez votre bungalow",
     "text": "Vérifiez les disponibilités et choisissez les dates de votre escapade rurale à Campo de Montiel."
   },
   "alts": {
-    "interior": "Intérieur d’un bungalow à Los Collados",
-    "exterior": "Extérieur d’un bungalow à Los Collados",
-    "amenities": "Chambre d’un bungalow à Los Collados",
-    "closing": "Façade principale de Los Collados de San Miguel"
+    "hero": "Chambre d’un bungalow à la lumière du matin, lit double et banc tapissé",
+    "porch": "Porche d’un bungalow parmi les oliviers, deux fauteuils et vue sur la campagne",
+    "suite": "Chambre de la Bungalow Suite",
+    "exterior": "Bungalow en pierre et bois avec porche couvert",
+    "salon": "Salon vitré avec cheminée centrale et vue sur l’oliveraie",
+    "pool": "Piscine du domaine face à la campagne",
+    "horse": "Cheval parmi les oliviers du domaine",
+    "terrace": "Terrasse couverte de la maison principale",
+    "garden": "Bungalow et jardin avec chemin de pierre"
   }
 }

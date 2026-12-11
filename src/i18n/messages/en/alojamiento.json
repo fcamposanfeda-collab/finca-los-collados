@@ -4,47 +4,82 @@
     "title": "In the heart of La Mancha, far from it all",
     "subtitle": "Bungalows designed for rest and privacy in the heart of the La Mancha countryside. Pet-friendly."
   },
-  "intro": "Finca Los Collados de San Miguel is a private country estate with eight pet-friendly bungalows in Villamanrique, Ciudad Real, in Campo de Montiel. We sleep up to 16 adults, with breakfast, Wi-Fi and a pool. Book on Booking.com or message us on WhatsApp.",
-  "capacity": {
-    "title": "Capacity",
-    "items": [
-      "Up to 16 adults in the accommodation (8 bungalows)",
-      "Independent bungalows: 2 adults per unit",
-      "Children possible, depending on the booking set-up",
-      "Pets welcome (pet-friendly)",
-      "Ideal for small groups, families and companies",
-      "Option to hire the whole estate"
-    ]
+  "intro": {
+    "eyebrow": "Eight independent bungalows",
+    "title": "The privacy of a house, the care of an estate",
+    "text": "Each bungalow has its own entrance, a porch among the olive trees and a fireplace in the bedroom. Outside, eight bungalows share the lounge, the pool and the quiet of Campo de Montiel. We sleep up to 16 adults, with breakfast included and pets welcome.",
+    "facts": {
+      "rooms": "independent bungalows",
+      "guests": "adults in total",
+      "rating": "rating on Booking.com ({count} reviews)"
+    }
   },
-  "amenitiesTitle": "Services included",
-  "amenities": [
+  "room": {
+    "eyebrow": "The bungalow",
+    "title": "Made for rest",
+    "text": "Wood, linen and natural light. A double bed with a pillow menu, a fireplace for winter nights and a rain shower. Step outside to the porch and the olive grove.",
+    "inside": "In every bungalow",
+    "estate": "On the estate"
+  },
+  "amenitiesRoom": [
     "Double bed",
-    "Toiletries",
-    "Smart TV",
     "Fireplace in the bedroom",
-    "Free Wi-Fi",
-    "Minibar",
     "Rain shower",
-    "Pillow menu\n(subject to availability)",
-    "Air conditioning",
-    "Heating",
-    "Outdoor porch",
+    "Pillow menu (subject to availability)",
+    "Toiletries",
+    "Minibar",
+    "Smart TV",
     "Telephone",
-    "Breakfast included",
-    "Shared areas and swimming pool"
+    "Air conditioning and heating",
+    "Outdoor porch"
   ],
-  "huntingLink": {
-    "text": "In season, a driven partridge day on the estate includes a Bungalow Suite.",
-    "label": "Red-legged partridge shooting at La Calerilla"
+  "amenitiesEstate": [
+    "Breakfast included",
+    "Free Wi-Fi",
+    "Lounge with fireplace",
+    "Pool and shared areas",
+    "Pets welcome"
+  ],
+  "life": {
+    "eyebrow": "All around",
+    "title": "The estate is part of the stay",
+    "text": "The glass-walled lounge with its fireplace, the pool facing the fields, horses among the olive trees and paths to wander without taking the car."
+  },
+  "ways": {
+    "eyebrow": "How to stay",
+    "title": "Three ways to enjoy Los Collados",
+    "items": [
+      {
+        "title": "Getaway",
+        "text": "A bungalow for two, with breakfast. A few quiet days in La Mancha, on your own or with your dog.",
+        "link": "Check availability"
+      },
+      {
+        "title": "The whole estate",
+        "text": "All 8 bungalows and the shared spaces for your group alone: families, friends or company meetings.",
+        "link": "Ask on WhatsApp"
+      },
+      {
+        "title": "Shooting and stay",
+        "text": "In season, a driven red-legged partridge day at La Calerilla includes a Bungalow Suite.",
+        "link": "See shooting and stay"
+      }
+    ],
+    "note": "Bungalows sleep 2 adults each. Children depending on the booking set-up."
   },
   "cta": {
     "title": "Book your bungalow",
     "text": "Check availability and choose the dates for your rural getaway in Campo de Montiel."
   },
   "alts": {
-    "interior": "Interior of a bungalow at Los Collados",
-    "exterior": "Exterior of a bungalow at Los Collados",
-    "amenities": "Bungalow bedroom at Los Collados",
-    "closing": "Main façade of Los Collados de San Miguel"
+    "hero": "Bungalow bedroom in morning light, with a double bed and upholstered bench",
+    "porch": "Bungalow porch among olive trees, with two armchairs and views of the fields",
+    "suite": "Bedroom of the Bungalow Suite",
+    "exterior": "Stone and timber bungalow with a covered porch",
+    "salon": "Glass-walled lounge with a central fireplace and olive-grove views",
+    "pool": "Estate pool facing the countryside",
+    "horse": "Horse among the olive trees on the estate",
+    "terrace": "Covered terrace of the main house",
+    "garden": "Bungalow and garden with a stone path"
   }
 }
