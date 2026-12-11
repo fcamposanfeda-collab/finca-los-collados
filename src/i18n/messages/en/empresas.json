@@ -4,7 +4,7 @@
     "title": "Companies and teams",
     "subtitle": "Team building, retreats, film and photo shoots and content recording in a private, versatile rural setting."
   },
-  "intro": "Los Collados is the right stage for small and medium-sized companies looking for somewhere different: away from city noise, with privacy, nature and the facilities to work, create and connect as a team.",
+  "intro": "Los Collados de San Miguel is the right stage for small and medium-sized companies looking for somewhere different: away from city noise, with privacy, nature and the facilities to work, create and connect as a team.",
   "blocks": [
     {
       "title": "Team building and retreats",
@@ -22,7 +22,7 @@
       ]
     }
   ],
-  "featuresTitle": "Why Los Collados for your company",
+  "featuresTitle": "Why Los Collados de San Miguel for your company",
   "features": [
     { "title": "Privacy", "description": "A secluded estate, perfect for sessions without interruption. Exclusive use of the whole estate is available." },
     { "title": "Versatility", "description": "Welcoming interiors and wide outdoor spaces for any format." },
@@ -43,6 +43,6 @@
     "intro": "Film and photo shoots, team building, retreats or a day on the estate. Please give dates, team size and guest numbers."
   },
   "alts": {
-    "video": "The Los Collados estate for companies and teams"
+    "video": "The Los Collados de San Miguel estate for companies and teams"
   }
 }
