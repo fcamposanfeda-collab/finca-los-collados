@@ -4,12 +4,12 @@
     "description": "Finca rural privada con 8 bungalows en el Campo de Montiel (Ciudad Real). Alojamiento rural pet friendly para escapadas, caza de perdiz, empresas y eventos."
   },
   "la-finca": {
-    "title": "La Finca | Turismo rural | Los Collados de San Miguel",
-    "description": "Descubre Los Collados de San Miguel: finca rural con historia de más de 2.500 años, bungalows, piscina y entorno natural en Villamanrique, Ciudad Real."
+    "title": "Finca rural privada en Ciudad Real · Campo de Montiel",
+    "description": "8 bungalows independientes, piscina y olivar en una finca de 2.500 años de historia en Villamanrique. Escapadas, caza y grupos en Los Collados de San Miguel."
   },
   "la-calerilla": {
-    "title": "Caza de perdiz roja en Ciudad Real | La Calerilla · Los Collados de San Miguel",
-    "description": "Caza de perdiz roja en Ciudad Real: ojeo, en mano, reclamo y sueltas en Villamanrique, Campo de Montiel. La Calerilla · Los Collados de San Miguel.",
+    "title": "Coto de caza de perdiz roja en Ciudad Real | La Calerilla",
+    "description": "Coto de perdiz roja en Villamanrique (Ciudad Real): ojeo, caza en mano, reclamo y sueltas, con alojamiento en la finca Los Collados de San Miguel.",
     "serviceType": "Caza de perdiz roja"
   },
   "caza-ojeo-perdiz": {
@@ -23,8 +23,8 @@
     "serviceType": "Caza en mano de perdiz"
   },
   "caza-estancia": {
-    "title": "Caza de perdiz con alojamiento en finca | Los Collados de San Miguel",
-    "description": "Caza de perdiz con alojamiento: ojeo, Bungalow Suite, desayuno, taco, comida y cena en Finca Los Collados de San Miguel.",
+    "title": "Alojamiento para cazadores en Ciudad Real: perdiz y bungalow",
+    "description": "Ojeo de perdiz roja con Bungalow Suite, desayuno, taco, comida y cena en la finca. Alojamiento para cazadores en Villamanrique, Campo de Montiel.",
     "serviceType": "Caza de perdiz con alojamiento"
   },
   "caza-como-llegar": {
@@ -33,8 +33,8 @@
     "serviceType": "Recogida en Madrid y acceso a La Calerilla"
   },
   "alojamiento": {
-    "title": "Alojamiento rural Villamanrique | Los Collados de San Miguel",
-    "description": "8 bungalows rurales para hasta 16 adultos en Campo de Montiel. Pet friendly, Wi-Fi, piscina y restauración. Reserva en Los Collados de San Miguel."
+    "title": "Alojamiento rural en Villamanrique: 8 bungalows privados",
+    "description": "Bungalows con porche y chimenea para hasta 16 adultos, desayuno incluido y mascotas bienvenidas. También alojamiento para cazadores de La Calerilla."
   },
   "gastronomia": {
     "title": "Gastronomía manchega rural | Los Collados de San Miguel",
@@ -57,8 +57,8 @@
     "description": "Packs de escapada rural: romántico, familiar, gastronomía y rutas por La Mancha en Los Collados de San Miguel."
   },
   "entorno": {
-    "title": "Entorno | Campo de Montiel | Los Collados de San Miguel",
-    "description": "Turismo en Campo de Montiel: Villamanrique, patrimonio íbero, Torre de Juan Abad y Villanueva de los Infantes cerca de Los Collados de San Miguel."
+    "title": "Qué ver en Campo de Montiel",
+    "description": "Villanueva de los Infantes a 34 min, Lagunas de Ruidera a 1 h 10 min, Valdepeñas y patrimonio íbero. Planes y distancias desde Los Collados de San Miguel."
   },
   "contacto": {
     "title": "Contacto y Reservas | Finca Los Collados de San Miguel",
@@ -70,7 +70,7 @@
   },
   "reservas-online": {
     "title": "Reservas Online | Finca Los Collados de San Miguel",
-    "description": "Reserve en Booking.com o por WhatsApp. Finca Los Collados de San Miguel: 8 bungalows rurales en Villamanrique, Ciudad Real. Pet friendly."
+    "description": "Consulte fechas y reserve directamente con la finca por WhatsApp, teléfono o formulario, o en Booking.com. 8 bungalows en Los Collados de San Miguel."
   },
   "politica-de-privacidad": {
     "title": "Política de privacidad | Finca Los Collados de San Miguel",

@@ -1,5 +1,6 @@
 ---
 import { useI18n } from '../../i18n';
+import DirectPerk from '../conversion/DirectPerk.astro';
 
 interface Props {
   title: string;
@@ -10,6 +11,7 @@ interface Props {
   extraHref?: string;
   extraTrack?: string;
   primaryTrack?: string;
+  perk?: boolean;
 }
 
 const { href, t } = useI18n(Astro);
@@ -22,6 +24,7 @@ const {
   extraHref,
   extraTrack,
   primaryTrack,
+  perk = false,
 } = Astro.props;
 const isExternal = buttonHref.startsWith('http') || buttonHref.startsWith('mailto:') || buttonHref.startsWith('#');
 const extraIsExternal = extraHref
@@ -34,6 +37,7 @@ const extraIsExternal = extraHref
     <div class="cta-banner__text">
       <h2 id="cta-banner-title" class="cta-banner__title">{title}</h2>
       <p class="cta-banner__desc">{text}</p>
+      {perk && <div class="cta-banner__perk"><DirectPerk source="cta-perk" /></div>}
     </div>
     <div class="cta-banner__actions">
       <a
@@ -100,6 +104,10 @@ const extraIsExternal = extraHref
     margin: 0;
     max-width: 40rem;
     color: var(--color-muted);
+  }
+
+  .cta-banner__perk {
+    margin-top: 1rem;
   }
 
   .cta-banner__actions {

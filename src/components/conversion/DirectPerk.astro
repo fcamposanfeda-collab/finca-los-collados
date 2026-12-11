@@ -1,0 +1,74 @@
+---
+import { contact } from '../../data/contact';
+import { buildPageWhatsAppUrl } from '../../data/booking';
+import { useI18n } from '../../i18n';
+
+interface Props {
+  variant?: 'light' | 'dark';
+  source?: string;
+}
+
+const { variant = 'light', source = 'perk' } = Astro.props;
+const { locale, pageKey, copy } = useI18n(Astro);
+const perk = (copy.conversion as { directPerk: { label: string; whatsapp: string; or: string; phone: string } }).directPerk;
+const whatsappUrl = buildPageWhatsAppUrl(pageKey, locale);
+---
+
+<p class:list={['direct-perk', `direct-perk--${variant}`]}>
+  <span class="direct-perk__label">{perk.label}</span>
+  <span class="direct-perk__how">
+    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-track-source={source}>{perk.whatsapp}</a>
+    {perk.or}
+    <a href={`tel:${contact.phone}`} data-track="phone" data-track-source={source}>{perk.phone}</a>
+  </span>
+</p>
+
+<style>
+  .direct-perk {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.6rem;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .direct-perk__label {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .direct-perk__label::before {
+    content: '';
+    display: inline-block;
+    width: 1.5rem;
+    height: 1px;
+    margin-right: 0.6rem;
+    vertical-align: middle;
+    background: currentColor;
+    opacity: 0.6;
+  }
+
+  .direct-perk a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .direct-perk--light {
+    color: var(--color-text);
+  }
+
+  .direct-perk--light .direct-perk__how {
+    color: var(--color-muted);
+  }
+
+  .direct-perk--light .direct-perk__how a {
+    color: var(--color-text);
+  }
+
+  .direct-perk--dark {
+    color: var(--color-on-dark);
+  }
+</style>

@@ -8,8 +8,8 @@
     "description": "Séjour rural à Campo de Montiel : bungalows animaux acceptés, privatisation du domaine, team building et événements à Los Collados de San Miguel."
   },
   "la-finca": {
-    "title": "Le domaine | La Mancha | Los Collados de San Miguel",
-    "description": "Finca Los Collados de San Miguel : domaine rural de plus de 2 500 ans d’histoire, bungalows, piscine et nature à Villamanrique, Ciudad Real, Espagne."
+    "title": "Domaine rural privé près de Ciudad Real, La Mancha",
+    "description": "Huit bungalows indépendants, piscine et oliveraie sur un domaine de 2 500 ans d’histoire à Villamanrique, Espagne. Séjours, chasse et groupes."
   },
   "la-calerilla": {
     "title": "Chasse aux perdreaux rouges en Espagne | La Calerilla",
@@ -27,8 +27,8 @@
     "serviceType": "Chasse devant soi à la perdrix"
   },
   "caza-estancia": {
-    "title": "Chasse à la perdrix avec séjour | Los Collados de San Miguel",
-    "description": "Chasse à la perdrix avec séjour : battue, Bungalow Suite, petit-déjeuner, taco, déjeuner et dîner à Los Collados de San Miguel.",
+    "title": "Chasse à la perdrix avec hébergement en Espagne",
+    "description": "Battue de perdrix rouge avec Bungalow Suite, petit-déjeuner, taco, déjeuner et dîner au domaine. Hébergement des chasseurs à Villamanrique, La Mancha.",
     "serviceType": "Chasse à la perdrix avec séjour"
   },
   "caza-como-llegar": {
@@ -37,8 +37,8 @@
     "serviceType": "Accès à La Calerilla et navette Madrid"
   },
   "alojamiento": {
-    "title": "Bungalows ruraux | Los Collados de San Miguel",
-    "description": "Huit bungalows ruraux pour 16 adultes à Campo de Montiel. Animaux acceptés, Wi-Fi, piscine, douche à effet pluie et petit-déjeuner inclus, Espagne."
+    "title": "Bungalows ruraux à Villamanrique, La Mancha",
+    "description": "Huit bungalows privés avec porche et cheminée pour 16 adultes, petit-déjeuner inclus, animaux acceptés. Hébergement des chasseurs de La Calerilla."
   },
   "gastronomia": {
     "title": "Cuisine de La Mancha | Los Collados de San Miguel",
@@ -61,8 +61,8 @@
     "description": "Formules de séjour à la campagne à La Mancha : romantique, famille, gastronomie et randonnées à Finca Los Collados de San Miguel, Espagne."
   },
   "entorno": {
-    "title": "Alentours | Campo de Montiel | Los Collados de San Miguel",
-    "description": "Découvrez Campo de Montiel : Villamanrique, patrimoine ibère, Torre de Juan Abad et Villanueva de los Infantes, tout près de Los Collados de San Miguel."
+    "title": "Que voir dans le Campo de Montiel",
+    "description": "Villanueva de los Infantes à 34 min, Lagunas de Ruidera à 1 h 10, Valdepeñas et patrimoine ibère. Excursions depuis Los Collados de San Miguel."
   },
   "contacto": {
     "title": "Contact et réservations | Los Collados de San Miguel",
@@ -74,7 +74,7 @@
   },
   "reservas-online": {
     "title": "Réserver en ligne | Los Collados de San Miguel",
-    "description": "Réservez sur Booking.com ou par WhatsApp. Finca Los Collados de San Miguel : huit bungalows ruraux à Villamanrique, Ciudad Real. Animaux acceptés."
+    "description": "Vérifiez les dates et réservez en direct par WhatsApp, téléphone ou formulaire, ou sur Booking.com. Huit bungalows à Los Collados de San Miguel."
   },
   "politica-de-privacidad": {
     "title": "Politique de confidentialité | Los Collados de San Miguel",

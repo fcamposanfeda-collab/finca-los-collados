@@ -3,6 +3,7 @@ import { images } from '../../data/images';
 import { bookingComPropertyUrl, buildPageWhatsAppUrl } from '../../data/booking';
 import { getHomeHeroLoop } from '../../data/media';
 import OptimizedImage from '../ui/OptimizedImage.astro';
+import DirectPerk from '../conversion/DirectPerk.astro';
 import { useI18n } from '../../i18n';
 
 const { locale, copy, t } = useI18n(Astro);
@@ -75,6 +76,7 @@ const heroLoop = getHomeHeroLoop();
         {t('common.whatsapp')}
       </a>
     </div>
+    <DirectPerk variant="dark" source="hero-perk" />
   </div>
   {
     heroLoop.desktop && (
@@ -256,6 +258,10 @@ const heroLoop = getHomeHeroLoop();
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
+  }
+
+  .hero__content :global(.direct-perk) {
+    margin-top: 1rem;
   }
 
   .hero__actions .btn {
