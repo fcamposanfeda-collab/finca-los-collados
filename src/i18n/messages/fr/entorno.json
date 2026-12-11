@@ -4,16 +4,20 @@
     "title": "La Manche que les guides ignorent",
     "subtitle": "Campo de Montiel, Villamanrique, patrimoine ibère et La Mancha la plus authentique, à quelques kilomètres de Torre de Juan Abad et de Villanueva de los Infantes."
   },
-  "intro": "Finca Los Collados de San Miguel se trouve à Villamanrique, Ciudad Real, dans le Campo de Montiel (Castille-La Manche). C’est un point de départ pour Villanueva de los Infantes, les lagunes de Ruidera, Valdepeñas et La Mancha. Réservez votre séjour, nous vous aidons à organiser la visite.",
-  "distancesTitle": "Distances en voiture",
-  "distancesNote": "Distances et durées approximatives par la route depuis le village de Villamanrique. L’accès final au domaine est Camino de los Collados, km 4,4.",
+  "intro": "Finca Los Collados de San Miguel se trouve à Villamanrique, dans le Campo de Montiel. Depuis le village, on rejoint Torre de Juan Abad, Villanueva de los Infantes, Montiel, Valdepeñas, les lagunes de Ruidera ou Alcaraz. Tout est à une heure et demie au plus.",
+  "distancesTitle": "À une heure et demie au plus",
+  "distancesNote": "Distances et durées approximatives en voiture depuis le village de Villamanrique. L’accès final au domaine est Camino de los Collados, km 4,4.",
   "distances": [
-    { "place": "Villanueva de los Infantes", "detail": "27 km · 34 min" },
-    { "place": "Lagunes de Ruidera", "detail": "62 km · 1 h 10 min" },
-    { "place": "Valdepeñas", "detail": "60 km · 1 h 5 min" },
-    { "place": "Ciudad Real", "detail": "113 km · 1 h 55 min" },
-    { "place": "Madrid", "detail": "247 km · 3 h 25 min" },
-    { "place": "Jaén / Úbeda-Baeza", "detail": "Jaén 144 km · 2 h ; Úbeda 100 km · 1 h 40 min" }
+    { "place": "Torre de Juan Abad", "detail": "9 km · 15 min · maison de Quevedo" },
+    { "place": "Villanueva de los Infantes", "detail": "27 km · 35 min · place et couvents" },
+    { "place": "Montiel", "detail": "30 km · 35 min · château de la Estrella" },
+    { "place": "Fuenllana", "detail": "32 km · 40 min · couvent de saint Thomas" },
+    { "place": "Alcaraz", "detail": "57 km · 1 h · ville historique et sierra" },
+    { "place": "Viso del Marqués", "detail": "54 km · 1 h · palais et archives de la Marine" },
+    { "place": "San Carlos del Valle", "detail": "54 km · 1 h 05 · église baroque" },
+    { "place": "Valdepeñas", "detail": "51 km · 1 h 10 · vignobles" },
+    { "place": "Lagunes de Ruidera", "detail": "62 km · 1 h 10 · quinze lagunes" },
+    { "place": "Ossa de Montiel", "detail": "77 km · 1 h 20 · grotte de Montesinos" }
   ],
   "places": [
     {
@@ -28,27 +32,27 @@
     },
     {
       "id": "torre-de-juan-abad",
-      "title": "Torre de Juan Abad et alentours",
-      "description": "À quelques kilomètres, dans la même région. Une référence culturelle et gastronomique de Castille-La Manche."
+      "title": "Torre de Juan Abad",
+      "description": "À 15 minutes. La Casa de los Señores de la Torre, où Quevedo a écrit une partie de son œuvre."
     },
     {
       "id": "villanueva-de-los-infantes",
       "title": "Villanueva de los Infantes",
-      "description": "L’un des villages les plus emblématiques de La Mancha, lié à la littérature cervantine et au tourisme culturel."
+      "description": "À 35 minutes. La Plaza Mayor, les couvents et le village qui revendique d’être le lieu de La Manche de Don Quichotte."
     },
     {
       "id": "patrimonio",
-      "title": "Patrimoine ibère et ruines",
-      "description": "Vestiges de plus de 2 500 ans d’histoire dans la région : Ibères, Romains, Wisigoths et Arabes."
+      "title": "Castillo de Montizón",
+      "description": "Forteresse du XIIIe siècle sur le territoire de Villamanrique, entre les oliveraies et la Sierra Morena. Étape de la route de Don Quichotte."
     },
     {
       "id": "lagunas",
-      "title": "Lagunes et nature",
-      "description": "La région offre des espaces naturels, des parcours ornithologiques et des paysages uniques pour se déconnecter."
+      "title": "Lagunes de Ruidera",
+      "description": "À 1 h 10. Quinze lagunes en chapelet. Ossa de Montiel et la grotte de Montesinos sont à 1 h 20."
     }
   ],
   "huntingLink": {
-    "text": "La Calerilla se trouve à Villamanrique : 247 km et environ 3 h 25 min depuis Madrid.",
+    "text": "La Calerilla se trouve à Villamanrique, dans le même paysage que le domaine.",
     "label": "Accès à La Calerilla"
   },
   "cta": {

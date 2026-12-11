@@ -4,16 +4,20 @@
     "title": "The La Mancha the guidebooks miss",
     "subtitle": "Campo de Montiel, Villamanrique, Iberian heritage and the most authentic La Mancha, a few kilometres from Torre de Juan Abad and Villanueva de los Infantes."
   },
-  "intro": "Finca Los Collados de San Miguel is in Villamanrique, Ciudad Real, in Campo de Montiel (Castilla-La Mancha). It is a base for Villanueva de los Infantes, the Ruidera Lagoons, Valdepeñas and touring La Mancha. Book your stay and we will help you plan the visit.",
-  "distancesTitle": "Driving distances",
+  "intro": "Finca Los Collados de San Miguel is in Villamanrique, in Campo de Montiel. From the village you can reach Torre de Juan Abad, Villanueva de los Infantes, Montiel, Valdepeñas, the Ruidera Lagoons or Alcaraz. All of them are within an hour and a half.",
+  "distancesTitle": "Within an hour and a half",
   "distancesNote": "Approximate driving distances from Villamanrique village. The last stretch to the estate is Camino de los Collados, km 4,4.",
   "distances": [
-    { "place": "Villanueva de los Infantes", "detail": "27 km · 34 min" },
-    { "place": "Ruidera Lagoons", "detail": "62 km · 1 h 10 min" },
-    { "place": "Valdepeñas", "detail": "60 km · 1 h 5 min" },
-    { "place": "Ciudad Real", "detail": "113 km · 1 h 55 min" },
-    { "place": "Madrid", "detail": "247 km · 3 h 25 min" },
-    { "place": "Jaén / Úbeda-Baeza", "detail": "Jaén 144 km · 2 h; Úbeda 100 km · 1 h 40 min" }
+    { "place": "Torre de Juan Abad", "detail": "9 km · 15 min · Quevedo’s house" },
+    { "place": "Villanueva de los Infantes", "detail": "27 km · 35 min · square and convents" },
+    { "place": "Montiel", "detail": "30 km · 35 min · Castle of la Estrella" },
+    { "place": "Fuenllana", "detail": "32 km · 40 min · convent of Saint Thomas" },
+    { "place": "Alcaraz", "detail": "57 km · 1 h · historic town and hills" },
+    { "place": "Viso del Marqués", "detail": "54 km · 1 h · palace and naval archive" },
+    { "place": "San Carlos del Valle", "detail": "54 km · 1 h 5 min · baroque church" },
+    { "place": "Valdepeñas", "detail": "51 km · 1 h 10 min · wineries" },
+    { "place": "Ruidera Lagoons", "detail": "62 km · 1 h 10 min · fifteen lagoons" },
+    { "place": "Ossa de Montiel", "detail": "77 km · 1 h 20 min · Cave of Montesinos" }
   ],
   "places": [
     {
@@ -28,27 +32,27 @@
     },
     {
       "id": "torre-de-juan-abad",
-      "title": "Torre de Juan Abad and around",
-      "description": "A few kilometres away, in the same region. A cultural and gastronomic landmark of Castilla-La Mancha."
+      "title": "Torre de Juan Abad",
+      "description": "15 minutes away. The Casa de los Señores de la Torre, where Quevedo wrote part of his work."
     },
     {
       "id": "villanueva-de-los-infantes",
       "title": "Villanueva de los Infantes",
-      "description": "One of the most emblematic towns of La Mancha, tied to Cervantes and cultural tourism."
+      "description": "35 minutes away. The Plaza Mayor, convents, and the town that claims to be the place in La Mancha of Don Quixote."
     },
     {
       "id": "patrimonio",
-      "title": "Iberian heritage and ruins",
-      "description": "Remains of more than 2,500 years of history in the area: Iberians, Romans, Visigoths and Arabs."
+      "title": "Castillo de Montizón",
+      "description": "A 13th-century fortress in the municipality of Villamanrique, between the olive groves and the Sierra Morena. A stop on the Quixote route."
     },
     {
       "id": "lagunas",
-      "title": "Lagoons and nature",
-      "description": "The region offers natural spaces, birdwatching routes and distinctive landscapes in which to switch off."
+      "title": "Ruidera Lagoons",
+      "description": "1 h 10 min away. Fifteen linked lagoons. Ossa de Montiel and the Cave of Montesinos are 1 h 20 min away."
     }
   ],
   "huntingLink": {
-    "text": "La Calerilla is in Villamanrique: 247 km and about 3 h 25 min from Madrid.",
+    "text": "La Calerilla is in Villamanrique, in the same countryside as the estate.",
     "label": "Getting to La Calerilla"
   },
   "cta": {

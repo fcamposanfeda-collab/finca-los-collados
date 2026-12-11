@@ -4,16 +4,20 @@
     "title": "La Mancha que no sale en las guías",
     "subtitle": "Campo de Montiel, Villamanrique, patrimonio íbero y la Mancha más auténtica a pocos kilómetros de Torre de Juan Abad y Villanueva de los Infantes."
   },
-  "intro": "Finca Los Collados de San Miguel está en Villamanrique, Ciudad Real, en Campo de Montiel (Castilla-La Mancha). Es el punto de partida para Villanueva de los Infantes, las Lagunas de Ruidera, Valdepeñas y rutas por La Mancha. Reserve alojamiento y organice su visita con nosotros.",
-  "distancesTitle": "Distancias en coche",
-  "distancesNote": "Kilómetros y tiempos aproximados por carretera desde el casco de Villamanrique. El acceso final a la finca es Camino de los Collados, km 4,4.",
+  "intro": "Finca Los Collados de San Miguel está en Villamanrique, en el Campo de Montiel. Desde el pueblo se sale a Torre de Juan Abad, Villanueva de los Infantes, Montiel, Valdepeñas, las Lagunas de Ruidera o Alcaraz. Todo queda a hora y media como máximo.",
+  "distancesTitle": "A hora y media como máximo",
+  "distancesNote": "Kilómetros y tiempos aproximados en coche desde el casco de Villamanrique. El acceso final a la finca es Camino de los Collados, km 4,4.",
   "distances": [
-    { "place": "Villanueva de los Infantes", "detail": "27 km · 34 min" },
-    { "place": "Lagunas de Ruidera", "detail": "62 km · 1 h 10 min" },
-    { "place": "Valdepeñas", "detail": "60 km · 1 h 5 min" },
-    { "place": "Ciudad Real", "detail": "113 km · 1 h 55 min" },
-    { "place": "Madrid", "detail": "247 km · 3 h 25 min" },
-    { "place": "Jaén / Úbeda-Baeza", "detail": "Jaén 144 km · 2 h; Úbeda 100 km · 1 h 40 min" }
+    { "place": "Torre de Juan Abad", "detail": "9 km · 15 min · casa de Quevedo" },
+    { "place": "Villanueva de los Infantes", "detail": "27 km · 35 min · plaza y conventos" },
+    { "place": "Montiel", "detail": "30 km · 35 min · Castillo de la Estrella" },
+    { "place": "Fuenllana", "detail": "32 km · 40 min · convento de Santo Tomás" },
+    { "place": "Alcaraz", "detail": "57 km · 1 h · villa histórica y sierra" },
+    { "place": "Viso del Marqués", "detail": "54 km · 1 h · palacio y archivo de la Marina" },
+    { "place": "San Carlos del Valle", "detail": "54 km · 1 h 5 min · iglesia barroca" },
+    { "place": "Valdepeñas", "detail": "51 km · 1 h 10 min · bodegas" },
+    { "place": "Lagunas de Ruidera", "detail": "62 km · 1 h 10 min · quince lagunas" },
+    { "place": "Ossa de Montiel", "detail": "77 km · 1 h 20 min · Cueva de Montesinos" }
   ],
   "places": [
     {
@@ -28,27 +32,27 @@
     },
     {
       "id": "torre-de-juan-abad",
-      "title": "Torre de Juan Abad y alrededores",
-      "description": "A pocos kilómetros, en la misma comarca. Referencia cultural y gastronómica de Castilla-La Mancha."
+      "title": "Torre de Juan Abad",
+      "description": "A 15 minutos. Casa de los Señores de la Torre, donde Quevedo escribió parte de su obra."
     },
     {
       "id": "villanueva-de-los-infantes",
       "title": "Villanueva de los Infantes",
-      "description": "Uno de los pueblos más emblemáticos de La Mancha, ligado a la literatura cervantina y al turismo cultural."
+      "description": "A 35 minutos. Plaza Mayor, conventos y el pueblo que se disputa ser el lugar de La Mancha del Quijote."
     },
     {
       "id": "patrimonio",
-      "title": "Patrimonio íbero y ruinas",
-      "description": "Vestigios de más de 2.500 años de historia en la zona: íberos, romanos, visigodos y árabes."
+      "title": "Castillo de Montizón",
+      "description": "Fortaleza del siglo XIII en el término de Villamanrique, entre el olivar y Sierra Morena. Parada de la Ruta del Quijote."
     },
     {
       "id": "lagunas",
-      "title": "Lagunas y naturaleza",
-      "description": "La región ofrece espacios naturales, rutas ornitológicas y paisajes únicos para desconectar."
+      "title": "Lagunas de Ruidera",
+      "description": "A 1 h 10 min. Quince lagunas encadenadas. Ossa de Montiel y la Cueva de Montesinos quedan a 1 h 20 min."
     }
   ],
   "huntingLink": {
-    "text": "La Calerilla está en Villamanrique: 247 km y unas 3 h 25 min desde Madrid.",
+    "text": "La Calerilla está en Villamanrique, en el mismo entorno de la finca.",
     "label": "Cómo llegar a La Calerilla"
   },
   "cta": {

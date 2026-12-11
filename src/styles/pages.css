@@ -120,6 +120,8 @@
 }
 
 .text-image__media {
+  display: flex;
+  align-items: center;
   min-height: 18rem;
   border-radius: var(--radius);
   overflow: hidden;
@@ -364,8 +366,9 @@
   .text-image__media :global(.content-image),
   .text-image__media :global(.content-video),
   .text-image__media :global(.image-carousel) {
-    min-height: 32rem;
-    height: 100%;
+    width: 100%;
+    min-height: 0;
+    height: auto;
     border-radius: 0;
   }
 
