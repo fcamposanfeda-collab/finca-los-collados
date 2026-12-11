@@ -5,7 +5,11 @@
     "subtitle": "Ocho bungalows privados entre encinas y olivos, mesa manchega y cielos abiertos en el corazón del Campo de Montiel.",
     "cta": "Reservar",
     "aria": "Presentación",
-    "ctaPrimary": "Ver disponibilidad"
+    "ctaPrimary": "Ver disponibilidad",
+    "huntIn": "Solicitar jornada en La Calerilla",
+    "huntOut": "Reservar la próxima temporada",
+    "proof": "{rating}/10 · {count} reseñas en Booking.com",
+    "pets": "Perros bienvenidos"
   },
   "intro": {
     "aria": "La finca",
@@ -95,5 +99,63 @@
   "cta": {
     "title": "Su estancia en el Campo de Montiel",
     "text": "Consulte disponibilidad o escríbanos y prepararemos su visita, una celebración íntima o una jornada de empresa."
+  },
+  "pieces": {
+    "stay": {
+      "eyebrow": "La estancia",
+      "title": "Ocho bungalows, un solo silencio",
+      "text": "Cada bungalow tiene entrada propia, porche entre olivos y chimenea. Desayuno incluido, piscina y salón compartidos, y su perro, bienvenido.",
+      "link": "Ver los bungalows",
+      "alt": "Dormitorio de un bungalow con cama de matrimonio"
+    },
+    "season": {
+      "inEyebrow": "Temporada {season} abierta",
+      "inTitle": "Perdiz roja en La Calerilla",
+      "inText": "Ojeo, caza en mano, reclamo y sueltas en el coto de la finca. Se caza, se come y se duerme bajo el mismo techo.",
+      "inCta": "Solicitar jornada",
+      "outEyebrow": "Temporada cerrada",
+      "outTitle": "La próxima temporada en La Calerilla",
+      "outText": "Solicite ya sus fechas de ojeo o caza en mano para la próxima temporada, con Bungalow Suite y mesa en la finca.",
+      "outCta": "Reservar la próxima temporada",
+      "link": "Ver La Calerilla",
+      "alt": "Perdiz roja en el campo de La Calerilla"
+    },
+    "table": {
+      "eyebrow": "La mesa",
+      "title": "Cocina manchega, sin prisa",
+      "text": "Producto de la tierra y recetas de siempre, servidos en la finca para huéspedes, cazadores y grupos.",
+      "cta": "Consultar mesa",
+      "whatsapp": "Hola, quería consultar mesa en Los Collados de San Miguel.",
+      "plates": [
+        "Plato de caza con romero en vajilla con el sello de la finca",
+        "Migas manchegas con huevo frito y pimiento seco",
+        "Postre de hojaldre con crema y el sello de la finca en azúcar glas"
+      ]
+    },
+    "more": {
+      "aria": "Más en la finca",
+      "items": [
+        {
+          "pageKey": "empresas",
+          "label": "Empresas"
+        },
+        {
+          "pageKey": "packs",
+          "label": "Packs"
+        },
+        {
+          "pageKey": "experiencias",
+          "label": "Experiencias"
+        },
+        {
+          "pageKey": "entorno",
+          "label": "Entorno"
+        }
+      ]
+    },
+    "events": {
+      "text": "Celebraciones íntimas: la finca entera para su grupo, hasta 50 personas.",
+      "link": "Ver eventos"
+    }
   }
 }

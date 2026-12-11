@@ -7,19 +7,21 @@ export type NavItem = {
   children?: PageKey[];
 };
 
+/**
+ * Primer nivel: La finca, Alojamiento, Caza, Gastronomía, Eventos.
+ * Experiencias y Entorno cuelgan de La finca; Packs de Alojamiento; Empresas de Eventos.
+ * Contacto y Reservas van aparte en la cabecera (Header.astro).
+ */
 export const mainNav: NavItem[] = [
-  {
-    pageKey: 'alojamiento',
-    children: ['la-finca', 'gastronomia', 'experiencias', 'entorno'],
-  },
+  { pageKey: 'la-finca', children: ['experiencias', 'entorno'] },
+  { pageKey: 'alojamiento', children: ['packs'] },
   {
     pageKey: 'la-calerilla',
     labelKey: 'caza',
     children: ['caza-ojeo-perdiz', 'caza-en-mano', 'caza-estancia', 'caza-como-llegar'],
   },
-  { pageKey: 'empresas' },
-  { pageKey: 'eventos' },
-  { pageKey: 'packs' },
+  { pageKey: 'gastronomia' },
+  { pageKey: 'eventos', children: ['empresas'] },
 ];
 
 export const footerNav: PageKey[] = [

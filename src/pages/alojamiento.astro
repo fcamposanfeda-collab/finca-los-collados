@@ -5,7 +5,8 @@ import TrustBlock from '../components/conversion/TrustBlock.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
 import { business } from '../data/business';
-import { bookingComPropertyUrl, buildPageWhatsAppUrl } from '../data/booking';
+import { bookingComPropertyUrl, buildPageWhatsAppUrl, buildDirectBookingWhatsAppUrl } from '../data/booking';
+import StaySearch from '../components/booking/StaySearch.astro';
 import { useI18n } from '../i18n';
 
 const { locale, copy, t, href } = useI18n(Astro);
@@ -31,7 +32,7 @@ const page = copy.alojamiento as {
   cta: { title: string; text: string };
   alts: Record<string, string>;
 };
-const bookingLabel = (copy.booking as { bookingComLabel: string }).bookingComLabel;
+const stay = (copy.booking as { stay: { submit: string; bookingLink: string } }).stay;
 const whatsapp = buildPageWhatsAppUrl('alojamiento', locale);
 const facts = [
   { value: String(business.numberOfRooms), label: page.intro.facts.rooms },
@@ -69,21 +70,26 @@ const wayLinks = [
   heroEyebrow={page.hero.eyebrow}
   heroImage={images.hero.alojamiento}
   heroImageAlt={page.alts.hero}
-  heroCtaLabel={bookingLabel}
-  heroCtaHref={bookingComPropertyUrl(locale)}
-  heroCtaTrack="booking"
-  heroSecondaryLabel={t('common.whatsapp')}
-  heroSecondaryHref={whatsapp}
-  heroSecondaryTrack="whatsapp"
+  heroCtaLabel={stay.submit}
+  heroCtaHref="#reservar"
+  heroCtaTrack="nav"
+  heroSecondaryLabel={stay.bookingLink}
+  heroSecondaryHref={bookingComPropertyUrl(locale)}
+  heroSecondaryTrack="booking"
   ctaTitle={page.cta.title}
   ctaText={page.cta.text}
-  ctaButtonLabel={bookingLabel}
-  ctaButtonHref={bookingComPropertyUrl(locale)}
-  ctaPrimaryTrack="booking"
-  extraLabel={t('common.whatsapp')}
-  extraHref={whatsapp}
-  extraTrack="whatsapp"
+  ctaButtonLabel={stay.submit}
+  ctaButtonHref={buildDirectBookingWhatsAppUrl({}, locale)}
+  ctaPrimaryTrack="whatsapp"
+  extraLabel={stay.bookingLink}
+  extraHref={bookingComPropertyUrl(locale)}
+  extraTrack="booking"
 >
+  <section class="stay-book" aria-label={stay.submit}>
+    <div class="container">
+      <StaySearch variant="light" source="alojamiento" id="reservar" />
+    </div>
+  </section>
   <section class="section stay-intro">
     <div class="container stay-intro__grid">
       <div class="stay-intro__copy">
@@ -190,6 +196,17 @@ const wayLinks = [
 </ContentPage>
 
 <style>
+  .stay-book {
+    padding-block: 2rem 0.5rem;
+    scroll-margin-top: var(--header-height);
+  }
+
+  .stay-book :global(.stay-search) {
+    padding: 1.25rem;
+    background: var(--color-bg-alt);
+    border-radius: var(--radius);
+  }
+
   .stay-eyebrow {
     color: var(--color-secondary);
   }

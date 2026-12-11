@@ -5,7 +5,11 @@
     "subtitle": "Huit bungalows privés entre chênes verts et oliviers, table manchega et grands ciels au cœur du Campo de Montiel.",
     "cta": "Réserver",
     "aria": "Présentation",
-    "ctaPrimary": "Voir les disponibilités"
+    "ctaPrimary": "Voir les disponibilités",
+    "huntIn": "Demander une journée à La Calerilla",
+    "huntOut": "Réserver la saison prochaine",
+    "proof": "{rating}/10 · {count} avis sur Booking.com",
+    "pets": "Chiens bienvenus"
   },
   "intro": {
     "aria": "Le domaine",
@@ -95,5 +99,63 @@
   "cta": {
     "title": "Votre séjour dans le Campo de Montiel",
     "text": "Consultez les disponibilités ou écrivez-nous : nous préparerons votre visite, une célébration intime ou une journée d’entreprise."
+  },
+  "pieces": {
+    "stay": {
+      "eyebrow": "Le séjour",
+      "title": "Huit bungalows, un seul silence",
+      "text": "Chaque bungalow a son entrée, son porche parmi les oliviers et sa cheminée. Petit-déjeuner inclus, piscine et salon partagés, et votre chien est le bienvenu.",
+      "link": "Voir les bungalows",
+      "alt": "Chambre d’un bungalow avec lit double"
+    },
+    "season": {
+      "inEyebrow": "Saison {season} ouverte",
+      "inTitle": "Perdrix rouge à La Calerilla",
+      "inText": "Battue, chasse devant soi, chasse au poste et lâchers sur la chasse du domaine. On chasse, on dîne et on dort sous le même toit.",
+      "inCta": "Demander une journée",
+      "outEyebrow": "Saison fermée",
+      "outTitle": "La saison prochaine à La Calerilla",
+      "outText": "Demandez dès maintenant vos dates de battue ou de chasse devant soi pour la saison prochaine, avec Bungalow Suite et table au domaine.",
+      "outCta": "Réserver la saison prochaine",
+      "link": "Voir La Calerilla",
+      "alt": "Perdrix rouge dans les champs de La Calerilla"
+    },
+    "table": {
+      "eyebrow": "La table",
+      "title": "Cuisine de la Manche, sans hâte",
+      "text": "Produits du terroir et recettes de toujours, servis au domaine pour les hôtes, les chasseurs et les groupes.",
+      "cta": "Réserver une table",
+      "whatsapp": "Bonjour, je souhaite me renseigner pour une table à Los Collados de San Miguel.",
+      "plates": [
+        "Plat de gibier au romarin dans une vaisselle au sceau du domaine",
+        "Migas de la Manche, œuf au plat et piment séché",
+        "Dessert feuilleté à la crème avec le sceau du domaine en sucre glace"
+      ]
+    },
+    "more": {
+      "aria": "Aussi au domaine",
+      "items": [
+        {
+          "pageKey": "empresas",
+          "label": "Entreprises"
+        },
+        {
+          "pageKey": "packs",
+          "label": "Formules"
+        },
+        {
+          "pageKey": "experiencias",
+          "label": "Expériences"
+        },
+        {
+          "pageKey": "entorno",
+          "label": "Alentours"
+        }
+      ]
+    },
+    "events": {
+      "text": "Célébrations intimes : tout le domaine pour votre groupe, jusqu’à 50 personnes.",
+      "link": "Voir les événements"
+    }
   }
 }

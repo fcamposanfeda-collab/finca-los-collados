@@ -54,5 +54,16 @@
     "title": "Moteur de réservation direct",
     "pending": "Réservation directe en préparation.",
     "pendingText": "Utilisez le moteur de dates ci-dessus, Booking.com, WhatsApp ou le téléphone. Dès que le calendrier synchronisé avec Booking.com sera connecté, le moteur apparaîtra ici automatiquement."
+  },
+  "stay": {
+    "label": "Préparez votre séjour",
+    "checkIn": "Arrivée",
+    "checkOut": "Départ",
+    "adults": "Adultes",
+    "submit": "Réserver en direct",
+    "perk": "Remise pour réservation directe : nous confirmons disponibilités et prix final sur WhatsApp.",
+    "bookingLink": "Voir les tarifs sur Booking.com",
+    "dateError": "Le départ doit être postérieur à l’arrivée.",
+    "directRequest": "Bonjour, je souhaite réserver directement auprès du domaine (remise pour réservation directe)."
   }
 }

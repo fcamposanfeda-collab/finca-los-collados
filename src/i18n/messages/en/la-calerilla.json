@@ -58,7 +58,7 @@
   "seasonBody": "General shooting season: {start} to {end}.",
   "seasonItems": [
     "Cock-call: 10 January to 20 February 2027 below 800 m, or 23 January to 5 March 2027 in the other bands of the shooting order.",
-    "TODO_DATO: which altitude band applies to Villamanrique.",
+    "Exact call-hunting dates for Villamanrique are confirmed when you request the day.",
     "Shooting desk: info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
   "galleryTitle": "La Calerilla",
@@ -93,5 +93,20 @@
         "duration": "PT37S"
       }
     ]
+  },
+  "quick": {
+    "title": "Quick request",
+    "intro": "Three details and we reply on WhatsApp with availability and the dossier. Prices are confirmed once you send your dates.",
+    "date": "Preferred date",
+    "pegs": "Pegs",
+    "lodging": "Staying on the estate?",
+    "yes": "Yes, in the bungalows",
+    "no": "No lodging",
+    "submit": "Request a day",
+    "full": "I prefer the full request form",
+    "message": "Hello, I would like to request a shooting day at La Calerilla.",
+    "lineDate": "Date: {value}",
+    "linePegs": "Pegs: {value}",
+    "lineLodging": "Lodging: {value}"
   }
 }

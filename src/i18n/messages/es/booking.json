@@ -54,5 +54,16 @@
     "title": "Motor de reservas directo",
     "pending": "Reserva directa en preparación.",
     "pendingText": "Use el buscador de fechas superior, Booking.com, WhatsApp o teléfono. En cuanto conectemos el calendario sincronizado con Booking.com, el motor aparecerá aquí automáticamente."
+  },
+  "stay": {
+    "label": "Reserve su estancia",
+    "checkIn": "Entrada",
+    "checkOut": "Salida",
+    "adults": "Adultos",
+    "submit": "Reservar directo",
+    "perk": "Descuento por reserva directa: le confirmamos disponibilidad y precio final por WhatsApp.",
+    "bookingLink": "Ver tarifas en Booking.com",
+    "dateError": "La fecha de salida debe ser posterior a la de entrada.",
+    "directRequest": "Hola, quiero reservar directamente con la finca (descuento por reserva directa)."
   }
 }

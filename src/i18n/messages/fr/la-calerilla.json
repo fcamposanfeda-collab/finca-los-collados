@@ -58,7 +58,7 @@
   "seasonBody": "Saison générale de chasse : du {start} au {end}.",
   "seasonItems": [
     "Chasse au poste de coq : du 10 janvier au 20 février 2027 en dessous de 800 m, ou du 23 janvier au 5 mars 2027 dans les autres tranches de l’arrêté.",
-    "TODO_DATO : tranche d’altitude qui correspond à Villamanrique.",
+    "Les dates exactes de chasse au poste à Villamanrique sont confirmées lors de la demande.",
     "Contact chasse : info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
   "galleryTitle": "La Calerilla",
@@ -93,5 +93,20 @@
         "duration": "PT37S"
       }
     ]
+  },
+  "quick": {
+    "title": "Demande rapide",
+    "intro": "Trois informations et nous répondons sur WhatsApp avec disponibilités et dossier. Le prix est confirmé à réception des dates.",
+    "date": "Date souhaitée",
+    "pegs": "Postes",
+    "lodging": "Avec hébergement ?",
+    "yes": "Oui, dans les bungalows",
+    "no": "Sans hébergement",
+    "submit": "Demander une journée",
+    "full": "Je préfère la demande complète",
+    "message": "Bonjour, je souhaite demander une journée de chasse à La Calerilla.",
+    "lineDate": "Date : {value}",
+    "linePegs": "Postes : {value}",
+    "lineLodging": "Hébergement : {value}"
   }
 }

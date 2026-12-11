@@ -5,7 +5,11 @@
     "subtitle": "Eight private bungalows among holm oaks and olive groves, Manchegan cooking and open skies in the heart of Campo de Montiel.",
     "cta": "Book now",
     "aria": "Introduction",
-    "ctaPrimary": "Check availability"
+    "ctaPrimary": "Check availability",
+    "huntIn": "Request a day at La Calerilla",
+    "huntOut": "Book next season",
+    "proof": "{rating}/10 · {count} reviews on Booking.com",
+    "pets": "Dogs welcome"
   },
   "intro": {
     "aria": "The estate",
@@ -95,5 +99,63 @@
   "cta": {
     "title": "Your stay in Campo de Montiel",
     "text": "Check availability or write to us and we will plan your visit, an intimate celebration or a company day."
+  },
+  "pieces": {
+    "stay": {
+      "eyebrow": "The stay",
+      "title": "Eight bungalows, one silence",
+      "text": "Each bungalow has its own entrance, a porch among the olive trees and a fireplace. Breakfast included, shared pool and lounge, and your dog is welcome.",
+      "link": "See the bungalows",
+      "alt": "Bungalow bedroom with a double bed"
+    },
+    "season": {
+      "inEyebrow": "{season} season open",
+      "inTitle": "Red-legged partridge at La Calerilla",
+      "inText": "Driven partridge shooting, walked-up days, call hunting and releases on the estate’s own shoot. Shoot, dine and sleep under one roof.",
+      "inCta": "Request a day",
+      "outEyebrow": "Season closed",
+      "outTitle": "Next season at La Calerilla",
+      "outText": "Request your driven or walked-up dates for next season now, with a Bungalow Suite and dinner on the estate.",
+      "outCta": "Book next season",
+      "link": "See La Calerilla",
+      "alt": "Red-legged partridge in the fields of La Calerilla"
+    },
+    "table": {
+      "eyebrow": "The table",
+      "title": "La Mancha cooking, unhurried",
+      "text": "Local produce and traditional recipes, served on the estate for guests, shooting parties and groups.",
+      "cta": "Ask about dining",
+      "whatsapp": "Hello, I would like to ask about dining at Los Collados de San Miguel.",
+      "plates": [
+        "Game dish with rosemary on tableware bearing the estate seal",
+        "La Mancha migas with a fried egg and dried pepper",
+        "Puff-pastry dessert with cream and the estate seal in icing sugar"
+      ]
+    },
+    "more": {
+      "aria": "More at the estate",
+      "items": [
+        {
+          "pageKey": "empresas",
+          "label": "Corporate"
+        },
+        {
+          "pageKey": "packs",
+          "label": "Packages"
+        },
+        {
+          "pageKey": "experiencias",
+          "label": "Experiences"
+        },
+        {
+          "pageKey": "entorno",
+          "label": "Surroundings"
+        }
+      ]
+    },
+    "events": {
+      "text": "Intimate celebrations: the whole estate for your group, up to 50 people.",
+      "link": "See events"
+    }
   }
 }

@@ -1,0 +1,200 @@
+---
+import { booking } from '../../data/booking';
+import { localeMeta, useI18n } from '../../i18n';
+
+interface Props {
+  source?: string;
+}
+
+const { source = 'hunting-quick' } = Astro.props;
+const { locale, copy } = useI18n(Astro);
+const quick = (copy['la-calerilla'] as {
+  quick: {
+    title: string;
+    intro: string;
+    date: string;
+    pegs: string;
+    lodging: string;
+    yes: string;
+    no: string;
+    submit: string;
+    full: string;
+    message: string;
+    lineDate: string;
+    linePegs: string;
+    lineLodging: string;
+  };
+}).quick;
+const meta = localeMeta[locale];
+const today = new Date().toISOString().slice(0, 10);
+---
+
+<section class="hunt-quick" aria-labelledby="hunt-quick-title">
+  <div class="container">
+    <form
+      class="hunt-quick__form"
+      data-hunt-quick
+      data-wa-phone={booking.whatsapp.phone}
+      data-message={quick.message}
+      data-line-date={quick.lineDate}
+      data-line-pegs={quick.linePegs}
+      data-line-lodging={quick.lineLodging}
+      data-date-locale={meta.dateLocale}
+      novalidate
+    >
+      <div class="hunt-quick__head">
+        <h2 id="hunt-quick-title" class="hunt-quick__title">{quick.title}</h2>
+        <p class="hunt-quick__intro">{quick.intro}</p>
+      </div>
+      <div class="hunt-quick__fields">
+        <div class="hunt-quick__field">
+          <label for="hq-date">{quick.date}</label>
+          <input id="hq-date" name="date" type="date" min={today} lang={meta.htmlLang} />
+        </div>
+        <div class="hunt-quick__field">
+          <label for="hq-pegs">{quick.pegs}</label>
+          <input id="hq-pegs" name="pegs" type="number" min="1" max="50" inputmode="numeric" />
+        </div>
+        <div class="hunt-quick__field">
+          <label for="hq-lodging">{quick.lodging}</label>
+          <select id="hq-lodging" name="lodging">
+            <option value={quick.yes} selected>{quick.yes}</option>
+            <option value={quick.no}>{quick.no}</option>
+          </select>
+        </div>
+        <button type="submit" class="btn hunt-quick__submit" data-track="dossier_request" data-track-source={source}>
+          {quick.submit}
+        </button>
+      </div>
+      <a href="#solicitud-caza" class="hunt-quick__full" data-track="dossier" data-track-source={source}>{quick.full}</a>
+    </form>
+  </div>
+</section>
+
+<script>
+  import { whatsAppTextUrl } from '../../data/booking-url';
+
+  document.querySelectorAll<HTMLFormElement>('[data-hunt-quick]').forEach((form) => {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const ds = form.dataset;
+      const data = new FormData(form);
+      const date = String(data.get('date') ?? '');
+      const pegs = String(data.get('pegs') ?? '');
+      const lodging = String(data.get('lodging') ?? '');
+      const fill = (tpl: string | undefined, value: string) => (tpl ?? '').replace('{value}', value);
+      let dateLabel = '';
+      if (date) {
+        const [y, m, d] = date.split('-').map(Number);
+        dateLabel = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString(ds.dateLocale ?? 'es-ES', {
+          day: 'numeric',
+          month: 'long',
+          year: 'numeric',
+          timeZone: 'UTC',
+        });
+      }
+      const lines = [
+        ds.message ?? '',
+        dateLabel ? fill(ds.lineDate, dateLabel) : '',
+        pegs ? fill(ds.linePegs, pegs) : '',
+        lodging ? fill(ds.lineLodging, lodging) : '',
+      ].filter(Boolean);
+      window.open(whatsAppTextUrl(ds.waPhone ?? '', lines.join('\n')), '_blank', 'noopener');
+    });
+  });
+</script>
+
+<style>
+  .hunt-quick {
+    padding-block: 2rem;
+  }
+
+  .hunt-quick__form {
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--color-bg-alt);
+    border-left: 3px solid var(--color-accent);
+  }
+
+  .hunt-quick__title {
+    margin: 0 0 0.4rem;
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 400;
+  }
+
+  .hunt-quick__intro {
+    margin: 0;
+    max-width: 40rem;
+    color: var(--color-muted);
+  }
+
+  .hunt-quick__fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: end;
+  }
+
+  .hunt-quick__field {
+    display: grid;
+    gap: 0.3rem;
+    min-width: 0;
+  }
+
+  .hunt-quick__field:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .hunt-quick__field label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+
+  .hunt-quick__field input,
+  .hunt-quick__field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 3rem;
+    padding: 0.55rem 0.7rem;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  .hunt-quick__submit {
+    grid-column: 1 / -1;
+    min-height: 3rem;
+  }
+
+  .hunt-quick__full {
+    justify-self: start;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .hunt-quick input:focus-visible,
+  .hunt-quick select:focus-visible,
+  .hunt-quick a:focus-visible,
+  .hunt-quick .btn:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  @media (min-width: 900px) {
+    .hunt-quick__fields {
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 1.2fr) auto;
+    }
+
+    .hunt-quick__field:first-child,
+    .hunt-quick__submit {
+      grid-column: auto;
+    }
+  }
+</style>

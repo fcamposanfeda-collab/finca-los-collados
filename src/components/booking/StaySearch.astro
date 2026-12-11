@@ -1,0 +1,338 @@
+---
+import { booking, bookingComPropertyUrl } from '../../data/booking';
+import { localeMeta, useI18n } from '../../i18n';
+
+interface Props {
+  /** `hero`: sobre la foto (texto claro). `light`: sobre fondo crema. */
+  variant?: 'hero' | 'light';
+  /** Valor de data-track-source para medir de dónde sale la reserva. */
+  source?: string;
+  id?: string;
+}
+
+const { variant = 'light', source = 'stay-search', id = 'reservar' } = Astro.props;
+const { locale, copy } = useI18n(Astro);
+const stay = (copy.booking as {
+  stay: {
+    label: string;
+    checkIn: string;
+    checkOut: string;
+    adults: string;
+    submit: string;
+    perk: string;
+    bookingLink: string;
+    dateError: string;
+    directRequest: string;
+  };
+  whatsappCheckIn: string;
+  whatsappCheckOut: string;
+  whatsappAdults: string;
+}).stay;
+const lines = copy.booking as { whatsappCheckIn: string; whatsappCheckOut: string; whatsappAdults: string };
+const meta = localeMeta[locale];
+const today = new Date().toISOString().slice(0, 10);
+const prefix = `${id}-`;
+---
+
+<form
+  id={id}
+  class:list={['stay-search', `stay-search--${variant}`]}
+  data-stay-search
+  data-property-url={booking.bookingCom.propertyUrl}
+  data-booking-lang={meta.bookingLang}
+  data-room-count={booking.accommodation.roomCount}
+  data-max-per-room={booking.accommodation.maxAdultsPerRoom}
+  data-wa-phone={booking.whatsapp.phone}
+  data-wa-intro={stay.directRequest}
+  data-wa-checkin={lines.whatsappCheckIn}
+  data-wa-checkout={lines.whatsappCheckOut}
+  data-wa-adults={lines.whatsappAdults}
+  data-date-locale={meta.dateLocale}
+  data-date-error={stay.dateError}
+  novalidate
+>
+  <p class="stay-search__label">{stay.label}</p>
+  <div class="stay-search__row">
+    <div class="stay-search__field">
+      <label for={`${prefix}checkin`}>{stay.checkIn}</label>
+      <input id={`${prefix}checkin`} name="checkIn" type="date" min={today} lang={meta.htmlLang} />
+    </div>
+    <div class="stay-search__field">
+      <label for={`${prefix}checkout`}>{stay.checkOut}</label>
+      <input id={`${prefix}checkout`} name="checkOut" type="date" min={today} lang={meta.htmlLang} />
+    </div>
+    <div class="stay-search__field stay-search__field--adults">
+      <label for={`${prefix}adults`}>{stay.adults}</label>
+      <select id={`${prefix}adults`} name="adults">
+        {
+          Array.from({ length: booking.accommodation.maxAdults }, (_, i) => i + 1).map((n) => (
+            <option value={n} selected={n === 2}>{n}</option>
+          ))
+        }
+      </select>
+    </div>
+    <button type="submit" class="btn stay-search__submit" data-track="whatsapp" data-track-source={source}>
+      {stay.submit}
+    </button>
+  </div>
+  <p class="stay-search__error" role="alert" data-stay-error hidden></p>
+  <p class="stay-search__note">
+    <span>{stay.perk}</span>
+    <a
+      href={bookingComPropertyUrl(locale)}
+      class="stay-search__booking"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-stay-booking
+      data-track="booking"
+      data-track-source={source}
+    >
+      {stay.bookingLink}
+    </a>
+  </p>
+</form>
+
+<script>
+  import { bookingComSearchUrl, whatsAppTextUrl, type StayDates } from '../../data/booking-url';
+
+  function formatDay(iso: string, locale: string): string {
+    const [y, m, d] = iso.split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString(locale, {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'UTC',
+    });
+  }
+
+  function fill(template: string, key: string, value: string): string {
+    return template.replace(`{${key}}`, value);
+  }
+
+  document.querySelectorAll<HTMLFormElement>('[data-stay-search]').forEach((form) => {
+    const ds = form.dataset;
+    const checkIn = form.querySelector<HTMLInputElement>('input[name="checkIn"]');
+    const checkOut = form.querySelector<HTMLInputElement>('input[name="checkOut"]');
+    const adults = form.querySelector<HTMLSelectElement>('select[name="adults"]');
+    const bookingLink = form.querySelector<HTMLAnchorElement>('[data-stay-booking]');
+    const errorEl = form.querySelector<HTMLElement>('[data-stay-error]');
+
+    const read = (): StayDates => ({
+      checkIn: checkIn?.value || undefined,
+      checkOut: checkOut?.value || undefined,
+      adults: Number(adults?.value || 0) || undefined,
+    });
+
+    const valid = (dates: StayDates): boolean =>
+      !(dates.checkIn && dates.checkOut && dates.checkOut <= dates.checkIn);
+
+    const sync = () => {
+      const dates = read();
+      if (checkIn?.value && checkOut) {
+        checkOut.min = checkIn.value;
+      }
+      const ok = valid(dates);
+      if (errorEl) {
+        errorEl.hidden = ok;
+        errorEl.textContent = ok ? '' : ds.dateError ?? '';
+      }
+      if (bookingLink && ok) {
+        bookingLink.href = bookingComSearchUrl(dates, {
+          propertyUrl: ds.propertyUrl ?? '',
+          bookingLang: ds.bookingLang ?? 'es',
+          roomCount: Number(ds.roomCount ?? 8),
+          maxAdultsPerRoom: Number(ds.maxPerRoom ?? 2),
+        });
+      }
+      return { dates, ok };
+    };
+
+    form.addEventListener('change', sync);
+    form.addEventListener('input', sync);
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const { dates, ok } = sync();
+      if (!ok) {
+        checkOut?.focus();
+        return;
+      }
+      const locale = ds.dateLocale ?? 'es-ES';
+      const lines = [
+        ds.waIntro ?? '',
+        dates.checkIn ? fill(ds.waCheckin ?? '', 'date', formatDay(dates.checkIn, locale)) : '',
+        dates.checkOut ? fill(ds.waCheckout ?? '', 'date', formatDay(dates.checkOut, locale)) : '',
+        dates.adults ? fill(ds.waAdults ?? '', 'count', String(dates.adults)) : '',
+      ].filter(Boolean);
+      window.open(whatsAppTextUrl(ds.waPhone ?? '', lines.join('\n')), '_blank', 'noopener');
+    });
+
+    sync();
+  });
+</script>
+
+<style>
+  .stay-search {
+    scroll-margin-top: calc(var(--header-height) + 1rem);
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+  }
+
+  .stay-search__label {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: var(--letter-eyebrow);
+    text-transform: uppercase;
+  }
+
+  .stay-search__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: end;
+  }
+
+  .stay-search__field {
+    display: grid;
+    gap: 0.3rem;
+    min-width: 0;
+  }
+
+  .stay-search__field label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+
+  .stay-search__field input,
+  .stay-search__field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 3rem;
+    padding: 0.55rem 0.7rem;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  .stay-search__field input:focus-visible,
+  .stay-search__field select:focus-visible,
+  .stay-search a:focus-visible,
+  .stay-search .btn:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  .stay-search__submit {
+    min-height: 3rem;
+    white-space: nowrap;
+  }
+
+  .stay-search__error {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .stay-search__note {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  .stay-search__booking {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .stay-search--hero {
+    color: var(--color-on-dark);
+  }
+
+  .stay-search--hero .stay-search__label {
+    color: var(--color-accent);
+  }
+
+  .stay-search--hero .stay-search__field label {
+    color: var(--color-on-dark);
+  }
+
+  .stay-search--hero .stay-search__note span {
+    color: rgb(244 239 230 / 0.92);
+  }
+
+  .stay-search--hero .stay-search__error {
+    color: #f3d9a6;
+  }
+
+  .stay-search--light {
+    color: var(--color-text);
+  }
+
+  .stay-search--light .stay-search__label {
+    color: var(--color-secondary);
+  }
+
+  .stay-search--light .stay-search__note span {
+    color: var(--color-muted);
+  }
+
+  .stay-search--light .stay-search__error {
+    color: #8a2c1d;
+  }
+
+  @media (max-width: 559px) {
+    .stay-search__row {
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    }
+
+    .stay-search__row .stay-search__field:nth-child(1),
+    .stay-search__row .stay-search__field:nth-child(2) {
+      grid-column: span 1;
+    }
+
+    .stay-search__row {
+      grid-template-areas:
+        'in out'
+        'adults submit';
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .stay-search__row > :nth-child(1) { grid-area: in; }
+    .stay-search__row > :nth-child(2) { grid-area: out; }
+    .stay-search__row > :nth-child(3) { grid-area: adults; }
+    .stay-search__row > :nth-child(4) { grid-area: submit; }
+
+    .stay-search--hero .stay-search__label {
+      display: none;
+    }
+
+    .stay-search__note {
+      font-size: 0.875rem;
+    }
+  }
+
+  @media (min-width: 560px) and (max-width: 899px) {
+    .stay-search__row {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .stay-search__submit {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .stay-search__row {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.2fr) minmax(0, 0.7fr) auto;
+    }
+  }
+</style>

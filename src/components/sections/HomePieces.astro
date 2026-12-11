@@ -1,0 +1,382 @@
+---
+import { images } from '../../data/images';
+import { hunting, isInGeneralHuntingSeason } from '../../data/hunting';
+import { buildWhatsAppTextUrl } from '../../data/booking';
+import OptimizedImage from '../ui/OptimizedImage.astro';
+import { useI18n, type PageKey } from '../../i18n';
+
+const { href, copy } = useI18n(Astro);
+const pieces = copy.home.pieces as {
+  stay: { eyebrow: string; title: string; text: string; link: string; alt: string };
+  season: {
+    inEyebrow: string;
+    inTitle: string;
+    inText: string;
+    inCta: string;
+    outEyebrow: string;
+    outTitle: string;
+    outText: string;
+    outCta: string;
+    link: string;
+    alt: string;
+  };
+  table: { eyebrow: string; title: string; text: string; cta: string; whatsapp: string; plates: string[] };
+  more: { aria: string; items: { pageKey: PageKey; label: string }[] };
+  events: { text: string; link: string };
+};
+/** Platos elegidos por la propiedad: caza con romero, migas con huevo y hojaldre con el sello. */
+const plateSrcs = [
+  { src: images.gastronomia.perdiz },
+  { src: images.gastronomia.migas },
+  { src: images.gastronomia.milhojas },
+];
+const plates = plateSrcs.map((plate, i) => ({ ...plate, alt: pieces.table.plates[i] ?? '' }));
+const inSeason = isInGeneralHuntingSeason();
+const season = pieces.season;
+const seasonLabel = (text: string) => text.replace('{season}', hunting.seasonLabel);
+const huntHref = `${href('la-calerilla')}#solicitud-caza`;
+---
+
+<section class="piece" aria-labelledby="piece-stay-title">
+  <div class="piece__media">
+    <OptimizedImage src={images.hero.alojamiento} alt={pieces.stay.alt} sizes="(min-width: 900px) 50vw, 100vw" />
+  </div>
+  <div class="piece__body">
+    <p class="piece__eyebrow">{pieces.stay.eyebrow}</p>
+    <h2 id="piece-stay-title" class="piece__title">{pieces.stay.title}</h2>
+    <p class="piece__text">{pieces.stay.text}</p>
+    <a href={href('alojamiento')} class="piece__link" data-track="nav" data-track-source="home-stay">
+      {pieces.stay.link}<span aria-hidden="true"> →</span>
+    </a>
+  </div>
+</section>
+
+<section
+  class="piece piece--reverse piece--dark"
+  aria-label="La Calerilla"
+  data-season-piece
+  data-season-start={hunting.general.start}
+  data-season-end={hunting.general.end}
+>
+  <div class="piece__media">
+    <OptimizedImage src={images.laCalerilla.perdizRoja} alt={season.alt} sizes="(min-width: 900px) 50vw, 100vw" />
+  </div>
+  <div class="piece__body">
+    <div data-season-state="in" hidden={!inSeason}>
+      <p class="piece__eyebrow">{seasonLabel(season.inEyebrow)}</p>
+      <h2 class="piece__title">{season.inTitle}</h2>
+      <p class="piece__text">{season.inText}</p>
+      <a href={huntHref} class="btn piece__btn" data-track="dossier" data-track-source="home-season">{season.inCta}</a>
+    </div>
+    <div data-season-state="out" hidden={inSeason}>
+      <p class="piece__eyebrow">{season.outEyebrow}</p>
+      <h2 class="piece__title">{season.outTitle}</h2>
+      <p class="piece__text">{season.outText}</p>
+      <a href={huntHref} class="btn piece__btn" data-track="dossier" data-track-source="home-season">{season.outCta}</a>
+    </div>
+    <a href={href('la-calerilla')} class="piece__link" data-track="nav" data-track-source="home-season">
+      {season.link}<span aria-hidden="true"> →</span>
+    </a>
+  </div>
+</section>
+
+<section class="table-piece section" aria-labelledby="piece-table-title">
+  <div class="container table-piece__inner">
+    <div class="table-piece__head">
+      <p class="piece__eyebrow">{pieces.table.eyebrow}</p>
+      <h2 id="piece-table-title" class="piece__title">{pieces.table.title}</h2>
+      <p class="piece__text">{pieces.table.text}</p>
+      <a
+        href={buildWhatsAppTextUrl(pieces.table.whatsapp)}
+        class="btn btn--outline table-piece__cta"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-track="whatsapp"
+        data-track-source="home-table"
+      >
+        {pieces.table.cta}
+      </a>
+    </div>
+    <ul class="table-piece__plates">
+      {
+        plates.map((plate) => (
+          <li>
+            <figure>
+              <OptimizedImage src={plate.src} alt="" sizes="(min-width: 900px) 22vw, 33vw" />
+              <figcaption>{plate.alt}</figcaption>
+            </figure>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="home-more" aria-label={pieces.more.aria}>
+  <div class="container home-more__inner">
+    <p class="home-more__events">
+      {pieces.events.text}
+      <a href={href('eventos')} data-track="nav" data-track-source="home-events">{pieces.events.link}<span aria-hidden="true"> →</span></a>
+    </p>
+    <ul class="home-more__links">
+      {
+        pieces.more.items.map((item) => (
+          <li>
+            <a href={href(item.pageKey)} data-track="nav" data-track-source="home-more">{item.label}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-season-piece]').forEach((piece) => {
+    const today = new Date().toISOString().slice(0, 10);
+    const open = today >= (piece.dataset.seasonStart ?? '') && today <= (piece.dataset.seasonEnd ?? '');
+    piece.querySelectorAll<HTMLElement>('[data-season-state]').forEach((block) => {
+      const isIn = block.dataset.seasonState === 'in';
+      block.hidden = isIn ? !open : open;
+    });
+  });
+</script>
+
+<style>
+  .piece {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    background: var(--color-bg);
+  }
+
+  .piece__media {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+
+  .piece__media :global(picture),
+  .piece__media :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .piece__body {
+    display: grid;
+    align-content: center;
+    justify-items: start;
+    gap: 0;
+    padding: clamp(2.5rem, 7vw, 6rem) clamp(1.5rem, 6vw, 5rem);
+  }
+
+  .piece__body > div {
+    display: grid;
+    justify-items: start;
+  }
+
+  .piece__body > div[hidden] {
+    display: none;
+  }
+
+  .piece__eyebrow {
+    margin: 0 0 0.85rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: var(--letter-eyebrow);
+    text-transform: uppercase;
+    color: var(--color-secondary);
+  }
+
+  .piece__title {
+    margin: 0 0 1rem;
+    max-width: 18ch;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.12;
+    color: var(--color-text);
+  }
+
+  .piece__text {
+    margin: 0 0 1.75rem;
+    max-width: 30rem;
+    color: var(--color-muted);
+  }
+
+  .piece__btn {
+    margin-bottom: 1.25rem;
+  }
+
+  .piece__link {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-accent);
+    padding-bottom: 0.15rem;
+  }
+
+  .piece__link:focus-visible,
+  .piece__btn:focus-visible,
+  .table-piece a:focus-visible,
+  .home-more a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  .piece--dark {
+    background: var(--color-primary);
+  }
+
+  .piece--dark .piece__eyebrow {
+    color: var(--color-accent);
+  }
+
+  .piece--dark .piece__title {
+    color: var(--color-on-dark);
+  }
+
+  .piece--dark .piece__text {
+    color: rgb(244 239 230 / 0.86);
+  }
+
+  .piece--dark .piece__btn {
+    color: var(--color-text);
+    background: var(--color-on-dark);
+    border-color: var(--color-on-dark);
+  }
+
+  .piece--dark .piece__btn:hover {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+
+  .piece--dark .piece__link {
+    color: var(--color-on-dark);
+  }
+
+  @media (min-width: 900px) {
+    .piece {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      min-height: min(44rem, 85vh);
+    }
+
+    .piece__media {
+      aspect-ratio: auto;
+      min-height: 100%;
+    }
+
+    .piece--reverse .piece__media {
+      order: 2;
+    }
+  }
+
+  .table-piece {
+    background: var(--color-bg-alt);
+  }
+
+  .table-piece__inner {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .table-piece__head {
+    display: grid;
+    justify-items: start;
+  }
+
+  .table-piece__plates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .table-piece__plates figure {
+    margin: 0;
+  }
+
+  .table-piece__plates :global(picture),
+  .table-piece__plates :global(img) {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+  }
+
+  .table-piece__plates figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--color-muted);
+  }
+
+  @media (min-width: 900px) {
+    .table-piece__inner {
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: 4rem;
+    }
+
+    .table-piece__plates {
+      gap: 1.25rem;
+    }
+  }
+
+  .home-more {
+    padding-block: clamp(2.5rem, 6vw, 4rem);
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .home-more__inner {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .home-more__events {
+    margin: 0;
+    max-width: 44rem;
+    font-family: var(--font-heading);
+    font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+    line-height: 1.35;
+    color: var(--color-text);
+  }
+
+  .home-more__events a {
+    display: inline-block;
+    margin-left: 0.4rem;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-accent);
+  }
+
+  .home-more__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .home-more__links a {
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: var(--letter-eyebrow);
+    text-transform: uppercase;
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .home-more__links a:hover {
+    color: var(--color-primary);
+  }
+</style>
