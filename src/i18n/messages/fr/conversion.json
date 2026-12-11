@@ -6,6 +6,7 @@
   "barDossier": "Dossier",
   "barWhatsapp": "WhatsApp",
   "barCall": "Appeler",
+  "directPerk": {"label": "Remise pour réservation directe.", "whatsapp": "Réservez par WhatsApp", "or": " ou par ", "phone": "téléphone"},
   "playVideo": "Lire la vidéo",
   "pauseVideo": "Mettre la vidéo en pause",
   "videoCredit": "Vidéo : Certeros Ballesteros · Huntser",

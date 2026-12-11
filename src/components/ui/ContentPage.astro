@@ -31,6 +31,7 @@ interface Props {
   ctaButtonLabel?: string;
   ctaButtonHref?: string;
   ctaPrimaryTrack?: string;
+  directPerk?: boolean;
   extraLabel?: string;
   extraHref?: string;
   extraTrack?: string;
@@ -71,6 +72,7 @@ const {
   ctaButtonLabel,
   ctaButtonHref,
   ctaPrimaryTrack,
+  directPerk = false,
   extraLabel,
   extraHref,
   extraTrack,
@@ -133,6 +135,7 @@ const {
           buttonLabel={ctaButtonLabel}
           buttonHref={ctaButtonHref}
           primaryTrack={ctaPrimaryTrack}
+          perk={directPerk}
           extraLabel={extraLabel}
           extraHref={extraHref}
           extraTrack={extraTrack}
