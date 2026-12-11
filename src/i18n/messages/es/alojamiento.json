@@ -4,47 +4,82 @@
     "title": "En el corazón de La Mancha, lejos de todo",
     "subtitle": "Bungalows diseñados para el descanso y la privacidad en plena naturaleza manchega. Pet friendly."
   },
-  "intro": "Finca Los Collados de San Miguel es una finca rural privada con 8 bungalows pet friendly en Villamanrique, Ciudad Real, en Campo de Montiel. Alojamos hasta 16 adultos, con desayuno, Wi-Fi y piscina. Reserve en Booking.com o consúltenos por WhatsApp.",
-  "capacity": {
-    "title": "Capacidad",
-    "items": [
-      "Hasta 16 adultos en alojamiento (8 bungalows)",
-      "Bungalows independientes: 2 adultos por unidad",
-      "Posibilidad de niños según configuración de la reserva",
-      "Mascotas bienvenidas (pet friendly)",
-      "Ideal para grupos pequeños, familias y empresas",
-      "Opción de alquilar la finca completa"
-    ]
+  "intro": {
+    "eyebrow": "Ocho bungalows independientes",
+    "title": "La intimidad de una casa, el servicio de una finca",
+    "text": "Cada bungalow tiene su propia entrada, su porche entre olivos y chimenea en el dormitorio. Fuera, 8 bungalows comparten el salón, la piscina y el silencio de Campo de Montiel. Alojamos hasta 16 adultos, con desayuno incluido y mascotas bienvenidas.",
+    "facts": {
+      "rooms": "bungalows independientes",
+      "guests": "adultos en total",
+      "rating": "valoración en Booking.com ({count} reseñas)"
+    }
   },
-  "amenitiesTitle": "Servicios incluidos",
-  "amenities": [
+  "room": {
+    "eyebrow": "El bungalow",
+    "title": "Pensado para descansar",
+    "text": "Madera, lino y luz natural. Cama de matrimonio con carta de almohadas, chimenea para las noches de invierno y ducha efecto lluvia. Al salir, el porche y el olivar.",
+    "inside": "En cada bungalow",
+    "estate": "En la finca"
+  },
+  "amenitiesRoom": [
     "Cama de matrimonio",
-    "Amenities",
-    "Smart TV",
     "Chimenea en la habitación",
-    "Wi-Fi gratuito",
-    "Minibar",
     "Ducha efecto lluvia",
-    "Carta de almohadas\n(bajo disponibilidad)",
-    "Aire acondicionado",
-    "Calefacción",
-    "Porche exterior",
+    "Carta de almohadas (bajo disponibilidad)",
+    "Amenities",
+    "Minibar",
+    "Smart TV",
     "Teléfono",
-    "Desayuno incluido",
-    "Zonas comunes y piscina"
+    "Aire acondicionado y calefacción",
+    "Porche exterior"
   ],
-  "huntingLink": {
-    "text": "En temporada, el ojeo de perdiz roja en la finca incluye Bungalow Suite.",
-    "label": "Caza de perdiz roja en La Calerilla"
+  "amenitiesEstate": [
+    "Desayuno incluido",
+    "Wi-Fi gratuito",
+    "Salón con chimenea",
+    "Piscina y zonas comunes",
+    "Mascotas bienvenidas"
+  ],
+  "life": {
+    "eyebrow": "Alrededor",
+    "title": "La finca es parte de la estancia",
+    "text": "El salón acristalado con chimenea, la piscina frente al campo, los caballos entre los olivos y caminos para perderse sin coger el coche."
+  },
+  "ways": {
+    "eyebrow": "Cómo alojarse",
+    "title": "Tres maneras de vivir Los Collados",
+    "items": [
+      {
+        "title": "Escapada",
+        "text": "Un bungalow para dos, con desayuno. Para descansar unos días en La Mancha, solos o con su perro.",
+        "link": "Ver disponibilidad"
+      },
+      {
+        "title": "La finca en exclusiva",
+        "text": "Los 8 bungalows y los espacios comunes solo para su grupo: familias, amigos o reuniones de empresa.",
+        "link": "Consultar por WhatsApp"
+      },
+      {
+        "title": "Caza y alojamiento",
+        "text": "En temporada, el ojeo de perdiz roja en La Calerilla incluye alojamiento en Bungalow Suite.",
+        "link": "Ver caza y alojamiento"
+      }
+    ],
+    "note": "Bungalows de 2 adultos por unidad. Niños según la configuración de la reserva."
   },
   "cta": {
     "title": "Reserve su bungalow",
     "text": "Compruebe disponibilidad y elija las fechas de su escapada rural en Campo de Montiel."
   },
   "alts": {
-    "interior": "Interior de bungalow en Los Collados",
-    "exterior": "Exterior de bungalow en Los Collados",
-    "amenities": "Habitación de bungalow en Los Collados",
-    "closing": "Fachada principal de Los Collados de San Miguel"
+    "hero": "Dormitorio de un bungalow con luz de mañana, cama de matrimonio y banco tapizado",
+    "porch": "Porche de un bungalow entre olivos, con dos butacas y vistas al campo",
+    "suite": "Dormitorio de la Bungalow Suite",
+    "exterior": "Bungalow de piedra y madera con porche cubierto",
+    "salon": "Salón acristalado con chimenea central y vistas al olivar",
+    "pool": "Piscina de la finca frente al campo",
+    "horse": "Caballo entre olivos en la finca",
+    "terrace": "Terraza cubierta de la casa principal",
+    "garden": "Bungalow y jardín con camino de piedra"
   }
 }

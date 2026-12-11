@@ -20,7 +20,7 @@ const imagesRaw = {
     laFinca: '/images/hero-casa-panorama.png',
     laCalerilla: '/images/calerilla-hero.jpg',
     laCalerillaLoop: '/images/calerilla-hero-loop.jpg',
-    alojamiento: '/images/bungalow-interior.jpg',
+    alojamiento: '/images/alojamiento-dormitorio.jpg',
     gastronomia: '/images/gastronomia.jpg',
     experiencias: '/images/campo-montiel.png',
     empresas: '/images/empresa-teambuilding.jpg',
@@ -34,6 +34,14 @@ const imagesRaw = {
   alojamiento: {
     habitacion: '/images/bungalow-habitacion.jpg',
     fachada: '/images/finca-exterior-principal.jpg',
+    porche: '/images/alojamiento-bungalow-porche.jpg',
+    suite: '/images/suite-dormitorio.jpg',
+    exterior: '/images/salon-biblioteca.jpg',
+    salon: '/images/finca-salon-chimenea-olivar.jpg',
+    piscina: '/images/bungalow-detalle.jpg',
+    caballo: '/images/finca-caballo-olivar.jpg',
+    terraza: '/images/bungalow-interior.jpg',
+    jardin: '/images/bungalow-exterior.png',
   },
 
   laCalerilla: {

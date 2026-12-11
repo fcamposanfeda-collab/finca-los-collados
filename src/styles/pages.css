@@ -265,7 +265,8 @@
   background: var(--color-bg-alt);
 }
 
-.packs-grid__card h3 {
+.packs-grid__card h3,
+.packs-grid__card .packs-grid__title {
   margin: 0 0 0.75rem;
   font-size: 1.25rem;
   font-weight: 500;
