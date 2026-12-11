@@ -1,6 +1,6 @@
 {
   "home": {
-    "title": "Finca rural con bungalows privados en Ciudad Real | Los Collados",
+    "title": "Finca rural con bungalows privados en Ciudad Real | Los Collados de San Miguel",
     "description": "Finca rural privada con 8 bungalows en el Campo de Montiel (Ciudad Real). Alojamiento rural pet friendly para escapadas, caza de perdiz, empresas y eventos."
   },
   "la-finca": {
@@ -8,8 +8,8 @@
     "description": "Descubre Los Collados de San Miguel: finca rural con historia de más de 2.500 años, bungalows, piscina y entorno natural en Villamanrique, Ciudad Real."
   },
   "la-calerilla": {
-    "title": "Caza de perdiz roja en Ciudad Real | La Calerilla · Los Collados",
-    "description": "Caza de perdiz roja en Ciudad Real: ojeo, en mano, reclamo y sueltas en Villamanrique, Campo de Montiel. La Calerilla · Los Collados.",
+    "title": "Caza de perdiz roja en Ciudad Real | La Calerilla · Los Collados de San Miguel",
+    "description": "Caza de perdiz roja en Ciudad Real: ojeo, en mano, reclamo y sueltas en Villamanrique, Campo de Montiel. La Calerilla · Los Collados de San Miguel.",
     "serviceType": "Caza de perdiz roja"
   },
   "caza-ojeo-perdiz": {
@@ -23,13 +23,13 @@
     "serviceType": "Caza en mano de perdiz"
   },
   "caza-estancia": {
-    "title": "Caza de perdiz con alojamiento en finca | Los Collados",
+    "title": "Caza de perdiz con alojamiento en finca | Los Collados de San Miguel",
     "description": "Caza de perdiz con alojamiento: ojeo, Bungalow Suite, desayuno, taco, comida y cena en Finca Los Collados de San Miguel.",
     "serviceType": "Caza de perdiz con alojamiento"
   },
   "caza-como-llegar": {
     "title": "Cómo llegar a La Calerilla: recogida en Madrid y avión privado",
-    "description": "Cómo llegar a La Calerilla: Villamanrique, 247 km desde Madrid. Recogida en aeropuerto, Atocha u hotel, y avión privado. Los Collados.",
+    "description": "Cómo llegar a La Calerilla: Villamanrique, 247 km desde Madrid. Recogida en aeropuerto, Atocha u hotel, y avión privado. Los Collados de San Miguel.",
     "serviceType": "Recogida en Madrid y acceso a La Calerilla"
   },
   "alojamiento": {
@@ -38,10 +38,10 @@
   },
   "gastronomia": {
     "title": "Gastronomía manchega rural | Los Collados de San Miguel",
-    "description": "Cocina tradicional manchega en entorno rural: migas, perdiz, caldereta y producto local en Finca Los Collados, Ciudad Real."
+    "description": "Cocina tradicional manchega en entorno rural: migas, perdiz, caldereta y producto local en Finca Los Collados de San Miguel, Ciudad Real."
   },
   "experiencias": {
-    "title": "Experiencias y rutas en La Mancha | Los Collados",
+    "title": "Experiencias y rutas en La Mancha | Los Collados de San Miguel",
     "description": "Rutas a medida, caballo, bicicleta, golf y globo en Campo de Montiel. Actividades y experiencias en Los Collados de San Miguel."
   },
   "empresas": {
@@ -49,16 +49,16 @@
     "description": "Espacio rural para teambuilding, retiros de empresa, shootings, rodajes y grabación de contenido en Castilla-La Mancha. PYME y equipos."
   },
   "eventos": {
-    "title": "Bodas y eventos en finca rural | Los Collados",
+    "title": "Bodas y eventos en finca rural | Los Collados de San Miguel",
     "description": "Bodas hasta 50 invitados, comuniones, cumpleaños, empresas y shootings en finca rural exclusiva. Catering con Azurea. Villamanrique, Ciudad Real."
   },
   "packs": {
-    "title": "Packs romántico, familiar y gastronómico | Los Collados",
+    "title": "Packs romántico, familiar y gastronómico | Los Collados de San Miguel",
     "description": "Packs de escapada rural: romántico, familiar, gastronomía y rutas por La Mancha en Los Collados de San Miguel."
   },
   "entorno": {
     "title": "Entorno | Campo de Montiel | Los Collados de San Miguel",
-    "description": "Turismo en Campo de Montiel: Villamanrique, patrimonio íbero, Torre de Juan Abad y Villanueva de los Infantes cerca de Los Collados."
+    "description": "Turismo en Campo de Montiel: Villamanrique, patrimonio íbero, Torre de Juan Abad y Villanueva de los Infantes cerca de Los Collados de San Miguel."
   },
   "contacto": {
     "title": "Contacto y Reservas | Finca Los Collados de San Miguel",

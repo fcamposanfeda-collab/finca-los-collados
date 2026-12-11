@@ -1,8 +1,6 @@
 ---
 import ContentPage from '../components/ui/ContentPage.astro';
 import ContentImage from '../components/ui/ContentImage.astro';
-import FullWidthVideo from '../components/ui/FullWidthVideo.astro';
-import GastronomiaMoments from '../components/sections/GastronomiaMoments.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
 import { useI18n } from '../i18n';
@@ -11,17 +9,36 @@ const { locale, copy, href } = useI18n(Astro);
 const meta = getPageMeta('gastronomia', locale);
 const page = copy.gastronomia as {
   hero: { eyebrow: string; title: string; subtitle: string };
-  lead: string;
-  subtitle: string;
-  description: string;
-  dishes: string;
-  quote: string;
-  huntingLink: { text: string; label: string };
-  features: { title: string; description: string }[];
-  moments: { videoAlt: string };
+  intro: { eyebrow: string; title: string; text: string; huntingText: string; huntingLink: string };
+  table: {
+    eyebrow: string;
+    title: string;
+    paragraphs: string[];
+    dishesTitle: string;
+    dishes: string[];
+  };
+  gallery: { eyebrow: string; title: string; aria: string };
+  quote: { text: string; source: string };
+  ways: { eyebrow: string; title: string; items: { title: string; text: string; link: string }[] };
   cta: { title: string; text: string };
-  alts: { banner: string };
+  alts: { intro: string; table: string; perdiz: string; milhojas: string };
 };
+const platoAlts = (copy.images as { platos: string[] }).platos;
+const plato = (n: number) => ({
+  src: images.gastronomiaMoments.platos[n - 1].src,
+  alt: platoAlts[n - 1] ?? '',
+});
+const gallery = [
+  { src: images.gastronomia.perdiz, alt: page.alts.perdiz },
+  plato(4),
+  plato(3),
+  plato(7),
+  plato(1),
+  plato(10),
+  { src: images.gastronomia.milhojas, alt: page.alts.milhojas },
+  plato(6),
+];
+const wayHrefs = [href('packs'), href('eventos'), href('la-calerilla')];
 ---
 
 <ContentPage
@@ -34,56 +51,309 @@ const page = copy.gastronomia as {
   ctaTitle={page.cta.title}
   ctaText={page.cta.text}
 >
-  <section class="page-content">
-    <div class="container page-content__inner" style="margin-inline: auto; text-align: center;">
-      <div class="page-banner-image">
-        <ContentImage src={images.experiencias.gastronomia} alt={page.alts.banner} aspect="natural" />
+  <section class="section gastro-intro">
+    <div class="container gastro-intro__grid">
+      <div>
+        <p class="eyebrow gastro-eyebrow">{page.intro.eyebrow}</p>
+        <h2 class="gastro-title">{page.intro.title}</h2>
+        <p class="gastro-text">{page.intro.text}</p>
+        <p class="gastro-note">
+          {page.intro.huntingText}{' '}
+          <a href={href('la-calerilla')}>{page.intro.huntingLink}</a>
+        </p>
       </div>
-      <p class="page-content__lead">{page.lead}</p>
-      <p>
-        {page.huntingLink.text}{' '}
-        <a href={href('la-calerilla')}>{page.huntingLink.label}</a>
-      </p>
-      <p class="gastronomia-subtitle">{page.subtitle}</p>
-      <p>{page.description}</p>
-      <p style="font-weight: 500; color: var(--color-text);">{page.dishes}</p>
-      <blockquote class="gastronomia-quote">{page.quote}</blockquote>
-    </div>
-  </section>
-
-  <GastronomiaMoments />
-
-  <section class="page-content page-content--alt section--alt">
-    <div class="container page-content__inner page-content__inner--wide">
-      <div class="feature-grid">
-        {page.features.map((feature) => (
-          <article class="feature-grid__card">
-            <h3>{feature.title}</h3>
-            <p>{feature.description}</p>
-          </article>
-        ))}
+      <div class="gastro-intro__media">
+        <ContentImage src={images.gastronomia.intro} alt={page.alts.intro} aspect="portrait" />
       </div>
     </div>
   </section>
 
-  <div class="gastronomia-video">
-    <FullWidthVideo
-      src={images.videos.gastronomiaMomentos}
-      alt={page.moments.videoAlt}
-      objectPosition="center 52%"
-      playbackRate={0.45}
-    />
-  </div>
+  <section class="section section--alt gastro-table">
+    <div class="container gastro-table__grid">
+      <div class="gastro-table__media">
+        <ContentImage src={images.gastronomia.mesa} alt={page.alts.table} aspect="portrait" />
+      </div>
+      <div>
+        <p class="eyebrow gastro-eyebrow">{page.table.eyebrow}</p>
+        <h2 class="gastro-title">{page.table.title}</h2>
+        {page.table.paragraphs.map((paragraph) => <p class="gastro-text">{paragraph}</p>)}
+        <h3 class="gastro-label">{page.table.dishesTitle}</h3>
+        <ul class="gastro-dishes">
+          {page.table.dishes.map((dish) => <li>{dish}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gastro-gallery" aria-label={page.gallery.aria}>
+    <div class="container">
+      <p class="eyebrow gastro-eyebrow">{page.gallery.eyebrow}</p>
+      <h2 class="gastro-title">{page.gallery.title}</h2>
+      <ul class="gastro-gallery__grid">
+        {
+          gallery.map((item) => (
+            <li>
+              <figure>
+                <div class="gastro-gallery__img">
+                  <ContentImage src={item.src} alt="" aspect="natural" />
+                </div>
+                <figcaption>{item.alt}</figcaption>
+              </figure>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt gastro-quote">
+    <figure class="container gastro-quote__inner">
+      <blockquote>{page.quote.text}</blockquote>
+      <figcaption>{page.quote.source}</figcaption>
+    </figure>
+  </section>
+
+  <section class="section gastro-ways">
+    <div class="container">
+      <p class="eyebrow gastro-eyebrow">{page.ways.eyebrow}</p>
+      <h2 class="gastro-title">{page.ways.title}</h2>
+      <ol class="gastro-ways__list">
+        {
+          page.ways.items.map((item, index) => (
+            <li>
+              <span class="gastro-ways__num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+              <a class="gastro-link" href={wayHrefs[index]}>
+                {item.link}
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
 </ContentPage>
 
 <style>
-  .gastronomia-subtitle {
-    font-style: italic;
-    color: var(--color-muted);
-    margin-bottom: 1.5rem;
+  .gastro-eyebrow {
+    color: var(--color-secondary);
   }
 
-  .gastronomia-video :global(video) {
-    height: clamp(12rem, 32vw, 24rem);
+  .gastro-title {
+    margin: 0 0 1.25rem;
+    font-size: clamp(1.875rem, 3.8vw, 3rem);
+    font-weight: 400;
+    line-height: 1.14;
+    max-width: 18ch;
+  }
+
+  .gastro-text {
+    margin: 0 0 1rem;
+    max-width: 34rem;
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: var(--color-muted);
+  }
+
+  .gastro-note {
+    margin: 2rem 0 0;
+    padding-top: 1.25rem;
+    max-width: 34rem;
+    font-size: 0.9375rem;
+    color: var(--color-muted);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .gastro-intro__grid,
+  .gastro-table__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .gastro-intro__media :global(.content-image),
+  .gastro-table__media :global(.content-image) {
+    max-height: 40rem;
+  }
+
+  .gastro-label {
+    margin: 2rem 0 1rem;
+    padding-bottom: 0.9rem;
+    max-width: 34rem;
+    font-family: var(--font-primary);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    border-bottom: 1px solid var(--color-accent);
+  }
+
+  .gastro-dishes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem 1.5rem;
+    max-width: 34rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-heading);
+    font-size: 1.0625rem;
+    color: var(--color-text);
+  }
+
+  .gastro-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 0.75rem;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .gastro-gallery figure {
+    margin: 0;
+  }
+
+  .gastro-gallery__img {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: var(--radius);
+  }
+
+  .gastro-gallery__img :global(.content-image),
+  .gastro-gallery__img :global(picture) {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+  }
+
+  .gastro-gallery__grid .gastro-gallery__img :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .gastro-gallery__grid li:hover .gastro-gallery__img :global(img) {
+    transform: scale(1.03);
+  }
+
+  .gastro-gallery figcaption {
+    margin-top: 0.7rem;
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    color: var(--color-muted);
+  }
+
+  .gastro-quote__inner {
+    max-width: 46rem;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .gastro-quote blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    line-height: 1.35;
+    color: var(--color-text);
+  }
+
+  .gastro-quote figcaption {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+    border-top: 1px solid var(--color-accent);
+  }
+
+  .gastro-ways__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .gastro-ways__list li {
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-accent);
+  }
+
+  .gastro-ways__num {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-family: var(--font-heading);
+    color: var(--color-secondary);
+  }
+
+  .gastro-ways__list h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .gastro-ways__list p {
+    margin: 0 0 1.25rem;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  .gastro-link {
+    display: inline-flex;
+    gap: 0.6rem;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color-primary);
+  }
+
+  .gastro-link:hover span {
+    transform: translateX(4px);
+  }
+
+  .gastro-link span {
+    transition: transform var(--transition-fast);
+  }
+
+  @media (min-width: 768px) {
+    .gastro-gallery__grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 2rem 1rem;
+    }
+
+    .gastro-ways__list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2.5rem;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .gastro-intro__grid {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 5rem;
+    }
+
+    .gastro-table__grid {
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 5rem;
+    }
   }
 </style>

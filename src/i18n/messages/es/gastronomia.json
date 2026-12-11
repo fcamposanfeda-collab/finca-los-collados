@@ -4,43 +4,69 @@
     "title": "Donde La Mancha se saborea",
     "subtitle": "Restauración basada en la tradición y los productos de nuestra tierra. Una experiencia sensorial en entorno rural."
   },
-  "lead": "Apostamos por una restauración basada en la tradición y en los productos de nuestra tierra.",
-  "subtitle": "Una experiencia sensorial única",
-  "description": "Degustar platos típicamente manchegos que conservan en su esencia el paso de los siglos y el sabor de la historia.",
-  "dishes": "Ensalada de perdiz en escabeche, migas, pisto, sopa de ajo, caldereta de cordero, conejo al ajillo, pan de calatrava...",
-  "quote": "«Qué de migas, qué de natas, qué de guirnaldas y qué de zarandajas pastoriles, que, puesto que no me granjeen fama de discreto, no dejarán de granjearme la de ingenioso!» (Don Quijote, Cap. LXVII. Parte II)",
-  "moments": {
-    "title": "Momentos que se quedan",
-    "lead": "Entre olivos centenarios, luz de atardecer y una mesa que habla de La Mancha, la finca invita a bajar el ritmo y disfrutar de lo esencial.",
-    "paragraphs": [
-      "La Finca Los Collados de San Miguel no es solo un lugar donde pernoctar: es un refugio en el Campo de Montiel donde el silencio tiene sabor a campo, las noches huelen a leña y cada rincón está pensado para que se sienta acogido desde el primer minuto.",
-      "En la mesa recuperamos la cocina manchega con producto de proximidad, temporada y un cuidado que se nota en cada detalle —la vajilla, la presentación, el postre de autor— con el sello de la finca, nuestro partner gastronómico en la finca.",
-      "Por la mañana, un paseo entre olivos; al mediodía, sombra en el porche; al atardecer, una copa con vistas al horizonte manchego. Ya venga en pareja, en familia, con su empresa o con su mascota, aquí encontrará espacio para desconectar sin renunciar a lo bien hecho."
-    ],
-    "videoAlt": "Ambiente y gastronomía en Finca Los Collados de San Miguel",
-    "mesaAlt": "Mesa servida con detalle en Los Collados de San Miguel",
-    "galleryAria": "Galería de platos",
-    "platosEyebrow": "De la cocina",
-    "platosTitle": "Una muestra de la mesa",
-    "links": {
-      "eventos": "Eventos",
-      "packs": "Packs",
-      "la-finca": "La finca"
-    }
+  "intro": {
+    "eyebrow": "Producto de la tierra",
+    "title": "La cocina manchega, servida con calma",
+    "text": "Apostamos por una restauración basada en la tradición y en los productos de nuestra tierra: platos manchegos que conservan el paso de los siglos, cocinados con producto de proximidad y de temporada.",
+    "huntingText": "En temporada, el ojeo de perdiz roja incluye taco, almuerzo y cena manchega.",
+    "huntingLink": "Caza en La Calerilla"
   },
-  "features": [
-    { "title": "Producto local", "description": "Ingredientes de la tierra manchega y recetas de tradición." },
-    { "title": "Menús a medida", "description": "Opciones para grupos, eventos y packs gastronómicos." }
-  ],
-  "huntingLink": {
-    "text": "El ojeo de perdiz roja en la finca incluye taco, almuerzo y cena manchega.",
-    "label": "Caza de perdiz roja en La Calerilla"
+  "table": {
+    "eyebrow": "La mesa",
+    "title": "Cada detalle, con el sello de la finca",
+    "paragraphs": [
+      "Mantel blanco, vajilla con el sello de Los Collados de San Miguel, una rama de olivo y vino de la tierra. Nos gusta que la mesa cuente dónde está.",
+      "Por la mañana, un paseo entre olivos; al mediodía, sombra en el porche; al atardecer, una copa con vistas al horizonte manchego."
+    ],
+    "dishesTitle": "Recetas de la tierra",
+    "dishes": [
+      "Ensalada de perdiz en escabeche",
+      "Migas",
+      "Pisto",
+      "Sopa de ajo",
+      "Caldereta de cordero",
+      "Conejo al ajillo",
+      "Pan de Calatrava"
+    ]
+  },
+  "gallery": {
+    "eyebrow": "De la cocina",
+    "title": "Una muestra de la mesa",
+    "aria": "Galería de platos"
+  },
+  "quote": {
+    "text": "«¡Qué de migas, qué de natas, qué de guirnaldas y qué de zarandajas pastoriles…!»",
+    "source": "Don Quijote de la Mancha, parte II, capítulo LXVII"
+  },
+  "ways": {
+    "eyebrow": "Para cada ocasión",
+    "title": "La mesa de Los Collados de San Miguel",
+    "items": [
+      {
+        "title": "Packs gastronómicos",
+        "text": "Escapada con alojamiento y la experiencia gastronómica incluida.",
+        "link": "Ver packs"
+      },
+      {
+        "title": "Grupos y eventos",
+        "text": "Menús a medida para celebraciones, empresas y grupos que reservan la finca.",
+        "link": "Ver eventos"
+      },
+      {
+        "title": "Jornadas de caza",
+        "text": "Taco en el campo, almuerzo y cena manchega en las jornadas de ojeo de perdiz.",
+        "link": "Ver La Calerilla"
+      }
+    ]
   },
   "cta": {
-    "title": "Saboree La Mancha en Los Collados",
+    "title": "Saboree La Mancha en Los Collados de San Miguel",
     "text": "Incluya la experiencia gastronómica en su reserva o consulte menús para grupos y eventos."
   },
   "alts": {
-    "banner": "Gastronomía manchega en Los Collados"
+    "intro": "Albóndigas en salsa servidas en la finca, con el olivar al fondo",
+    "table": "Mesa puesta con servilleta bordada con el sello de la finca, rama de olivo y vino tinto",
+    "perdiz": "Plato de caza con romero en vajilla con el sello de la finca",
+    "milhojas": "Postre de hojaldre con crema y el sello de la finca en azúcar glas"
   }
 }

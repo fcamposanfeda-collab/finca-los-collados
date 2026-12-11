@@ -4,7 +4,7 @@
     "title": "Empresas y equipos",
     "subtitle": "Teambuilding, retiros, rodajes, shootings y grabación de contenido en un entorno rural privado y versátil."
   },
-  "intro": "Los Collados es el escenario ideal para empresas pequeñas y medianas que buscan un espacio diferente: lejos del ruido urbano, con privacidad, naturaleza y servicios para trabajar, crear y conectar en equipo.",
+  "intro": "Los Collados de San Miguel es el escenario ideal para empresas pequeñas y medianas que buscan un espacio diferente: lejos del ruido urbano, con privacidad, naturaleza y servicios para trabajar, crear y conectar en equipo.",
   "blocks": [
     {
       "title": "Teambuilding y retiros",
@@ -22,7 +22,7 @@
       ]
     }
   ],
-  "featuresTitle": "Por qué Los Collados para su empresa",
+  "featuresTitle": "Por qué Los Collados de San Miguel para su empresa",
   "features": [
     { "title": "Privacidad", "description": "Finca aislada, perfecta para sesiones sin interrupciones. Posibilidad de alquilar la finca completa." },
     { "title": "Versatilidad", "description": "Interiores acogedores y amplios exteriores para cualquier formato." },
@@ -43,6 +43,6 @@
     "intro": "Rodajes, teambuilding, retiros o jornada en la finca. Indique fechas, equipo e invitados."
   },
   "alts": {
-    "video": "La finca Los Collados para empresas y equipos"
+    "video": "La finca Los Collados de San Miguel para empresas y equipos"
   }
 }

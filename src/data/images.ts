@@ -21,7 +21,7 @@ const imagesRaw = {
     laCalerilla: '/images/calerilla-hero.jpg',
     laCalerillaLoop: '/images/calerilla-hero-loop.jpg',
     alojamiento: '/images/alojamiento-dormitorio.jpg',
-    gastronomia: '/images/gastronomia.jpg',
+    gastronomia: '/images/gastronomia-hero.jpg',
     experiencias: '/images/campo-montiel.png',
     empresas: '/images/empresa-teambuilding.jpg',
     eventos: '/images/evento-celebracion.jpg',
@@ -51,12 +51,12 @@ const imagesRaw = {
     campo: '/images/calerilla-temporada.jpg',
     perdiz: '/images/calerilla-perdiz.png',
     perdizRoja: '/images/perdiz-web.png',
-    gastronomia: '/images/gastronomia.jpg',
+    gastronomia: '/images/gastronomia-hero.jpg',
     gallery: [
       '/images/calerilla-hero.jpg',
       '/images/calerilla-temporada.jpg',
       '/images/calerilla-perdiz.png',
-      '/images/gastronomia.jpg',
+      '/images/gastronomia-hero.jpg',
       '/images/bungalow-interior.jpg',
       '/images/finca-paisaje.jpg',
     ],
@@ -99,7 +99,7 @@ const imagesRaw = {
   experiencias: {
     montiel: '/images/campo-montiel.png',
     mancha: '/images/villanueva-infantes.jpg',
-    gastronomia: '/images/gastronomia.jpg',
+    gastronomia: '/images/gastronomia-hero.jpg',
     deporte: '/images/bicicleta.jpg',
     ganaderia: '/images/experiencia-ganaderia.jpg',
     cataVinos: '/images/experiencia-cata-vinos.jpg',
@@ -117,7 +117,7 @@ const imagesRaw = {
   packs: {
     romantico: '/images/salon-biblioteca.jpg',
     familiar: '/images/pack-familiar.jpg',
-    gastronomia: '/images/gastronomia.jpg',
+    gastronomia: '/images/gastronomia-hero.jpg',
     rutas: '/images/castillo-montizon.jpg',
     caza: '/images/calerilla-hero.jpg',
     quijote: '/images/villanueva-infantes.jpg',
@@ -147,6 +147,13 @@ const imagesRaw = {
       { src: '/images/hero-finca.jpg', altKey: 'entrada' },
       { src: '/images/finca-bungalow-exterior.png', altKey: 'bungalow' },
     ],
+  },
+
+  gastronomia: {
+    intro: '/images/gastronomia-albondigas.jpg',
+    mesa: '/images/gastronomia-mesa-vino.jpg',
+    perdiz: '/images/gastronomia-perdiz.jpg',
+    milhojas: '/images/gastronomia-milhojas.jpg',
   },
 
   gastronomiaMoments: {
