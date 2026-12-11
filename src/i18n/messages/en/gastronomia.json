@@ -4,43 +4,69 @@
     "title": "Where La Mancha is savoured",
     "subtitle": "Cooking rooted in tradition and the produce of our land. A sensory experience in the countryside."
   },
-  "lead": "We believe in a table based on tradition and the produce of our land.",
-  "subtitle": "A unique sensory experience",
-  "description": "Tasting typically La Mancha dishes that keep, in their essence, the passage of the centuries and the flavour of history.",
-  "dishes": "Partridge salad in escabeche, migas, pisto, garlic soup, lamb caldereta, rabbit al ajillo, pan de calatrava...",
-  "quote": "«Qué de migas, qué de natas, qué de guirnaldas y qué de zarandajas pastoriles, que, puesto que no me granjeen fama de discreto, no dejarán de granjearme la de ingenioso!» (Don Quixote, Ch. LXVII, Part II)",
-  "moments": {
-    "title": "Moments that stay with you",
-    "lead": "Among centuries-old olive trees, evening light and a table that speaks of La Mancha, the estate invites you to slow down and enjoy what matters.",
-    "paragraphs": [
-      "Finca Los Collados de San Miguel is not only a place to spend the night: it is a refuge in Campo de Montiel where the silence tastes of the fields, the nights smell of woodsmoke and every corner is designed so that you feel welcome from the first minute.",
-      "At the table we recover traditional La Mancha cooking with nearby produce, the season and a care that shows in every detail — the china, the presentation, the signature dessert — with the seal of the estate, our dining partner on the estate.",
-      "In the morning, a walk among olive trees; at midday, shade on the porch; at dusk, a glass looking out over the La Mancha horizon. Whether you come as a couple, as a family, with your company or with your pet, you will find space here to switch off without giving up on things done well."
-    ],
-    "videoAlt": "Atmosphere and dining at Finca Los Collados de San Miguel",
-    "mesaAlt": "A carefully laid table at Los Collados de San Miguel",
-    "galleryAria": "Dish gallery",
-    "platosEyebrow": "From the kitchen",
-    "platosTitle": "A taste of the table",
-    "links": {
-      "eventos": "Events",
-      "packs": "Packages",
-      "la-finca": "The Estate"
-    }
+  "intro": {
+    "eyebrow": "Produce of the land",
+    "title": "La Mancha cooking, served unhurried",
+    "text": "Our cooking is rooted in tradition and in the produce of our land: La Mancha dishes that carry centuries of history, made with local, seasonal ingredients.",
+    "huntingText": "In season, a driven partridge day includes a field snack, lunch and a La Mancha dinner.",
+    "huntingLink": "Shooting at La Calerilla"
   },
-  "features": [
-    { "title": "Local produce", "description": "Ingredients from the La Mancha countryside and traditional recipes." },
-    { "title": "Tailored menus", "description": "Options for groups, events and gastronomic packages." }
-  ],
-  "huntingLink": {
-    "text": "A driven partridge day on the estate includes the field snack, lunch and dinner.",
-    "label": "Red-legged partridge shooting at La Calerilla"
+  "table": {
+    "eyebrow": "The table",
+    "title": "Every detail bears the estate's seal",
+    "paragraphs": [
+      "White linen, tableware with the Los Collados seal, an olive sprig and local wine. We like the table to tell you where you are.",
+      "A morning walk among the olive trees, shade on the porch at midday, and a glass at sunset looking out over the La Mancha horizon."
+    ],
+    "dishesTitle": "Recipes of the land",
+    "dishes": [
+      "Pickled partridge salad",
+      "Migas",
+      "Pisto",
+      "Garlic soup",
+      "Lamb caldereta",
+      "Rabbit with garlic",
+      "Calatrava bread"
+    ]
+  },
+  "gallery": {
+    "eyebrow": "From the kitchen",
+    "title": "A taste of the table",
+    "aria": "Dish gallery"
+  },
+  "quote": {
+    "text": "“What crumbs, what cream, what garlands and what pastoral trifles…!”",
+    "source": "Don Quixote, Part II, Chapter LXVII"
+  },
+  "ways": {
+    "eyebrow": "For every occasion",
+    "title": "The Los Collados table",
+    "items": [
+      {
+        "title": "Food packages",
+        "text": "A getaway with accommodation and the dining experience included.",
+        "link": "See packages"
+      },
+      {
+        "title": "Groups and events",
+        "text": "Tailored menus for celebrations, companies and groups booking the estate.",
+        "link": "See events"
+      },
+      {
+        "title": "Shooting days",
+        "text": "A field snack, lunch and a La Mancha dinner on driven partridge days.",
+        "link": "See La Calerilla"
+      }
+    ]
   },
   "cta": {
     "title": "Taste La Mancha at Los Collados",
-    "text": "Include the dining experience in your booking, or ask about menus for groups and events."
+    "text": "Add the dining experience to your booking or ask about menus for groups and events."
   },
   "alts": {
-    "banner": "Traditional La Mancha cuisine at Los Collados"
+    "intro": "Meatballs in sauce served at the estate, with the olive grove behind",
+    "table": "Table set with a napkin embroidered with the estate seal, an olive sprig and red wine",
+    "perdiz": "Game dish with rosemary on tableware bearing the estate seal",
+    "milhojas": "Puff-pastry dessert with cream and the estate seal in icing sugar"
   }
 }

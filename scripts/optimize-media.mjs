@@ -74,6 +74,10 @@ const imageFiles = [
   'alojamiento-bungalow-porche.jpg',
   'finca-salon-chimenea-olivar.jpg',
   'finca-caballo-olivar.jpg',
+  'gastronomia-albondigas.jpg',
+  'gastronomia-mesa-vino.jpg',
+  'gastronomia-milhojas.jpg',
+  'gastronomia-perdiz.jpg',
 ];
 
 const videoFiles = [

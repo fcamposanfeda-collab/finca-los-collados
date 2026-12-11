@@ -149,6 +149,13 @@ const imagesRaw = {
     ],
   },
 
+  gastronomia: {
+    intro: '/images/gastronomia-albondigas.jpg',
+    mesa: '/images/gastronomia-mesa-vino.jpg',
+    perdiz: '/images/gastronomia-perdiz.jpg',
+    milhojas: '/images/gastronomia-milhojas.jpg',
+  },
+
   gastronomiaMoments: {
     mesaDetalle: '/images/gastronomia-mesa-detalle.png',
     postre: '/images/gastronomia-postre.png',
