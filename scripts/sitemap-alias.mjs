@@ -3,8 +3,9 @@
 // se copia como sitemap.xml (urlset); si hay varios, se copia el índice.
 import { copyFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const dist = new URL('../dist/', import.meta.url).pathname;
+const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const chunks = readdirSync(dist).filter((f) => /^sitemap-\d+\.xml$/.test(f));
 const source = chunks.length === 1 ? chunks[0] : 'sitemap-index.xml';
 if (!existsSync(join(dist, source))) {
