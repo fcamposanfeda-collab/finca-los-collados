@@ -8,10 +8,22 @@
   "detail": "Ponemos a su disposición la confección de una ruta a medida. Solo debe indicar sus preferencias, de qué tiempo dispone y cuántas personas participarán. Nuestro equipo le sugerirá su «ruta a medida».",
   "note": "Recomendamos incluir las actividades al efectuar la reserva, para evitar problemas de disponibilidad a su llegada.",
   "cards": [
-    { "title": "Campo de Montiel", "description": "Rutas a pie por el entorno natural de La Mancha." },
-    { "title": "La Mancha auténtica", "description": "Pueblos, paisajes y patrimonio de la comarca." },
-    { "title": "Experiencia gastronómica", "description": "Sabores manchegos en un entorno único." },
-    { "title": "Deporte y aventura", "description": "Bicicleta, senderismo, globo y más en los alrededores." },
+    {
+      "title": "Campo de Montiel",
+      "description": "Rutas a pie por el entorno natural de La Mancha."
+    },
+    {
+      "title": "La Mancha auténtica",
+      "description": "Pueblos, paisajes y patrimonio de la comarca."
+    },
+    {
+      "title": "Experiencia gastronómica",
+      "description": "Sabores manchegos en un entorno único."
+    },
+    {
+      "title": "Deporte y aventura",
+      "description": "Bicicleta, senderismo, globo y más en los alrededores."
+    },
     {
       "title": "Visita a ganadería",
       "description": "Conozca de cerca la vida rural y el cuidado del ganado en el entorno de la finca."
@@ -33,5 +45,9 @@
   "cta": {
     "title": "Diseñe su ruta a medida",
     "text": "Cuéntenos qué busca y le propondremos una experiencia adaptada a su grupo."
+  },
+  "entornoLink": {
+    "text": "¿Qué ver a menos de una hora de la finca? Rutas, pueblos y un plan de fin de semana en",
+    "label": "Entorno"
   }
 }

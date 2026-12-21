@@ -14,7 +14,15 @@ const page = copy.entorno as {
   distancesTitle: string;
   distancesNote: string;
   distances: { place: string; detail: string }[];
-  places: { id: keyof typeof images.entorno; title: string; description: string }[];
+  plans: {
+    title: string;
+    lead: string;
+    groups: {
+      title: string;
+      items: { name: string; meta: string; text: string; image?: keyof typeof images.entorno }[];
+    }[];
+  };
+  weekend: { title: string; days: { day: string; text: string }[]; note: string };
   cta: { title: string; text: string };
 };
 ---
@@ -36,6 +44,43 @@ const page = copy.entorno as {
         {page.huntingLink.text}{' '}
         <a href={href('caza-como-llegar')}>{page.huntingLink.label}</a>
       </p>
+      <h2 class="section__title">{page.plans.title}</h2>
+      <p class="page-content__lead">{page.plans.lead}</p>
+      {
+        page.plans.groups.map((group) => (
+          <section class="entorno-group">
+            <h3 class="entorno-group__title">{group.title}</h3>
+            <div class="feature-grid">
+              {group.items.map((item) => (
+                <article class:list={['feature-grid__card', { 'feature-grid__card--media': item.image }]}>
+                  {item.image && (
+                    <div class="card-media">
+                      <ContentImage src={images.entorno[item.image]} alt={item.name} />
+                    </div>
+                  )}
+                  <div class="card-body">
+                    <h4>{item.name}</h4>
+                    <p class="entorno-plan__meta">{item.meta}</p>
+                    <p>{item.text}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))
+      }
+      <h2 class="section__title">{page.weekend.title}</h2>
+      <dl class="entorno-weekend">
+        {
+          page.weekend.days.map((d) => (
+            <div class="entorno-weekend__day">
+              <dt>{d.day}</dt>
+              <dd>{d.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="page-content__lead">{page.weekend.note}</p>
       <h2 class="section__title">{page.distancesTitle}</h2>
       <p class="page-content__lead">{page.distancesNote}</p>
       <table class="distances-table">
@@ -48,21 +93,64 @@ const page = copy.entorno as {
           ))}
         </tbody>
       </table>
-      <div class="feature-grid">
-        {
-          page.places.map((place) => (
-            <article class="feature-grid__card feature-grid__card--media">
-              <div class="card-media">
-                <ContentImage src={images.entorno[place.id] ?? images.hero.entorno} alt={place.title} />
-              </div>
-              <div class="card-body">
-                <h3>{place.title}</h3>
-                <p>{place.description}</p>
-              </div>
-            </article>
-          ))
-        }
-      </div>
     </div>
   </section>
 </ContentPage>
+
+<style>
+  .entorno-group {
+    margin-bottom: 2.5rem;
+  }
+
+  .entorno-group__title {
+    font-family: var(--font-heading, 'Playfair Display', serif);
+    font-size: 1.35rem;
+    margin: 0 0 1rem;
+  }
+
+  .entorno-group h4 {
+    font-family: var(--font-heading, 'Playfair Display', serif);
+    font-size: 1.15rem;
+    font-weight: 400;
+    margin: 0 0 0.25rem;
+  }
+
+  .entorno-plan__meta {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+    margin: 0 0 0.5rem;
+  }
+
+  .entorno-weekend {
+    display: grid;
+    gap: 1rem;
+    max-width: 44rem;
+    margin: 0 auto 1rem;
+  }
+
+  .entorno-weekend__day {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .entorno-weekend dt {
+    font-weight: 600;
+    color: var(--color-secondary);
+  }
+
+  .entorno-weekend dd {
+    margin: 0;
+  }
+
+  @media (max-width: 36rem) {
+    .entorno-weekend__day {
+      grid-template-columns: 1fr;
+      gap: 0.25rem;
+    }
+  }
+</style>

@@ -4,56 +4,163 @@
     "title": "La Mancha que no sale en las guías",
     "subtitle": "Campo de Montiel, Villamanrique, patrimonio íbero y la Mancha más auténtica a pocos kilómetros de Torre de Juan Abad y Villanueva de los Infantes."
   },
-  "intro": "Finca Los Collados de San Miguel está en Villamanrique, en el Campo de Montiel. Desde el pueblo se sale a Torre de Juan Abad, Villanueva de los Infantes, Montiel, Valdepeñas, las Lagunas de Ruidera o Alcaraz. Todo queda a hora y media como máximo.",
-  "distancesTitle": "A hora y media como máximo",
+  "intro": "Finca Los Collados de San Miguel está en Villamanrique, en el Campo de Montiel. Aquí tiene planes para llenar un fin de semana sin pasar el día en el coche: todo lo que proponemos queda a una hora como máximo.",
+  "distancesTitle": "Distancias desde Villamanrique",
   "distancesNote": "Kilómetros y tiempos aproximados en coche desde el casco de Villamanrique. El acceso final a la finca es Camino de los Collados, km 4,4.",
   "distances": [
-    { "place": "Torre de Juan Abad", "detail": "9 km · 15 min · casa de Quevedo" },
-    { "place": "Villanueva de los Infantes", "detail": "27 km · 35 min · plaza y conventos" },
-    { "place": "Montiel", "detail": "30 km · 35 min · Castillo de la Estrella" },
-    { "place": "Fuenllana", "detail": "32 km · 40 min · convento de Santo Tomás" },
-    { "place": "Alcaraz", "detail": "57 km · 1 h · villa histórica y sierra" },
-    { "place": "Viso del Marqués", "detail": "54 km · 1 h · palacio y archivo de la Marina" },
-    { "place": "San Carlos del Valle", "detail": "54 km · 1 h 5 min · iglesia barroca" },
-    { "place": "Valdepeñas", "detail": "51 km · 1 h 10 min · bodegas" },
-    { "place": "Lagunas de Ruidera", "detail": "62 km · 1 h 10 min · quince lagunas" },
-    { "place": "Ossa de Montiel", "detail": "77 km · 1 h 20 min · Cueva de Montesinos" }
-  ],
-  "places": [
     {
-      "id": "campos-de-montiel",
-      "title": "Campo de Montiel",
-      "description": "Comarca natural e histórica, escenario de leyenda y naturaleza. Ideal para rutas a pie, observación de aves y turismo rural."
+      "place": "Torre de Juan Abad",
+      "detail": "9 km · 15 min · casa de Quevedo"
     },
     {
-      "id": "villamanrique",
-      "title": "Villamanrique",
-      "description": "Municipio más cercano a la finca. Punto de partida para descubrir la vida rural manchega y la gastronomía local."
+      "place": "Villanueva de los Infantes",
+      "detail": "27 km · 35 min · plaza y conventos"
     },
     {
-      "id": "torre-de-juan-abad",
-      "title": "Torre de Juan Abad",
-      "description": "A 15 minutos. Casa de los Señores de la Torre, donde Quevedo escribió parte de su obra."
+      "place": "Montiel",
+      "detail": "30 km · 35 min · Castillo de la Estrella"
     },
     {
-      "id": "villanueva-de-los-infantes",
-      "title": "Villanueva de los Infantes",
-      "description": "A 35 minutos. Plaza Mayor, conventos y el pueblo que se disputa ser el lugar de La Mancha del Quijote."
+      "place": "Fuenllana",
+      "detail": "32 km · 40 min · convento de Santo Tomás"
     },
     {
-      "id": "patrimonio",
-      "title": "Castillo de Montizón",
-      "description": "Fortaleza del siglo XIII en el término de Villamanrique, entre el olivar y Sierra Morena. Parada de la Ruta del Quijote."
+      "place": "Alcaraz",
+      "detail": "57 km · 1 h · villa histórica y sierra"
     },
     {
-      "id": "lagunas",
-      "title": "Lagunas de Ruidera",
-      "description": "A 1 h 10 min. Quince lagunas encadenadas. Ossa de Montiel y la Cueva de Montesinos quedan a 1 h 20 min."
+      "place": "Viso del Marqués",
+      "detail": "54 km · 1 h · palacio y archivo de la Marina"
+    },
+    {
+      "place": "San Carlos del Valle",
+      "detail": "54 km · 1 h 5 min · iglesia barroca"
+    },
+    {
+      "place": "Valdepeñas",
+      "detail": "51 km · 1 h 10 min · bodegas"
+    },
+    {
+      "place": "Lagunas de Ruidera",
+      "detail": "62 km · 1 h 10 min · quince lagunas"
+    },
+    {
+      "place": "Ossa de Montiel",
+      "detail": "77 km · 1 h 20 min · Cueva de Montesinos"
     }
   ],
   "huntingLink": {
     "text": "La Calerilla está en Villamanrique, en el mismo entorno de la finca.",
     "label": "Cómo llegar a La Calerilla"
+  },
+  "plans": {
+    "title": "Planes a menos de una hora",
+    "lead": "Tiempos aproximados en coche desde el casco de Villamanrique. La finca está a unos minutos más, por el Camino de los Collados.",
+    "groups": [
+      {
+        "title": "Naturaleza y paseos",
+        "items": [
+          {
+            "name": "Los caminos de la finca",
+            "meta": "Desde la puerta del bungalow",
+            "text": "Olivar, encinas y monte mediterráneo para caminar o ir en bici sin coger el coche. Al anochecer, el cielo oscuro del campo, lejos de cualquier ciudad."
+          },
+          {
+            "name": "Castillo de Montizón y la hoz del Guadalén",
+            "meta": "9 km · 15 min",
+            "text": "Fortaleza del siglo XIII de la Orden de Santiago, asomada a la hoz del río Guadalén. Aquí vivió Jorge Manrique. Es de propiedad privada: consulte las visitas antes de ir.",
+            "image": "patrimonio"
+          },
+          {
+            "name": "Las estepas del Campo de Montiel",
+            "meta": "Desde 15 min",
+            "text": "Llanuras de cereal protegidas como zona de especial protección para las aves esteparias. Mejor al amanecer o al atardecer, con prismáticos y sin salir de los caminos.",
+            "image": "campos-de-montiel"
+          }
+        ]
+      },
+      {
+        "title": "Pueblos con historia",
+        "items": [
+          {
+            "name": "Villamanrique",
+            "meta": "10 min",
+            "text": "Iglesia de San Andrés, del siglo XVI, con una torre de 107 escalones, y la Casa Grande, con patio renacentista de galerías de madera. El pueblo de Jorge Manrique.",
+            "image": "villamanrique"
+          },
+          {
+            "name": "Torre de Juan Abad",
+            "meta": "9 km · 15 min",
+            "text": "La casa-museo de Quevedo, que escribió aquí parte de su obra, un órgano del siglo XVII con sus piezas originales y el Centro Internacional de Humor Gráfico.",
+            "image": "torre-de-juan-abad"
+          },
+          {
+            "name": "Terrinches",
+            "meta": "Unos 25 min",
+            "text": "La torre del castillo, de finales del siglo XIII y de la Orden de Santiago, resistió en 1282 el asedio de los benimerines. Se ve libremente por fuera."
+          },
+          {
+            "name": "Villanueva de los Infantes",
+            "meta": "27 km · 35 min",
+            "text": "Conjunto histórico con una de las plazas mayores más bellas de La Mancha, casas blasonadas y el convento de Santo Domingo, donde murió Quevedo en 1645.",
+            "image": "villanueva-de-los-infantes"
+          },
+          {
+            "name": "Montiel",
+            "meta": "30 km · 35 min",
+            "text": "El Castillo de la Estrella, donde en 1369 Enrique de Trastámara dio muerte a su hermano, el rey Pedro I."
+          },
+          {
+            "name": "Fuenllana",
+            "meta": "32 km · 40 min",
+            "text": "Pueblo natal de santo Tomás de Villanueva, con su convento de agustinos."
+          },
+          {
+            "name": "Villanueva de la Fuente",
+            "meta": "Unos 40 min",
+            "text": "Yacimiento de Mentesa Oretana al aire libre en pleno pueblo, con restos íberos, romanos y medievales, y el museo de la ciudad. El río nace aquí de tres manantiales."
+          },
+          {
+            "name": "Alhambra",
+            "meta": "Unos 50 min",
+            "text": "Castillo del siglo XII en lo alto del cerro, declarado Bien de Interés Cultural, y la necrópolis rupestre de las Eras."
+          }
+        ]
+      },
+      {
+        "title": "Si tiene medio día",
+        "items": [
+          {
+            "name": "Alcaraz",
+            "meta": "57 km · 1 h",
+            "text": "Villa monumental a los pies de la sierra, con plaza mayor renacentista y las torres del Tardón y de la Trinidad."
+          },
+          {
+            "name": "Viso del Marqués",
+            "meta": "54 km · 1 h",
+            "text": "El palacio del Marqués de Santa Cruz, del siglo XVI, que hoy guarda el Archivo General de la Marina."
+          }
+        ]
+      }
+    ]
+  },
+  "weekend": {
+    "title": "Un fin de semana desde la finca",
+    "days": [
+      {
+        "day": "Viernes",
+        "text": "Llegada por la tarde, paseo por el olivar y cena en la finca (pídala al reservar). Chimenea y cielo de estrellas."
+      },
+      {
+        "day": "Sábado",
+        "text": "Mañana en Villanueva de los Infantes: Plaza Mayor, calles blasonadas y el convento donde murió Quevedo. Comida en el pueblo. A la vuelta, Torre de Juan Abad y atardecer junto al castillo de Montizón."
+      },
+      {
+        "day": "Domingo",
+        "text": "Desayuno sin prisa, piscina en temporada o paseo por los caminos de la finca. Antes de volver, el Castillo de la Estrella en Montiel o la iglesia de Villamanrique."
+      }
+    ],
+    "note": "Le ayudamos a ajustar el plan a su grupo por WhatsApp."
   },
   "cta": {
     "title": "Explore La Mancha desde Los Collados de San Miguel",

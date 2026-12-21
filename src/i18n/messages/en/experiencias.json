@@ -8,10 +8,22 @@
   "detail": "We can put together a tailor-made route for you. Simply tell us your preferences, how much time you have and how many people will take part. Our team will suggest your tailor-made route.",
   "note": "We recommend adding activities when you book your stay, so that nothing is fully booked by the time you arrive.",
   "cards": [
-    { "title": "Campo de Montiel", "description": "Walking routes through the natural landscape of La Mancha." },
-    { "title": "Authentic La Mancha", "description": "Villages, landscapes and heritage of the region." },
-    { "title": "Gastronomic experience", "description": "The flavours of La Mancha in a unique setting." },
-    { "title": "Sport and adventure", "description": "Cycling, walking, ballooning and more in the surroundings." },
+    {
+      "title": "Campo de Montiel",
+      "description": "Walking routes through the natural landscape of La Mancha."
+    },
+    {
+      "title": "Authentic La Mancha",
+      "description": "Villages, landscapes and heritage of the region."
+    },
+    {
+      "title": "Gastronomic experience",
+      "description": "The flavours of La Mancha in a unique setting."
+    },
+    {
+      "title": "Sport and adventure",
+      "description": "Cycling, walking, ballooning and more in the surroundings."
+    },
     {
       "title": "Visit to a livestock farm",
       "description": "See rural life and livestock care close to the estate."
@@ -33,5 +45,9 @@
   "cta": {
     "title": "Design your tailor-made route",
     "text": "Tell us what you are looking for and we will propose an experience shaped around your group."
+  },
+  "entornoLink": {
+    "text": "What is there to see within an hour of the estate? Walks, villages and a weekend plan on",
+    "label": "Surroundings"
   }
 }

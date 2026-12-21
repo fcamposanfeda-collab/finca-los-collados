@@ -11,11 +11,15 @@
     },
     {
       "q": "¿Qué incluye la estancia?",
-      "a": "Desayuno, Wi-Fi, aire acondicionado, porche y acceso a zonas comunes y piscina."
+      "a": "Desayuno, Wi-Fi, aire acondicionado, porche y acceso a zonas comunes y piscina. Comida y cena van aparte: puede pedirlas al reservar o con unos días de antelación."
+    },
+    {
+      "q": "¿Se puede comer o cenar en la finca?",
+      "a": "Sí. El desayuno está incluido; la comida y la cena van aparte y se preparan bajo petición. Pídalas al reservar o con unos días de antelación."
     },
     {
       "q": "¿Cómo se reserva un bungalow?",
-      "a": "La vía más directa es Booking.com, con disponibilidad en tiempo real. También puede escribirnos por WhatsApp o usar el formulario; antes de confirmar cruzamos las fechas con el calendario de Booking.com."
+      "a": "Reservando directamente con nosotros por WhatsApp, teléfono o formulario, desde 90 € la noche por bungalow (desayuno e IVA incluidos). Ese precio no está en Booking.com. También puede reservar en Booking.com con su tarifa; antes de confirmar cruzamos las fechas con su calendario."
     },
     {
       "q": "¿Se puede alquilar la finca completa?",
@@ -207,7 +211,7 @@
   "packs": [
     {
       "q": "¿Los packs se reservan en Booking.com?",
-      "a": "El alojamiento se reserva en Booking.com. El contenido del pack (cena, actividades, etc.) se confirma con nosotros por WhatsApp o formulario."
+      "a": "Lo más sencillo es reservar todo directamente con nosotros por WhatsApp o formulario: alojamiento desde 90 € la noche y el contenido del pack (cena, detalles, actividades) en la misma reserva."
     },
     {
       "q": "¿Qué packs hay?",
@@ -215,7 +219,7 @@
     },
     {
       "q": "¿Los precios de los packs están publicados?",
-      "a": "El precio se confirma al pedir fechas, según temporada, número de personas y servicios."
+      "a": "El alojamiento parte de 90 € la noche por bungalow en reserva directa (desayuno e IVA incluidos). El resto del pack se confirma al pedir fechas, según temporada, número de personas y servicios."
     },
     {
       "q": "¿Son pet friendly?",

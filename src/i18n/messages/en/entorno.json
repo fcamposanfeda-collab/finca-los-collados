@@ -4,56 +4,163 @@
     "title": "The La Mancha the guidebooks miss",
     "subtitle": "Campo de Montiel, Villamanrique, Iberian heritage and the most authentic La Mancha, a few kilometres from Torre de Juan Abad and Villanueva de los Infantes."
   },
-  "intro": "Finca Los Collados de San Miguel is in Villamanrique, in Campo de Montiel. From the village you can reach Torre de Juan Abad, Villanueva de los Infantes, Montiel, Valdepeñas, the Ruidera Lagoons or Alcaraz. All of them are within an hour and a half.",
-  "distancesTitle": "Within an hour and a half",
+  "intro": "Finca Los Collados de San Miguel is in Villamanrique, in Campo de Montiel. Here are plans to fill a weekend without spending the day in the car: everything we suggest is within an hour.",
+  "distancesTitle": "Distances from Villamanrique",
   "distancesNote": "Approximate driving distances from Villamanrique village. The last stretch to the estate is Camino de los Collados, km 4,4.",
   "distances": [
-    { "place": "Torre de Juan Abad", "detail": "9 km · 15 min · Quevedo’s house" },
-    { "place": "Villanueva de los Infantes", "detail": "27 km · 35 min · square and convents" },
-    { "place": "Montiel", "detail": "30 km · 35 min · Castle of la Estrella" },
-    { "place": "Fuenllana", "detail": "32 km · 40 min · convent of Saint Thomas" },
-    { "place": "Alcaraz", "detail": "57 km · 1 h · historic town and hills" },
-    { "place": "Viso del Marqués", "detail": "54 km · 1 h · palace and naval archive" },
-    { "place": "San Carlos del Valle", "detail": "54 km · 1 h 5 min · baroque church" },
-    { "place": "Valdepeñas", "detail": "51 km · 1 h 10 min · wineries" },
-    { "place": "Ruidera Lagoons", "detail": "62 km · 1 h 10 min · fifteen lagoons" },
-    { "place": "Ossa de Montiel", "detail": "77 km · 1 h 20 min · Cave of Montesinos" }
-  ],
-  "places": [
     {
-      "id": "campos-de-montiel",
-      "title": "Campo de Montiel",
-      "description": "A natural and historic region, a setting of legend and open country. Ideal for walking, birdwatching and a rural getaway."
+      "place": "Torre de Juan Abad",
+      "detail": "9 km · 15 min · Quevedo’s house"
     },
     {
-      "id": "villamanrique",
-      "title": "Villamanrique",
-      "description": "The nearest village to the estate. A starting point for discovering rural life in La Mancha and local cooking."
+      "place": "Villanueva de los Infantes",
+      "detail": "27 km · 35 min · square and convents"
     },
     {
-      "id": "torre-de-juan-abad",
-      "title": "Torre de Juan Abad",
-      "description": "15 minutes away. The Casa de los Señores de la Torre, where Quevedo wrote part of his work."
+      "place": "Montiel",
+      "detail": "30 km · 35 min · Castle of la Estrella"
     },
     {
-      "id": "villanueva-de-los-infantes",
-      "title": "Villanueva de los Infantes",
-      "description": "35 minutes away. The Plaza Mayor, convents, and the town that claims to be the place in La Mancha of Don Quixote."
+      "place": "Fuenllana",
+      "detail": "32 km · 40 min · convent of Saint Thomas"
     },
     {
-      "id": "patrimonio",
-      "title": "Castillo de Montizón",
-      "description": "A 13th-century fortress in the municipality of Villamanrique, between the olive groves and the Sierra Morena. A stop on the Quixote route."
+      "place": "Alcaraz",
+      "detail": "57 km · 1 h · historic town and hills"
     },
     {
-      "id": "lagunas",
-      "title": "Ruidera Lagoons",
-      "description": "1 h 10 min away. Fifteen linked lagoons. Ossa de Montiel and the Cave of Montesinos are 1 h 20 min away."
+      "place": "Viso del Marqués",
+      "detail": "54 km · 1 h · palace and naval archive"
+    },
+    {
+      "place": "San Carlos del Valle",
+      "detail": "54 km · 1 h 5 min · baroque church"
+    },
+    {
+      "place": "Valdepeñas",
+      "detail": "51 km · 1 h 10 min · wineries"
+    },
+    {
+      "place": "Ruidera Lagoons",
+      "detail": "62 km · 1 h 10 min · fifteen lagoons"
+    },
+    {
+      "place": "Ossa de Montiel",
+      "detail": "77 km · 1 h 20 min · Cave of Montesinos"
     }
   ],
   "huntingLink": {
     "text": "La Calerilla is in Villamanrique, in the same countryside as the estate.",
     "label": "Getting to La Calerilla"
+  },
+  "plans": {
+    "title": "Within an hour",
+    "lead": "Approximate driving times from Villamanrique village. The estate is a few minutes further along Camino de los Collados.",
+    "groups": [
+      {
+        "title": "Nature and walks",
+        "items": [
+          {
+            "name": "The estate’s own tracks",
+            "meta": "From your bungalow door",
+            "text": "Olive groves, holm oaks and Mediterranean scrub to walk or cycle without taking the car. After dark, a deep country sky far from any city."
+          },
+          {
+            "name": "Montizón Castle and the Guadalén gorge",
+            "meta": "9 km · 15 min",
+            "text": "A 13th-century fortress of the Order of Santiago, perched over the gorge of the River Guadalén. The poet Jorge Manrique lived here. It is privately owned, so check visiting arrangements before you go.",
+            "image": "patrimonio"
+          },
+          {
+            "name": "The Campo de Montiel steppes",
+            "meta": "From 15 min",
+            "text": "Open cereal plains protected as a special protection area for steppe birds. Best at dawn or dusk, with binoculars and staying on the tracks.",
+            "image": "campos-de-montiel"
+          }
+        ]
+      },
+      {
+        "title": "Historic villages",
+        "items": [
+          {
+            "name": "Villamanrique",
+            "meta": "10 min",
+            "text": "The 16th-century church of San Andrés, with a 107-step tower, and the Casa Grande, with a Renaissance courtyard and wooden galleries. Jorge Manrique’s village.",
+            "image": "villamanrique"
+          },
+          {
+            "name": "Torre de Juan Abad",
+            "meta": "9 km · 15 min",
+            "text": "Quevedo’s house museum, where he wrote part of his work, a 17th-century organ with its original parts and the International Centre for Graphic Humour.",
+            "image": "torre-de-juan-abad"
+          },
+          {
+            "name": "Terrinches",
+            "meta": "About 25 min",
+            "text": "The castle keep, built in the late 13th century by the Order of Santiago, held out against the Marinid siege of 1282. Free to view from outside."
+          },
+          {
+            "name": "Villanueva de los Infantes",
+            "meta": "27 km · 35 min",
+            "text": "A listed historic town with one of the finest main squares in La Mancha, coats of arms on every street and the Dominican convent where Quevedo died in 1645.",
+            "image": "villanueva-de-los-infantes"
+          },
+          {
+            "name": "Montiel",
+            "meta": "30 km · 35 min",
+            "text": "The Castillo de la Estrella, where in 1369 Henry of Trastámara killed his half-brother, King Peter I."
+          },
+          {
+            "name": "Fuenllana",
+            "meta": "32 km · 40 min",
+            "text": "Birthplace of Saint Thomas of Villanova, with its Augustinian convent."
+          },
+          {
+            "name": "Villanueva de la Fuente",
+            "meta": "About 40 min",
+            "text": "The open-air site of Mentesa Oretana in the middle of the village, with Iberian, Roman and medieval remains, and the town museum. The river rises here from three springs."
+          },
+          {
+            "name": "Alhambra",
+            "meta": "About 50 min",
+            "text": "A 12th-century hilltop castle, a listed heritage site, and the rock-cut necropolis of Las Eras."
+          }
+        ]
+      },
+      {
+        "title": "With half a day to spare",
+        "items": [
+          {
+            "name": "Alcaraz",
+            "meta": "57 km · 1 h",
+            "text": "A monumental town at the foot of the sierra, with a Renaissance main square and the Tardón and Trinidad towers."
+          },
+          {
+            "name": "Viso del Marqués",
+            "meta": "54 km · 1 h",
+            "text": "The 16th-century palace of the Marquis of Santa Cruz, now home to the Spanish Navy’s General Archive."
+          }
+        ]
+      }
+    ]
+  },
+  "weekend": {
+    "title": "A weekend from the estate",
+    "days": [
+      {
+        "day": "Friday",
+        "text": "Arrive in the afternoon, walk through the olive grove and have dinner on the estate (ask when you book). Fireside and starry sky."
+      },
+      {
+        "day": "Saturday",
+        "text": "Morning in Villanueva de los Infantes: the main square, streets of coats of arms and the convent where Quevedo died. Lunch in town. On the way back, Torre de Juan Abad and sunset by Montizón Castle."
+      },
+      {
+        "day": "Sunday",
+        "text": "A slow breakfast, the pool in season or a walk on the estate’s tracks. Before heading home, the Castillo de la Estrella in Montiel or the church in Villamanrique."
+      }
+    ],
+    "note": "We are happy to tailor the plan to your group on WhatsApp."
   },
   "cta": {
     "title": "Explore La Mancha from Los Collados de San Miguel",

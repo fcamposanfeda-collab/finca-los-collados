@@ -7,7 +7,7 @@
   "barWhatsapp": "WhatsApp",
   "barCall": "Appeler",
   "directPerk": {
-    "label": "Remise pour réservation directe.",
+    "label": "À partir de 90 € la nuit en réservation directe (pas sur Booking.com).",
     "whatsapp": "Réservez par WhatsApp",
     "or": " ou par ",
     "phone": "téléphone"
@@ -109,7 +109,7 @@
   "trust": {
     "title": "Pourquoi réserver à Los Collados de San Miguel",
     "ratingTitle": "Note des voyageurs",
-    "rating": "9,7 / 10 · 105 avis sur Booking.com.",
+    "rating": "9,7 / 10 · 118 avis sur Booking.com.",
     "ratingLink": "Voir la fiche Booking.com",
     "includesTitle": "Le séjour comprend",
     "includes": [
