@@ -7,7 +7,7 @@
   "barWhatsapp": "WhatsApp",
   "barCall": "Call",
   "directPerk": {
-    "label": "Direct booking discount.",
+    "label": "From €90 a night when you book direct (not on Booking.com).",
     "whatsapp": "Book by WhatsApp",
     "or": " or by ",
     "phone": "phone"
@@ -109,7 +109,7 @@
   "trust": {
     "title": "Why book at Los Collados de San Miguel",
     "ratingTitle": "Guest rating",
-    "rating": "9.7 / 10 · 105 reviews on Booking.com.",
+    "rating": "9.7 / 10 · 118 reviews on Booking.com.",
     "ratingLink": "View the Booking.com listing",
     "includesTitle": "Your stay includes",
     "includes": [

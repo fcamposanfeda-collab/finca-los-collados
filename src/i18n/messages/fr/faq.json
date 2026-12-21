@@ -10,12 +10,16 @@
       "a": "Il y a 8 bungalows, pour 16 adultes au maximum. Les enfants dépendent de la configuration de chaque réservation."
     },
     {
-      "q": "Que comprend le séjour ?",
-      "a": "Petit-déjeuner, Wi-Fi, climatisation, porche et accès aux espaces communs et à la piscine."
+      "q": "Que comprend le séjour ?",
+      "a": "Petit-déjeuner, Wi-Fi, climatisation, porche et accès aux espaces communs et à la piscine. Le déjeuner et le dîner sont en supplément : demandez-les à la réservation ou quelques jours à l’avance."
+    },
+    {
+      "q": "Peut-on déjeuner ou dîner au domaine ?",
+      "a": "Oui. Le petit-déjeuner est inclus ; le déjeuner et le dîner sont en supplément et préparés sur demande. Demandez-les à la réservation ou quelques jours à l’avance."
     },
     {
       "q": "Comment réserver un bungalow ?",
-      "a": "Le moyen le plus direct est Booking.com, avec les disponibilités en temps réel. Vous pouvez aussi écrire sur WhatsApp ou utiliser le formulaire ; nous vérifions toujours le calendrier Booking.com avant de confirmer."
+      "a": "En réservant directement chez nous par WhatsApp, téléphone ou formulaire, à partir de 90 € la nuit (bungalow pour deux, petit-déjeuner et TVA inclus). Ce prix n’est pas proposé sur Booking.com. Vous pouvez aussi réserver sur Booking.com à son tarif ; nous vérifions toujours son calendrier avant de confirmer."
     },
     {
       "q": "Peut-on privatiser le domaine ?",
@@ -207,7 +211,7 @@
   "packs": [
     {
       "q": "Les formules se réservent-elles sur Booking.com ?",
-      "a": "L’hébergement se réserve sur Booking.com. Le reste de la formule (dîner, activités, etc.) se confirme avec nous sur WhatsApp ou via le formulaire."
+      "a": "Le plus simple est de tout réserver directement chez nous par WhatsApp ou formulaire : l’hébergement à partir de 90 € la nuit et le contenu de la formule (dîner, attentions, activités) dans la même réservation."
     },
     {
       "q": "Quelles formules proposez-vous ?",
@@ -215,7 +219,7 @@
     },
     {
       "q": "Les prix des formules sont-ils publiés ?",
-      "a": "Le prix est confirmé à réception de vos dates, selon la saison, le nombre de personnes et les services."
+      "a": "L’hébergement est à partir de 90 € la nuit en réservation directe (bungalow pour deux, petit-déjeuner et TVA inclus). Le reste de la formule est confirmé à la demande de dates, selon la saison, le nombre de personnes et les services."
     },
     {
       "q": "Les animaux sont-ils acceptés ?",

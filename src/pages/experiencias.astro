@@ -5,13 +5,14 @@ import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
 import { useI18n } from '../i18n';
 
-const { locale, copy } = useI18n(Astro);
+const { locale, copy, href } = useI18n(Astro);
 const meta = getPageMeta('experiencias', locale);
 const page = copy.experiencias as {
   hero: { eyebrow: string; title: string; subtitle: string };
   intro: string;
   detail: string;
   note: string;
+  entornoLink: { text: string; label: string };
   cards: { title: string; description: string }[];
   activitiesAria: string;
   activities: string[];
@@ -60,6 +61,9 @@ const cardImages = [
         {page.activities.map((activity) => <li>{activity}</li>)}
       </ul>
       <p class="page-content__lead page-content__lead--full experiencias-note">{page.note}</p>
+      <p class="page-content__lead page-content__lead--full">
+        {page.entornoLink.text} <a href={href('entorno')}>{page.entornoLink.label}</a>.
+      </p>
     </div>
   </section>
 </ContentPage>

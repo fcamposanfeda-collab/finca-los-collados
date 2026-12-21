@@ -11,11 +11,15 @@
     },
     {
       "q": "What is included in the stay?",
-      "a": "Breakfast, Wi-Fi, air conditioning, a porch, and access to shared areas and the swimming pool."
+      "a": "Breakfast, Wi-Fi, air conditioning, a porch, and access to shared areas and the swimming pool. Lunch and dinner are extra: ask for them when you book or a few days ahead."
+    },
+    {
+      "q": "Can we have lunch or dinner on the estate?",
+      "a": "Yes. Breakfast is included; lunch and dinner are extra and prepared on request. Ask for them when you book or a few days ahead."
     },
     {
       "q": "How do I book a bungalow?",
-      "a": "The most direct route is Booking.com, with live availability. You can also write on WhatsApp or use the form; we always check the Booking.com calendar before confirming."
+      "a": "Book directly with us by WhatsApp, phone or the form, from €90 a night (a bungalow for two, breakfast and VAT included). That rate is not on Booking.com. You can also book on Booking.com at its own rate; we always check its calendar before confirming."
     },
     {
       "q": "Can we take the whole estate?",
@@ -207,7 +211,7 @@
   "packs": [
     {
       "q": "Are packages booked on Booking.com?",
-      "a": "Lodging is booked on Booking.com. The rest of the package (dinner, activities, and so on) is confirmed with us on WhatsApp or via the form."
+      "a": "The simplest way is to book everything directly with us by WhatsApp or the form: accommodation from €90 a night and the package extras (dinner, touches, activities) in the same booking."
     },
     {
       "q": "Which packages are available?",
@@ -215,7 +219,7 @@
     },
     {
       "q": "Are package prices published?",
-      "a": "Prices are confirmed once you send your dates, depending on season, group size and services."
+      "a": "Accommodation starts at €90 a night when you book direct (a bungalow for two, breakfast and VAT included). The rest of the package is confirmed when you send your dates, depending on season, group size and services."
     },
     {
       "q": "Are they pet-friendly?",

@@ -9,7 +9,7 @@ const { locale, copy, href } = useI18n(Astro);
 const meta = getPageMeta('gastronomia', locale);
 const page = copy.gastronomia as {
   hero: { eyebrow: string; title: string; subtitle: string };
-  intro: { eyebrow: string; title: string; text: string; huntingText: string; huntingLink: string };
+  intro: { eyebrow: string; title: string; text: string; mealsNote: string; huntingText: string; huntingLink: string };
   table: {
     eyebrow: string;
     title: string;
@@ -57,6 +57,7 @@ const wayHrefs = [href('packs'), href('eventos'), href('la-calerilla')];
         <p class="eyebrow gastro-eyebrow">{page.intro.eyebrow}</p>
         <h2 class="gastro-title">{page.intro.title}</h2>
         <p class="gastro-text">{page.intro.text}</p>
+        <p class="gastro-text">{page.intro.mealsNote}</p>
         <p class="gastro-note">
           {page.intro.huntingText}{' '}
           <a href={href('la-calerilla')}>{page.intro.huntingLink}</a>
