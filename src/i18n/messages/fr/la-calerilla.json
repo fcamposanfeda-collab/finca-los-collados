@@ -111,7 +111,7 @@
         ]
       },
       {
-        "title": "La table et le repos",
+        "title": "La table",
         "photos": [
           {
             "id": "comida",
@@ -124,14 +124,14 @@
             "alt": "Plat de gibier au romarin dans la vaisselle du domaine"
           },
           {
-            "id": "llegada",
-            "caption": "Arrivée au domaine",
-            "alt": "Tout-terrain classique devant la maison principale, avec une fontaine au premier plan"
+            "id": "quesos",
+            "caption": "Plateau de fromages",
+            "alt": "Plateau de fromages avec raisins, myrtilles et noix dans un plat au sceau du domaine"
           },
           {
-            "id": "bungalows",
-            "caption": "Bungalows parmi les oliviers",
-            "alt": "Vue aérienne des bungalows en pierre et de la maison principale parmi les oliviers"
+            "id": "albondigas",
+            "caption": "Boulettes au chocolat",
+            "alt": "Boulettes en sauce sur lesquelles on râpe du chocolat, la campagne en arrière-plan"
           }
         ]
       }

@@ -111,7 +111,7 @@
         ]
       },
       {
-        "title": "Table and rest",
+        "title": "The table",
         "photos": [
           {
             "id": "comida",
@@ -124,14 +124,14 @@
             "alt": "Game dish with rosemary on the estate's tableware"
           },
           {
-            "id": "llegada",
-            "caption": "Arriving at the estate",
-            "alt": "Classic off-road vehicle outside the main house, with a fountain in front"
+            "id": "quesos",
+            "caption": "Cheese board",
+            "alt": "Cheese board with grapes, blueberries and walnuts on a platter bearing the estate seal"
           },
           {
-            "id": "bungalows",
-            "caption": "Bungalows among olive trees",
-            "alt": "Aerial view of the stone bungalows and the main house among olive trees"
+            "id": "albondigas",
+            "caption": "Meatballs with chocolate",
+            "alt": "Meatballs in sauce with chocolate being grated over them, countryside behind"
           }
         ]
       }

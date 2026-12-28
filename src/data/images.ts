@@ -62,8 +62,8 @@ const imagesRaw = {
       temporada: { src: '/images/calerilla-temporada.jpg', ratio: 1 },
       comida: { src: '/images/calerilla-comida-grupo.jpg', ratio: 3 / 4 },
       plato: { src: '/images/gastronomia-perdiz.jpg', ratio: 3 / 4 },
-      llegada: { src: '/images/finca-llegada-todoterreno.jpg', ratio: 3 / 4 },
-      bungalows: { src: '/images/finca-bungalows-aerea.jpg', ratio: 4 / 3 },
+      quesos: { src: '/images/calerilla-tabla-quesos.jpg', ratio: 3 / 4 },
+      albondigas: { src: '/images/gastronomia-albondigas.jpg', ratio: 3 / 4 },
     },
   },
 
