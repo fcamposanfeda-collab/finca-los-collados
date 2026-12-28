@@ -15,8 +15,10 @@ const { src, poster, title, text, aria, transcriptLabel, transcript, credit } = 
 
 <section class="section hunting-jornada" aria-labelledby="hunting-jornada-title">
   <div class="container hunting-jornada__inner">
-    <h2 id="hunting-jornada-title" class="section__title">{title}</h2>
-    <p class="hunting-jornada__lead">{text}</p>
+    <div>
+      <h2 id="hunting-jornada-title" class="section__title">{title}</h2>
+      <p class="hunting-jornada__lead">{text}</p>
+    </div>
     <figure class="hunting-jornada__figure">
       <video
         class="hunting-jornada__video"
@@ -42,8 +44,13 @@ const { src, poster, title, text, aria, transcriptLabel, transcript, credit } = 
 </section>
 
 <style>
-  .hunting-jornada__inner {
-    max-width: 52rem;
+  @media (min-width: 900px) {
+    .hunting-jornada__inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: center;
+    }
   }
 
   .hunting-jornada__lead {
@@ -53,15 +60,12 @@ const { src, poster, title, text, aria, transcriptLabel, transcript, credit } = 
   }
 
   .hunting-jornada__figure {
-    margin: 0 auto;
-    max-width: 848px;
-    width: fit-content;
+    margin: 0;
   }
 
   .hunting-jornada__video {
     display: block;
-    width: 640px;
-    max-width: 100%;
+    width: 100%;
     height: auto;
     aspect-ratio: 640 / 480;
     object-fit: cover;

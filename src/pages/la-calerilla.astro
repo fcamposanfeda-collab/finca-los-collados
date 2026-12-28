@@ -120,7 +120,7 @@ const galleryGroups = page.gallery.groups.map((group) => ({
   <section class="page-content">
     <div class="container page-content__inner page-content__inner--wide">
       <h2 class="section__title">{page.experience.title}</h2>
-      <ol class="capacity-list">
+      <ol class="capacity-list capacity-list--steps">
         {page.experience.steps.map((step) => <li>{step}</li>)}
       </ol>
       <h2 class="section__title">{page.modalitiesTitle}</h2>
@@ -149,15 +149,21 @@ const galleryGroups = page.gallery.groups.map((group) => ({
   <section class="page-content page-content--alt section--alt">
     <div class="container page-content__inner">
       <h2 class="section__title">{page.ojeoTitle}</h2>
+      <div class="two-cols">
+      <div>
       <h3>{page.ojeoIncludesTitle}</h3>
       <ul class="capacity-list">
         {page.ojeoIncludes.map((item) => <li>{item}</li>)}
       </ul>
+      </div>
+      <div>
       <h3>{page.ojeoExtraTitle}</h3>
       <ul class="capacity-list">
         {page.ojeoExtra.map((item) => <li>{item}</li>)}
       </ul>
-      <p>{page.reserveNote}</p>
+      </div>
+      </div>
+      <p class="ojeo-note">{page.reserveNote}</p>
       <p>
         <a href={href('caza-ojeo-perdiz')} class="btn">{t('common.seeMore')}</a>
       </p>
@@ -187,3 +193,9 @@ const galleryGroups = page.gallery.groups.map((group) => ({
     />
   </div>
 </ContentPage>
+
+<style>
+  .ojeo-note {
+    margin-top: 2rem;
+  }
+</style>

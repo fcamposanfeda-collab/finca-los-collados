@@ -1,5 +1,6 @@
 ---
 import ContentPage from '../../components/ui/ContentPage.astro';
+import SplitMedia from '../../components/ui/SplitMedia.astro';
 import TrustBlock from '../../components/conversion/TrustBlock.astro';
 import HuntingQuickRequest from '../../components/forms/HuntingQuickRequest.astro';
 import ContactForm from '../../components/forms/ContactForm.astro';
@@ -45,29 +46,27 @@ const notes = visibleLines(page.notes);
   extraHref="#solicitud-caza"
   extraTrack="dossier"
 >
-  <section class="page-content">
-    <div class="container page-content__inner">
-      <p class="page-content__lead">{page.intro}</p>
-      <ul class="capacity-list">
-        {page.points.map((item) => <li>{item}</li>)}
-      </ul>
-      <h2>{page.linksTitle}</h2>
-      <ul class="capacity-list">
-        {page.links.map((item) => (
-          <li>
-            <a href={href(item.pageKey)}>{item.label}</a>
-          </li>
-        ))}
-      </ul>
-      {
-        notes.length > 0 && (
-          <ul class="capacity-list">
-            {notes.map((item) => <li>{item}</li>)}
-          </ul>
-        )
-      }
-    </div>
-  </section>
+  <SplitMedia src={images.alojamiento.porche} alt={t('images.bungalowPorche')}>
+    <p class="page-content__lead">{page.intro}</p>
+    <ul class="capacity-list">
+      {page.points.map((item) => <li>{item}</li>)}
+    </ul>
+    <h2>{page.linksTitle}</h2>
+    <ul class="capacity-list">
+      {page.links.map((item) => (
+        <li>
+          <a href={href(item.pageKey)}>{item.label}</a>
+        </li>
+      ))}
+    </ul>
+    {
+      notes.length > 0 && (
+        <ul class="capacity-list">
+          {notes.map((item) => <li>{item}</li>)}
+        </ul>
+      )
+    }
+  </SplitMedia>
   <HuntingQuickRequest source="quick-caza-y-alojamiento" />
   <TrustBlock variant="hunting" />
   <div id="solicitud-caza">

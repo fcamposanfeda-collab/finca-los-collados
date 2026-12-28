@@ -25,6 +25,14 @@ const page = copy.entorno as {
   weekend: { title: string; days: { day: string; text: string }[]; note: string };
   cta: { title: string; text: string };
 };
+
+// Las tarjetas con foto y las de solo texto van en filas separadas para que no queden recuadros vacíos.
+const planGroups = page.plans.groups.map((group) => ({
+  title: group.title,
+  rows: [group.items.filter((item) => item.image), group.items.filter((item) => !item.image)].filter(
+    (row) => row.length > 0,
+  ),
+}));
 ---
 
 <ContentPage
@@ -47,11 +55,12 @@ const page = copy.entorno as {
       <h2 class="section__title">{page.plans.title}</h2>
       <p class="page-content__lead">{page.plans.lead}</p>
       {
-        page.plans.groups.map((group) => (
+        planGroups.map((group) => (
           <section class="entorno-group">
             <h3 class="entorno-group__title">{group.title}</h3>
-            <div class="feature-grid">
-              {group.items.map((item) => (
+            {group.rows.map((row) => (
+            <div class={`feature-grid entorno-row entorno-row--${row.length}`}>
+              {row.map((item) => (
                 <article class:list={['feature-grid__card', { 'feature-grid__card--media': item.image }]}>
                   {item.image && (
                     <div class="card-media">
@@ -66,9 +75,12 @@ const page = copy.entorno as {
                 </article>
               ))}
             </div>
+            ))}
           </section>
         ))
       }
+      <div class="entorno-plan">
+      <div>
       <h2 class="section__title">{page.weekend.title}</h2>
       <dl class="entorno-weekend">
         {
@@ -81,6 +93,8 @@ const page = copy.entorno as {
         }
       </dl>
       <p class="page-content__lead">{page.weekend.note}</p>
+      </div>
+      <div>
       <h2 class="section__title">{page.distancesTitle}</h2>
       <p class="page-content__lead">{page.distancesNote}</p>
       <table class="distances-table">
@@ -93,6 +107,8 @@ const page = copy.entorno as {
           ))}
         </tbody>
       </table>
+      </div>
+      </div>
     </div>
   </section>
 </ContentPage>
@@ -123,11 +139,48 @@ const page = copy.entorno as {
     margin: 0 0 0.5rem;
   }
 
+  .entorno-row + .entorno-row {
+    margin-top: 1.25rem;
+  }
+
+  .entorno-plan {
+    display: grid;
+    gap: 3rem;
+  }
+
+  .entorno-plan :global(.section__title) {
+    margin-top: 0;
+  }
+
+  @media (min-width: 768px) {
+    .entorno-row--3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .entorno-row--5 {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .entorno-row--5 > * {
+      grid-column: span 2;
+    }
+
+    .entorno-row--5 > :nth-child(n + 4) {
+      grid-column: span 3;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .entorno-plan {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      gap: clamp(2.5rem, 5vw, 5rem);
+    }
+  }
+
   .entorno-weekend {
     display: grid;
     gap: 1rem;
-    max-width: 44rem;
-    margin: 0 auto 1rem;
+    margin: 0 0 1rem;
   }
 
   .entorno-weekend__day {

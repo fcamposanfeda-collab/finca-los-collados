@@ -60,7 +60,6 @@ const title = faqCopy.title as string;
   }
 
   .faq-section__list {
-    max-width: 46rem;
     margin: 0;
     display: grid;
     gap: 0;
@@ -119,6 +118,14 @@ const title = faqCopy.title as string;
     margin: 0 0 1.15rem;
     max-width: var(--measure);
     color: var(--color-muted);
+  }
+
+  @media (min-width: 1024px) {
+    .faq-section .container {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: clamp(2.5rem, 5vw, 5rem);
+    }
   }
 
   @media (min-width: 768px) {

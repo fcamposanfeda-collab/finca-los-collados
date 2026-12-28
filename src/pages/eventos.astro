@@ -71,7 +71,7 @@ const eventVenuePackageIds = [
     <div class="container page-content__inner page-content__inner--wide">
       <h2 class="section__title">{page.eventTypes.title}</h2>
       <p class="page-content__lead">{page.eventTypes.lead}</p>
-      <div class="feature-grid feature-grid--3">
+      <div class="feature-grid feature-grid--4">
         {
           page.eventTypes.items.map((item) => (
             <article class="feature-grid__card">
@@ -89,7 +89,7 @@ const eventVenuePackageIds = [
       <section class="page-content">
         <div class="container page-content__inner" style="margin-inline: auto;">
           <h2>{block.title}</h2>
-          {block.paragraphs.map((p) => <p>{p}</p>)}
+          <div class="two-cols">{block.paragraphs.map((p) => <p>{p}</p>)}</div>
         </div>
       </section>
     ))

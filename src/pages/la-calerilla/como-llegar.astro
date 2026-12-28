@@ -1,6 +1,6 @@
 ---
 import ContentPage from '../../components/ui/ContentPage.astro';
-import ContentImage from '../../components/ui/ContentImage.astro';
+import SplitMedia from '../../components/ui/SplitMedia.astro';
 import TrustBlock from '../../components/conversion/TrustBlock.astro';
 import ContactForm from '../../components/forms/ContactForm.astro';
 import { getPageMeta } from '../../data/pages-meta';
@@ -52,39 +52,36 @@ const notes = visibleLines(page.notes);
   extraHref="#solicitud-caza"
   extraTrack="dossier"
 >
-  <section class="page-content">
-    <div class="container page-content__inner">
-      <p class="page-content__lead">{page.intro}</p>
-      <ul class="capacity-list">
-        {page.points.map((item) => <li>{item}</li>)}
-      </ul>
-      <h2>{page.travelTitle}</h2>
-      <ul class="capacity-list">
-        {page.travel.map((item) => <li>{item}</li>)}
-      </ul>
-      <h2>{page.docsTitle}</h2>
-      <p>{page.docsNote}</p>
-      <ul class="capacity-list">
-        <li>
-          <a href={huntingDocs.clmLicence} rel="noopener noreferrer" target="_blank">{page.clmLicenceLabel}</a>
-        </li>
-        <li>
-          <a href={huntingDocs.europeanFirearmsPass} rel="noopener noreferrer" target="_blank">{page.teaLabel}</a>
-        </li>
-      </ul>
-      {
-        notes.length > 0 && (
-          <ul class="capacity-list">
-            {notes.map((item) => <li>{item}</li>)}
-          </ul>
-        )
-      }
-      <p>
-        <a href={contact.mapsUrl} rel="noopener noreferrer" target="_blank">{page.mapLabel}</a>
-      </p>
-      <ContentImage src={images.hero.entorno} alt={page.mapAlt} />
-    </div>
-  </section>
+  <SplitMedia src={images.hero.entorno} alt={page.mapAlt}>
+    <p class="page-content__lead">{page.intro}</p>
+    <ul class="capacity-list">
+      {page.points.map((item) => <li>{item}</li>)}
+    </ul>
+    <h2>{page.travelTitle}</h2>
+    <ul class="capacity-list">
+      {page.travel.map((item) => <li>{item}</li>)}
+    </ul>
+    <h2>{page.docsTitle}</h2>
+    <p>{page.docsNote}</p>
+    <ul class="capacity-list">
+      <li>
+        <a href={huntingDocs.clmLicence} rel="noopener noreferrer" target="_blank">{page.clmLicenceLabel}</a>
+      </li>
+      <li>
+        <a href={huntingDocs.europeanFirearmsPass} rel="noopener noreferrer" target="_blank">{page.teaLabel}</a>
+      </li>
+    </ul>
+    {
+      notes.length > 0 && (
+        <ul class="capacity-list">
+          {notes.map((item) => <li>{item}</li>)}
+        </ul>
+      )
+    }
+    <p>
+      <a href={contact.mapsUrl} rel="noopener noreferrer" target="_blank">{page.mapLabel}</a>
+    </p>
+  </SplitMedia>
   <TrustBlock variant="hunting" />
   <div id="solicitud-caza">
     <ContactForm

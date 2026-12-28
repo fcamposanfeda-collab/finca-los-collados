@@ -1,0 +1,53 @@
+---
+import ContentImage from './ContentImage.astro';
+
+/** Texto a la izquierda y foto a la derecha con la misma altura; en móvil, la foto va debajo. */
+interface Props {
+  src: string;
+  alt: string;
+  position?: string;
+}
+
+const { src, alt, position = 'center' } = Astro.props;
+---
+
+<section class="page-content">
+  <div class="container split-media">
+    <div class="split-media__text">
+      <slot />
+    </div>
+    <div class="split-media__media" style={`--split-position: ${position}`}>
+      <ContentImage src={src} alt={alt} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .split-media {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .split-media__media :global(.content-image img) {
+    object-position: var(--split-position);
+  }
+
+  @media (min-width: 900px) {
+    .split-media {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(2.5rem, 5vw, 5rem);
+    }
+
+    .split-media__media {
+      position: relative;
+      min-height: 32rem;
+    }
+
+    .split-media__media :global(.content-image) {
+      position: absolute;
+      inset: 0;
+      aspect-ratio: auto;
+    }
+  }
+</style>

@@ -111,6 +111,7 @@ const imagesRaw = {
   },
 
   entorno: {
+    caminos: '/images/calerilla-camino.jpg',
     'campos-de-montiel': '/images/campo-montiel.png',
     villamanrique: '/images/villamanrique-iglesia.jpg',
     'torre-de-juan-abad': '/images/torre-juan-abad.jpg',
