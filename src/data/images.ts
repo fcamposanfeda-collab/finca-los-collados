@@ -49,17 +49,22 @@ const imagesRaw = {
     loopPoster: '/images/calerilla-hero-loop.jpg',
     jornadaPoster: '/images/calerilla-jornada-poster.jpg',
     campo: '/images/calerilla-temporada.jpg',
-    perdiz: '/images/calerilla-perdiz.png',
     perdizRoja: '/images/perdiz-web.png',
     gastronomia: '/images/gastronomia-hero.jpg',
-    gallery: [
-      '/images/calerilla-hero.jpg',
-      '/images/calerilla-temporada.jpg',
-      '/images/calerilla-perdiz.png',
-      '/images/gastronomia-hero.jpg',
-      '/images/bungalow-interior.jpg',
-      '/images/finca-paisaje.jpg',
-    ],
+    /** Galería de /la-calerilla: la clave es el `id` de los textos (la-calerilla.json). */
+    gallery: {
+      atardecer: { src: '/images/calerilla-hero.jpg', ratio: 3 / 2, wide: true },
+      valle: { src: '/images/calerilla-valle.jpg', ratio: 4 / 3 },
+      camino: { src: '/images/calerilla-camino.jpg', ratio: 4 / 3 },
+      cazadoras: { src: '/images/calerilla-cazadoras.jpg', ratio: 3 / 4 },
+      puestos: { src: '/images/calerilla-puestos.jpg', ratio: 4 / 3 },
+      cobro: { src: '/images/calerilla-perro-cobro.jpg', ratio: 3 / 4 },
+      temporada: { src: '/images/calerilla-temporada.jpg', ratio: 4 / 3, position: 'center 35%' },
+      comida: { src: '/images/calerilla-comida-grupo.jpg', ratio: 3 / 4 },
+      plato: { src: '/images/calerilla-plato-caza.jpg', ratio: 3 / 4 },
+      quesos: { src: '/images/calerilla-tabla-quesos.jpg', ratio: 3 / 4 },
+      albondigas: { src: '/images/gastronomia-albondigas.jpg', ratio: 3 / 4 },
+    },
   },
 
   laFinca: {

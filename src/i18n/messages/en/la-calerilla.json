@@ -61,7 +61,82 @@
     "Exact call-hunting dates for Villamanrique are confirmed when you request the day.",
     "Shooting desk: info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
-  "galleryTitle": "La Calerilla",
+  "gallery": {
+    "title": "The ground, the day and the table",
+    "text": "Holm oak hills in Campo de Montiel, butts along the ravines and a table laid for your return. This is a day's shooting with us.",
+    "groups": [
+      {
+        "title": "The ground",
+        "photos": [
+          {
+            "id": "atardecer",
+            "caption": "Campo de Montiel at dusk",
+            "alt": "Campo de Montiel at dusk, with holm oaks, olive groves and a white farmhouse"
+          },
+          {
+            "id": "valle",
+            "caption": "Holm oak and scrub hillsides",
+            "alt": "Valley between hillsides of holm oak and scrub under a cloudy sky"
+          },
+          {
+            "id": "camino",
+            "caption": "Track through the holm oaks",
+            "alt": "Dirt track winding through a hillside of holm oaks"
+          }
+        ]
+      },
+      {
+        "title": "The day",
+        "photos": [
+          {
+            "id": "cazadoras",
+            "caption": "Heading out",
+            "alt": "Two women in caps walking through the estate with shotguns on their shoulders"
+          },
+          {
+            "id": "puestos",
+            "caption": "Butts in the ravine",
+            "alt": "Driven-shooting butts with screens along a ravine among holm oaks"
+          },
+          {
+            "id": "cobro",
+            "caption": "The retrieve",
+            "alt": "Brown pointing dog with a partridge in its mouth"
+          },
+          {
+            "id": "temporada",
+            "caption": "The bag at the end of the day",
+            "alt": "Group of guns behind the partridge bag, between two Spanish flags"
+          }
+        ]
+      },
+      {
+        "title": "The table",
+        "photos": [
+          {
+            "id": "comida",
+            "caption": "Lunch facing the hills",
+            "alt": "Shooting party having lunch outdoors, facing a hillside of holm oaks"
+          },
+          {
+            "id": "plato",
+            "caption": "Game cooking",
+            "alt": "Game dish with rosemary on the estate's tableware"
+          },
+          {
+            "id": "quesos",
+            "caption": "Cheese board",
+            "alt": "Cheese board with grapes, blueberries and walnuts on a platter bearing the estate seal"
+          },
+          {
+            "id": "albondigas",
+            "caption": "Meatballs with chocolate",
+            "alt": "Meatballs in sauce with chocolate being grated over them, countryside behind"
+          }
+        ]
+      }
+    ]
+  },
   "cta": {
     "title": "Request the shooting dossier",
     "text": "Give dates, number of pegs or guns, and whether you want to stay. We send you the season dossier with all the terms.",

@@ -61,7 +61,82 @@
     "Las fechas exactas de reclamo en Villamanrique se confirman al solicitar la jornada.",
     "Contacto caza: info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
-  "galleryTitle": "La Calerilla",
+  "gallery": {
+    "title": "El campo, la jornada y la mesa",
+    "text": "Monte de encinas en el Campo de Montiel, puestos entre barrancos y mesa puesta al volver. Así es un día de caza con nosotros.",
+    "groups": [
+      {
+        "title": "El campo",
+        "photos": [
+          {
+            "id": "atardecer",
+            "caption": "Campo de Montiel al atardecer",
+            "alt": "Paisaje de Campo de Montiel al atardecer, con encinas, olivares y una casa blanca"
+          },
+          {
+            "id": "valle",
+            "caption": "Laderas de encina y monte bajo",
+            "alt": "Valle entre laderas de encinas y monte bajo bajo un cielo de nubes"
+          },
+          {
+            "id": "camino",
+            "caption": "Camino entre encinas",
+            "alt": "Camino de tierra que serpentea por un monte de encinas"
+          }
+        ]
+      },
+      {
+        "title": "La jornada",
+        "photos": [
+          {
+            "id": "cazadoras",
+            "caption": "Camino del puesto",
+            "alt": "Dos cazadoras con gorra y escopeta al hombro caminan por la finca"
+          },
+          {
+            "id": "puestos",
+            "caption": "Puestos en el barranco",
+            "alt": "Puestos de ojeo con pantallas a lo largo de un barranco entre encinas"
+          },
+          {
+            "id": "cobro",
+            "caption": "El cobro",
+            "alt": "Perro de muestra marrón con una perdiz en la boca"
+          },
+          {
+            "id": "temporada",
+            "caption": "El tapiz, al final de la jornada",
+            "alt": "Grupo de cazadores tras el tapiz de perdices, entre dos banderas de España"
+          }
+        ]
+      },
+      {
+        "title": "La mesa",
+        "photos": [
+          {
+            "id": "comida",
+            "caption": "La comida, frente al monte",
+            "alt": "Grupo de cazadores comiendo al aire libre frente a una ladera de encinas"
+          },
+          {
+            "id": "plato",
+            "caption": "Cocina de caza",
+            "alt": "Plato de caza con romero en vajilla de la finca"
+          },
+          {
+            "id": "quesos",
+            "caption": "Tabla de quesos",
+            "alt": "Tabla de quesos con uvas, arándanos y nueces en una fuente con el sello de la finca"
+          },
+          {
+            "id": "albondigas",
+            "caption": "Albóndigas con chocolate",
+            "alt": "Albóndigas en salsa mientras se ralla chocolate por encima, con el campo al fondo"
+          }
+        ]
+      }
+    ]
+  },
   "cta": {
     "title": "Solicite el dossier de caza",
     "text": "Indique fechas, número de puestos o cazadores y si desea combinar con estancia. Le enviamos el dossier de la temporada con todas las condiciones.",

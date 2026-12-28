@@ -1,0 +1,146 @@
+---
+import OptimizedImage from '../ui/OptimizedImage.astro';
+
+export interface GalleryPhoto {
+  src: string;
+  alt: string;
+  caption: string;
+  /** Displayed width / height. Photos in a row share the same height. */
+  ratio: number;
+  /** Full-width on small screens (the rest go in pairs). */
+  wide?: boolean;
+  /** CSS object-position when the ratio crops the photo. */
+  position?: string;
+}
+
+interface Props {
+  title: string;
+  text: string;
+  groups: { title: string; photos: GalleryPhoto[] }[];
+  ctaLabel: string;
+  ctaHref: string;
+}
+
+const { title, text, groups, ctaLabel, ctaHref } = Astro.props;
+
+/** Width each photo takes on small screens: wide ones alone, the rest in even-height pairs. */
+function withBasis(photos: GalleryPhoto[]) {
+  const paired = photos.filter((photo) => !photo.wide);
+  return photos.map((photo) => {
+    const index = paired.indexOf(photo);
+    const partner = index < 0 ? undefined : paired[index % 2 === 0 ? index + 1 : index - 1];
+    return {
+      ...photo,
+      basis: partner
+        ? `calc((100% - var(--gap)) * ${(photo.ratio / (photo.ratio + partner.ratio)).toFixed(4)})`
+        : '100%',
+    };
+  });
+}
+---
+
+<section class="section section--alt hunting-gallery" aria-labelledby="hunting-gallery-title">
+  <div class="container">
+    <h2 id="hunting-gallery-title" class="section__title">{title}</h2>
+    <p class="hunting-gallery__lead">{text}</p>
+    {
+      groups.map((group) => (
+        <div class="hunting-gallery__group">
+          <h3 class="hunting-gallery__heading">{group.title}</h3>
+          <div class="hunting-gallery__row">
+            {withBasis(group.photos).map((photo) => (
+              <figure
+                class="hunting-gallery__item"
+                style={`--ratio: ${photo.ratio}; --basis: ${photo.basis}; --pos: ${photo.position ?? 'center'}`}
+              >
+                <OptimizedImage
+                  src={photo.src}
+                  alt={photo.alt}
+                  sizes={photo.wide ? '(min-width: 768px) 40vw, 100vw' : '(min-width: 768px) 30vw, 60vw'}
+                />
+                <figcaption>{photo.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+    <p class="hunting-gallery__cta">
+      <a href={ctaHref} class="btn" data-track="dossier" data-track-source="hunting-gallery">{ctaLabel}</a>
+    </p>
+  </div>
+</section>
+
+<style>
+  .hunting-gallery__lead {
+    max-width: var(--measure);
+    margin: 0;
+    color: var(--color-muted);
+  }
+
+  .hunting-gallery__group {
+    margin-top: 2rem;
+  }
+
+  .hunting-gallery__heading {
+    margin: 0 0 0.9rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--color-accent);
+    font-size: 1.25rem;
+    font-weight: 400;
+  }
+
+  .hunting-gallery__row {
+    display: flex;
+    flex-wrap: wrap;
+    --gap: 0.75rem;
+    gap: 1rem var(--gap);
+  }
+
+  .hunting-gallery__item {
+    flex: 0 0 var(--basis);
+    min-width: 0;
+    margin: 0;
+  }
+
+  .hunting-gallery__item :global(picture),
+  .hunting-gallery__item :global(img) {
+    display: block;
+    width: 100%;
+  }
+
+  .hunting-gallery__item :global(img) {
+    height: auto;
+    aspect-ratio: var(--ratio);
+    object-fit: cover;
+    object-position: var(--pos);
+    border-radius: var(--radius);
+  }
+
+  .hunting-gallery__item figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: var(--color-muted);
+  }
+
+  .hunting-gallery__cta {
+    margin: 2.5rem 0 0;
+  }
+
+  @media (min-width: 768px) {
+    .hunting-gallery__group {
+      margin-top: 2.75rem;
+    }
+
+    .hunting-gallery__row {
+      flex-wrap: nowrap;
+      gap: 1rem;
+    }
+
+    /* Growing in proportion to the ratio keeps every photo in the row at the same height. */
+    .hunting-gallery__item {
+      flex: var(--ratio) 1 0;
+    }
+  }
+</style>
