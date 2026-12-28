@@ -49,17 +49,22 @@ const imagesRaw = {
     loopPoster: '/images/calerilla-hero-loop.jpg',
     jornadaPoster: '/images/calerilla-jornada-poster.jpg',
     campo: '/images/calerilla-temporada.jpg',
-    perdiz: '/images/calerilla-perdiz.png',
     perdizRoja: '/images/perdiz-web.png',
     gastronomia: '/images/gastronomia-hero.jpg',
-    gallery: [
-      '/images/calerilla-hero.jpg',
-      '/images/calerilla-temporada.jpg',
-      '/images/calerilla-perdiz.png',
-      '/images/gastronomia-hero.jpg',
-      '/images/bungalow-interior.jpg',
-      '/images/finca-paisaje.jpg',
-    ],
+    /** Galería de /la-calerilla: la clave es el `id` de los textos (la-calerilla.json). */
+    gallery: {
+      atardecer: { src: '/images/calerilla-hero.jpg', ratio: 3 / 2, wide: true },
+      valle: { src: '/images/calerilla-valle.jpg', ratio: 4 / 3 },
+      camino: { src: '/images/calerilla-camino.jpg', ratio: 4 / 3 },
+      temporada: { src: '/images/calerilla-temporada.jpg', ratio: 1 },
+      cazador: { src: '/images/calerilla-cazador.jpg', ratio: 3 / 4 },
+      puestos: { src: '/images/calerilla-puestos.jpg', ratio: 4 / 3 },
+      escopeta: { src: '/images/calerilla-escopeta.jpg', ratio: 4 / 3 },
+      mesa: { src: '/images/calerilla-mesa-campo.jpg', ratio: 3 / 4 },
+      plato: { src: '/images/gastronomia-perdiz.jpg', ratio: 3 / 4 },
+      llegada: { src: '/images/finca-llegada-todoterreno.jpg', ratio: 3 / 4 },
+      bungalows: { src: '/images/finca-bungalows-aerea.jpg', ratio: 4 / 3 },
+    },
   },
 
   laFinca: {

@@ -61,7 +61,82 @@
     "Exact call-hunting dates for Villamanrique are confirmed when you request the day.",
     "Shooting desk: info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
-  "galleryTitle": "La Calerilla",
+  "gallery": {
+    "title": "The ground, the day and the table",
+    "text": "Holm oak hills in Campo de Montiel, butts along the ravines and a table laid for your return. This is a day's shooting with us.",
+    "groups": [
+      {
+        "title": "The ground",
+        "photos": [
+          {
+            "id": "atardecer",
+            "caption": "Campo de Montiel at dusk",
+            "alt": "Campo de Montiel at dusk, with holm oaks, olive groves and a white farmhouse"
+          },
+          {
+            "id": "valle",
+            "caption": "Holm oak and scrub hillsides",
+            "alt": "Valley between hillsides of holm oak and scrub under a cloudy sky"
+          },
+          {
+            "id": "camino",
+            "caption": "Track through the holm oaks",
+            "alt": "Dirt track winding through a hillside of holm oaks"
+          }
+        ]
+      },
+      {
+        "title": "The day",
+        "photos": [
+          {
+            "id": "temporada",
+            "caption": "The bag at the end of the day",
+            "alt": "Group of guns behind the partridge bag, between two Spanish flags"
+          },
+          {
+            "id": "cazador",
+            "caption": "On the hill",
+            "alt": "Hunter in a cap and waistcoat on a hillside of holm oaks"
+          },
+          {
+            "id": "puestos",
+            "caption": "Butts in the ravine",
+            "alt": "Driven-shooting butts with screens along a ravine among holm oaks"
+          },
+          {
+            "id": "escopeta",
+            "caption": "The shotgun",
+            "alt": "Shotgun held level, with the olive grove behind"
+          }
+        ]
+      },
+      {
+        "title": "Table and rest",
+        "photos": [
+          {
+            "id": "mesa",
+            "caption": "Lunch outdoors",
+            "alt": "Long table with a white cloth outdoors, facing the hills"
+          },
+          {
+            "id": "plato",
+            "caption": "Game cooking",
+            "alt": "Game dish with rosemary on the estate's tableware"
+          },
+          {
+            "id": "llegada",
+            "caption": "Arriving at the estate",
+            "alt": "Classic off-road vehicle outside the main house, with a fountain in front"
+          },
+          {
+            "id": "bungalows",
+            "caption": "Bungalows among olive trees",
+            "alt": "Aerial view of the stone bungalows and the main house among olive trees"
+          }
+        ]
+      }
+    ]
+  },
   "cta": {
     "title": "Request the shooting dossier",
     "text": "Give dates, number of pegs or guns, and whether you want to stay. We send you the season dossier with all the terms.",

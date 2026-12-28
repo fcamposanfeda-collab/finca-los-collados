@@ -1,7 +1,7 @@
 ---
 import ContentPage from '../components/ui/ContentPage.astro';
-import ImageCarousel from '../components/ui/ImageCarousel.astro';
 import HuntingFilms from '../components/sections/HuntingFilms.astro';
+import HuntingGallery from '../components/sections/HuntingGallery.astro';
 import { getPageMeta } from '../data/pages-meta';
 import { images } from '../data/images';
 import { getCalerillaFilm, type CalerillaFilmId } from '../data/media';
@@ -15,6 +15,8 @@ import {
   visibleLines,
 } from '../data/hunting';
 import { useI18n, type PageKey } from '../i18n';
+
+type GalleryId = keyof typeof images.laCalerilla.gallery;
 
 const { locale, copy, t, href, meta: localeMeta } = useI18n(Astro);
 const meta = getPageMeta('la-calerilla', locale);
@@ -33,7 +35,11 @@ const page = copy['la-calerilla'] as {
   seasonTitle: string;
   seasonBody: string;
   seasonItems: string[];
-  galleryTitle: string;
+  gallery: {
+    title: string;
+    text: string;
+    groups: { title: string; photos: { id: GalleryId; caption: string; alt: string }[] }[];
+  };
   cta: { title: string; text: string; buttonLabel: string };
   form: { title: string; intro: string };
   films: {
@@ -52,17 +58,13 @@ const seasonBody = page.seasonBody
   .replace('{start}', formatHuntingDay(hunting.general.start, localeMeta.bcp47))
   .replace('{end}', formatHuntingDay(hunting.general.end, localeMeta.bcp47));
 const seasonItems = visibleLines(page.seasonItems);
-const galleryAlts = [
-  t('images.calerillaDesktop'),
-  t('images.calerillaTemporada'),
-  t('images.calerillaPerdiz'),
-  t('images.calerillaMesa'),
-  t('images.calerillaBungalow'),
-  t('images.gallery.paisaje'),
-];
-const slides = images.laCalerilla.gallery.map((src, index) => ({
-  src,
-  alt: galleryAlts[index] ?? page.galleryTitle,
+const galleryGroups = page.gallery.groups.map((group) => ({
+  title: group.title,
+  photos: group.photos.map(({ id, caption, alt }) => ({
+    ...images.laCalerilla.gallery[id],
+    caption,
+    alt,
+  })),
 }));
 ---
 
@@ -108,6 +110,13 @@ const slides = images.laCalerilla.gallery.map((src, index) => ({
       />
     )
   }
+  <HuntingGallery
+    title={page.gallery.title}
+    text={page.gallery.text}
+    groups={galleryGroups}
+    ctaLabel={t('common.requestDossier')}
+    ctaHref="#solicitud-caza"
+  />
   <section class="page-content">
     <div class="container page-content__inner page-content__inner--wide">
       <h2 class="section__title">{page.experience.title}</h2>
@@ -162,13 +171,6 @@ const slides = images.laCalerilla.gallery.map((src, index) => ({
       <ul class="capacity-list">
         {seasonItems.map((item) => <li>{item}</li>)}
       </ul>
-    </div>
-  </section>
-
-  <section class="page-content page-content--alt section--alt">
-    <div class="container">
-      <h2 class="section__title">{page.galleryTitle}</h2>
-      <ImageCarousel slides={slides} id="calerilla-gallery" variant="gallery" />
     </div>
   </section>
 

@@ -61,7 +61,82 @@
     "Les dates exactes de chasse au poste à Villamanrique sont confirmées lors de la demande.",
     "Contact chasse : info@loscolladosdesanmiguel.com · +34 608 543 681"
   ],
-  "galleryTitle": "La Calerilla",
+  "gallery": {
+    "title": "Le terrain, la journée et la table",
+    "text": "Collines de chênes verts dans le Campo de Montiel, postes le long des ravins et table dressée au retour. Voilà une journée de chasse chez nous.",
+    "groups": [
+      {
+        "title": "Le terrain",
+        "photos": [
+          {
+            "id": "atardecer",
+            "caption": "Le Campo de Montiel au crépuscule",
+            "alt": "Paysage du Campo de Montiel au crépuscule, chênes verts, oliveraies et une maison blanche"
+          },
+          {
+            "id": "valle",
+            "caption": "Versants de chênes verts et de maquis",
+            "alt": "Vallée entre des versants de chênes verts et de maquis sous un ciel nuageux"
+          },
+          {
+            "id": "camino",
+            "caption": "Chemin entre les chênes verts",
+            "alt": "Chemin de terre serpentant sur une colline de chênes verts"
+          }
+        ]
+      },
+      {
+        "title": "La journée",
+        "photos": [
+          {
+            "id": "temporada",
+            "caption": "Le tableau, en fin de journée",
+            "alt": "Groupe de chasseurs derrière le tableau de perdrix, entre deux drapeaux espagnols"
+          },
+          {
+            "id": "cazador",
+            "caption": "Sur le terrain",
+            "alt": "Chasseur en casquette et gilet sur un versant de chênes verts"
+          },
+          {
+            "id": "puestos",
+            "caption": "Postes dans le ravin",
+            "alt": "Postes de battue avec écrans le long d’un ravin, parmi les chênes verts"
+          },
+          {
+            "id": "escopeta",
+            "caption": "Le fusil",
+            "alt": "Fusil de chasse tenu à l’horizontale, l’oliveraie en arrière-plan"
+          }
+        ]
+      },
+      {
+        "title": "La table et le repos",
+        "photos": [
+          {
+            "id": "mesa",
+            "caption": "Table en plein air",
+            "alt": "Longue table à nappe blanche en plein air, face aux collines"
+          },
+          {
+            "id": "plato",
+            "caption": "Cuisine du gibier",
+            "alt": "Plat de gibier au romarin dans la vaisselle du domaine"
+          },
+          {
+            "id": "llegada",
+            "caption": "Arrivée au domaine",
+            "alt": "Tout-terrain classique devant la maison principale, avec une fontaine au premier plan"
+          },
+          {
+            "id": "bungalows",
+            "caption": "Bungalows parmi les oliviers",
+            "alt": "Vue aérienne des bungalows en pierre et de la maison principale parmi les oliviers"
+          }
+        ]
+      }
+    ]
+  },
   "cta": {
     "title": "Demandez le dossier de chasse",
     "text": "Indiquez les dates, le nombre de postes ou de fusils, et si vous souhaitez séjourner. Nous vous envoyons le dossier de la saison avec toutes les conditions.",
