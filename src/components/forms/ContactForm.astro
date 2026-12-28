@@ -108,7 +108,7 @@ const [layerBeforePolicy, layerAfterPolicy] = formCopy.privacyLayer
 
 <section class="contact-form section" aria-labelledby={`${idPrefix}-form-title`}>
   <div class="container">
-    {title && <h2 id={`${idPrefix}-form-title`} class="section__title">{title}</h2>}
+    {title && <h2 id={`${idPrefix}-form-title`} class="section__title contact-form__title">{title}</h2>}
     {intro && <p class="contact-form__intro">{intro}</p>}
 
     <form
@@ -618,10 +618,14 @@ const [layerBeforePolicy, layerAfterPolicy] = formCopy.privacyLayer
 </script>
 
 <style>
+  .contact-form__title,
   .contact-form__intro {
-    max-width: 42rem;
-    margin: 0 auto 2rem;
-    text-align: center;
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+
+  .contact-form__intro {
+    margin-block: 0 2rem;
     color: var(--color-muted);
   }
 

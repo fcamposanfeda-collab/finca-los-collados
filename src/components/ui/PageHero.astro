@@ -328,10 +328,13 @@ function isHttp(url?: string) {
   .page-hero__content {
     position: relative;
     z-index: 2;
-    max-width: var(--container-text);
     padding-block: 3.5rem 3.25rem;
     padding-top: calc(var(--header-height) + 2.5rem);
     padding-bottom: calc(1.5rem + 3.25rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .page-hero__content > * {
+    max-width: calc(var(--container-text) - 3rem);
   }
 
   .page-hero__eyebrow {
@@ -341,7 +344,8 @@ function isHttp(url?: string) {
     font-weight: 500;
     letter-spacing: var(--letter-eyebrow);
     text-transform: uppercase;
-    color: var(--color-accent);
+    color: var(--color-accent-light);
+    text-shadow: 0 0 0.75rem rgb(28 25 20 / 0.85);
   }
 
   .page-hero__title {

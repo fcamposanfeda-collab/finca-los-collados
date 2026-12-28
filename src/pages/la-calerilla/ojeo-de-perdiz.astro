@@ -1,5 +1,6 @@
 ---
 import ContentPage from '../../components/ui/ContentPage.astro';
+import SplitMedia from '../../components/ui/SplitMedia.astro';
 import HuntingJornada from '../../components/sections/HuntingJornada.astro';
 import TrustBlock from '../../components/conversion/TrustBlock.astro';
 import HuntingQuickRequest from '../../components/forms/HuntingQuickRequest.astro';
@@ -57,26 +58,24 @@ const notes = visibleLines(page.notes);
   extraHref="#solicitud-caza"
   extraTrack="dossier"
 >
-  <section class="page-content">
-    <div class="container page-content__inner">
-      <p class="page-content__lead">{page.intro}</p>
-      <h2>{page.includesTitle}</h2>
-      <ul class="capacity-list">
-        {page.includes.map((item) => <li>{item}</li>)}
-      </ul>
-      <h2>{page.extraTitle}</h2>
-      <ul class="capacity-list">
-        {page.extra.map((item) => <li>{item}</li>)}
-      </ul>
-      {
-        notes.length > 0 && (
-          <ul class="capacity-list">
-            {notes.map((item) => <li>{item}</li>)}
-          </ul>
-        )
-      }
-    </div>
-  </section>
+  <SplitMedia src={images.laCalerilla.gallery.puestos.src} alt={t('images.calerillaPuestos')}>
+    <p class="page-content__lead">{page.intro}</p>
+    <h2>{page.includesTitle}</h2>
+    <ul class="capacity-list">
+      {page.includes.map((item) => <li>{item}</li>)}
+    </ul>
+    <h2>{page.extraTitle}</h2>
+    <ul class="capacity-list">
+      {page.extra.map((item) => <li>{item}</li>)}
+    </ul>
+    {
+      notes.length > 0 && (
+        <ul class="capacity-list">
+          {notes.map((item) => <li>{item}</li>)}
+        </ul>
+      )
+    }
+  </SplitMedia>
   <HuntingQuickRequest source="quick-ojeo-de-perdiz" />
 
   {
