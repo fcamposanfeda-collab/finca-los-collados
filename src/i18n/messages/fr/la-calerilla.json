@@ -69,6 +69,11 @@
         "title": "Le terrain",
         "photos": [
           {
+            "id": "puestos",
+            "caption": "Postes dans le ravin",
+            "alt": "Postes de battue avec écrans le long d’un ravin, parmi les chênes verts"
+          },
+          {
             "id": "atardecer",
             "caption": "Le Campo de Montiel au crépuscule",
             "alt": "Paysage du Campo de Montiel au crépuscule, chênes verts, oliveraies et une maison blanche"
@@ -92,11 +97,6 @@
             "id": "cazadoras",
             "caption": "En route vers le poste",
             "alt": "Deux chasseuses en casquette, fusil à l’épaule, marchent dans le domaine"
-          },
-          {
-            "id": "puestos",
-            "caption": "Postes dans le ravin",
-            "alt": "Postes de battue avec écrans le long d’un ravin, parmi les chênes verts"
           },
           {
             "id": "cobro",

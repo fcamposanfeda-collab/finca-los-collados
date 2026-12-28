@@ -9,6 +9,10 @@ export interface GalleryPhoto {
   ratio: number;
   /** Full-width on small screens (the rest go in pairs). */
   wide?: boolean;
+  /** Large photo beside the rest of its group from tablet up (one per group, listed first). */
+  lead?: boolean;
+  /** CSS object-position when the ratio crops the photo. */
+  position?: string;
 }
 
 interface Props {
@@ -21,9 +25,11 @@ interface Props {
 
 const { title, text, groups, ctaLabel, ctaHref } = Astro.props;
 
+const isAlone = (photo: GalleryPhoto) => Boolean(photo.wide || photo.lead);
+
 /** Width each photo takes on small screens: wide ones alone, the rest in even-height pairs. */
 function withBasis(photos: GalleryPhoto[]) {
-  const paired = photos.filter((photo) => !photo.wide);
+  const paired = photos.filter((photo) => !isAlone(photo));
   return photos.map((photo) => {
     const index = paired.indexOf(photo);
     const partner = index < 0 ? undefined : paired[index % 2 === 0 ? index + 1 : index - 1];
@@ -45,16 +51,21 @@ function withBasis(photos: GalleryPhoto[]) {
       groups.map((group) => (
         <div class="hunting-gallery__group">
           <h3 class="hunting-gallery__heading">{group.title}</h3>
-          <div class="hunting-gallery__row">
+          <div
+            class:list={[
+              'hunting-gallery__row',
+              { 'hunting-gallery__row--lead': group.photos.some((photo) => photo.lead) },
+            ]}
+          >
             {withBasis(group.photos).map((photo) => (
               <figure
-                class="hunting-gallery__item"
-                style={`--ratio: ${photo.ratio}; --basis: ${photo.basis}`}
+                class:list={['hunting-gallery__item', { 'hunting-gallery__item--lead': photo.lead }]}
+                style={`--ratio: ${photo.ratio}; --basis: ${photo.basis}; --pos: ${photo.position ?? 'center'}`}
               >
                 <OptimizedImage
                   src={photo.src}
                   alt={photo.alt}
-                  sizes={photo.wide ? '(min-width: 768px) 40vw, 100vw' : '(min-width: 768px) 30vw, 60vw'}
+                  sizes={isAlone(photo) ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 768px) 30vw, 60vw'}
                 />
                 <figcaption>{photo.caption}</figcaption>
               </figure>
@@ -111,6 +122,7 @@ function withBasis(photos: GalleryPhoto[]) {
     height: auto;
     aspect-ratio: var(--ratio);
     object-fit: cover;
+    object-position: var(--pos);
     border-radius: var(--radius);
   }
 
@@ -138,6 +150,34 @@ function withBasis(photos: GalleryPhoto[]) {
     /* Growing in proportion to the ratio keeps every photo in the row at the same height. */
     .hunting-gallery__item {
       flex: var(--ratio) 1 0;
+    }
+
+    /* Lead photo on the left, as tall as the other three: one across, then a pair. */
+    .hunting-gallery__row--lead {
+      display: grid;
+      grid-template-columns: 2.8fr 1fr 1fr;
+    }
+
+    .hunting-gallery__item--lead {
+      display: flex;
+      flex-direction: column;
+      grid-row: span 2;
+    }
+
+    .hunting-gallery__item--lead :global(picture) {
+      position: relative;
+      flex: 1;
+    }
+
+    .hunting-gallery__item--lead :global(img) {
+      position: absolute;
+      inset: 0;
+      height: 100%;
+      aspect-ratio: auto;
+    }
+
+    .hunting-gallery__item--lead + .hunting-gallery__item {
+      grid-column: span 2;
     }
   }
 </style>

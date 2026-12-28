@@ -749,6 +749,39 @@
       }
     ]
   },
+  "/images/calerilla-plato-caza.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "fallback": "/images/opt/calerilla-plato-caza/1100.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/calerilla-plato-caza/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/calerilla-plato-caza/768.avif"
+      },
+      {
+        "w": 1100,
+        "src": "/images/opt/calerilla-plato-caza/1100.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/calerilla-plato-caza/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/calerilla-plato-caza/768.webp"
+      },
+      {
+        "w": 1100,
+        "src": "/images/opt/calerilla-plato-caza/1100.webp"
+      }
+    ]
+  },
   "/images/perdiz-web.png": {
     "width": 1920,
     "height": 1080,

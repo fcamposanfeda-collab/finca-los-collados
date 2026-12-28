@@ -32,6 +32,7 @@ const imageFiles = [
   'calerilla-cazadoras.jpg',
   'calerilla-comida-grupo.jpg',
   'calerilla-tabla-quesos.jpg',
+  'calerilla-plato-caza.jpg',
   'perdiz-web.png',
   'finca-paisaje.jpg',
   'salon-biblioteca.jpg',

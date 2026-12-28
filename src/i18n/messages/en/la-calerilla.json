@@ -69,6 +69,11 @@
         "title": "The ground",
         "photos": [
           {
+            "id": "puestos",
+            "caption": "Butts in the ravine",
+            "alt": "Driven-shooting butts with screens along a ravine among holm oaks"
+          },
+          {
             "id": "atardecer",
             "caption": "Campo de Montiel at dusk",
             "alt": "Campo de Montiel at dusk, with holm oaks, olive groves and a white farmhouse"
@@ -92,11 +97,6 @@
             "id": "cazadoras",
             "caption": "Heading out",
             "alt": "Two women in caps walking through the estate with shotguns on their shoulders"
-          },
-          {
-            "id": "puestos",
-            "caption": "Butts in the ravine",
-            "alt": "Driven-shooting butts with screens along a ravine among holm oaks"
           },
           {
             "id": "cobro",
