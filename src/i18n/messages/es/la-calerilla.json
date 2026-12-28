@@ -89,14 +89,9 @@
         "title": "La jornada",
         "photos": [
           {
-            "id": "temporada",
-            "caption": "El tapiz, al final de la jornada",
-            "alt": "Grupo de cazadores tras el tapiz de perdices, entre dos banderas de España"
-          },
-          {
-            "id": "cazador",
-            "caption": "En el monte",
-            "alt": "Cazador con gorra y chaleco en una ladera de encinas"
+            "id": "cazadoras",
+            "caption": "Camino del puesto",
+            "alt": "Dos cazadoras con gorra y escopeta al hombro caminan por la finca"
           },
           {
             "id": "puestos",
@@ -104,9 +99,14 @@
             "alt": "Puestos de ojeo con pantallas a lo largo de un barranco entre encinas"
           },
           {
-            "id": "escopeta",
-            "caption": "La escopeta",
-            "alt": "Escopeta de caza sostenida en horizontal, con el olivar al fondo"
+            "id": "cobro",
+            "caption": "El cobro",
+            "alt": "Perro de muestra marrón con una perdiz en la boca"
+          },
+          {
+            "id": "temporada",
+            "caption": "El tapiz, al final de la jornada",
+            "alt": "Grupo de cazadores tras el tapiz de perdices, entre dos banderas de España"
           }
         ]
       },
@@ -114,9 +114,9 @@
         "title": "La mesa y el descanso",
         "photos": [
           {
-            "id": "mesa",
-            "caption": "Mesa al aire libre",
-            "alt": "Mesa larga con mantel blanco al aire libre, frente al monte"
+            "id": "comida",
+            "caption": "La comida, frente al monte",
+            "alt": "Grupo de cazadores comiendo al aire libre frente a una ladera de encinas"
           },
           {
             "id": "plato",

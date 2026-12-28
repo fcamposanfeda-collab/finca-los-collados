@@ -89,14 +89,9 @@
         "title": "The day",
         "photos": [
           {
-            "id": "temporada",
-            "caption": "The bag at the end of the day",
-            "alt": "Group of guns behind the partridge bag, between two Spanish flags"
-          },
-          {
-            "id": "cazador",
-            "caption": "On the hill",
-            "alt": "Hunter in a cap and waistcoat on a hillside of holm oaks"
+            "id": "cazadoras",
+            "caption": "Heading out",
+            "alt": "Two women in caps walking through the estate with shotguns on their shoulders"
           },
           {
             "id": "puestos",
@@ -104,9 +99,14 @@
             "alt": "Driven-shooting butts with screens along a ravine among holm oaks"
           },
           {
-            "id": "escopeta",
-            "caption": "The shotgun",
-            "alt": "Shotgun held level, with the olive grove behind"
+            "id": "cobro",
+            "caption": "The retrieve",
+            "alt": "Brown pointing dog with a partridge in its mouth"
+          },
+          {
+            "id": "temporada",
+            "caption": "The bag at the end of the day",
+            "alt": "Group of guns behind the partridge bag, between two Spanish flags"
           }
         ]
       },
@@ -114,9 +114,9 @@
         "title": "Table and rest",
         "photos": [
           {
-            "id": "mesa",
-            "caption": "Lunch outdoors",
-            "alt": "Long table with a white cloth outdoors, facing the hills"
+            "id": "comida",
+            "caption": "Lunch facing the hills",
+            "alt": "Shooting party having lunch outdoors, facing a hillside of holm oaks"
           },
           {
             "id": "plato",

@@ -89,14 +89,9 @@
         "title": "La journée",
         "photos": [
           {
-            "id": "temporada",
-            "caption": "Le tableau, en fin de journée",
-            "alt": "Groupe de chasseurs derrière le tableau de perdrix, entre deux drapeaux espagnols"
-          },
-          {
-            "id": "cazador",
-            "caption": "Sur le terrain",
-            "alt": "Chasseur en casquette et gilet sur un versant de chênes verts"
+            "id": "cazadoras",
+            "caption": "En route vers le poste",
+            "alt": "Deux chasseuses en casquette, fusil à l’épaule, marchent dans le domaine"
           },
           {
             "id": "puestos",
@@ -104,9 +99,14 @@
             "alt": "Postes de battue avec écrans le long d’un ravin, parmi les chênes verts"
           },
           {
-            "id": "escopeta",
-            "caption": "Le fusil",
-            "alt": "Fusil de chasse tenu à l’horizontale, l’oliveraie en arrière-plan"
+            "id": "cobro",
+            "caption": "Le rapport",
+            "alt": "Chien d’arrêt marron avec une perdrix dans la gueule"
+          },
+          {
+            "id": "temporada",
+            "caption": "Le tableau, en fin de journée",
+            "alt": "Groupe de chasseurs derrière le tableau de perdrix, entre deux drapeaux espagnols"
           }
         ]
       },
@@ -114,9 +114,9 @@
         "title": "La table et le repos",
         "photos": [
           {
-            "id": "mesa",
-            "caption": "Table en plein air",
-            "alt": "Longue table à nappe blanche en plein air, face aux collines"
+            "id": "comida",
+            "caption": "Le déjeuner face aux collines",
+            "alt": "Groupe de chasseurs déjeunant en plein air face à un versant de chênes verts"
           },
           {
             "id": "plato",
