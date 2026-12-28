@@ -69,11 +69,6 @@
         "title": "El campo",
         "photos": [
           {
-            "id": "puestos",
-            "caption": "Puestos en el barranco",
-            "alt": "Puestos de ojeo con pantallas a lo largo de un barranco entre encinas"
-          },
-          {
             "id": "atardecer",
             "caption": "Campo de Montiel al atardecer",
             "alt": "Paisaje de Campo de Montiel al atardecer, con encinas, olivares y una casa blanca"
@@ -97,6 +92,11 @@
             "id": "cazadoras",
             "caption": "Camino del puesto",
             "alt": "Dos cazadoras con gorra y escopeta al hombro caminan por la finca"
+          },
+          {
+            "id": "puestos",
+            "caption": "Puestos en el barranco",
+            "alt": "Puestos de ojeo con pantallas a lo largo de un barranco entre encinas"
           },
           {
             "id": "cobro",

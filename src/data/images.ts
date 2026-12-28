@@ -53,13 +53,13 @@ const imagesRaw = {
     gastronomia: '/images/gastronomia-hero.jpg',
     /** Galería de /la-calerilla: la clave es el `id` de los textos (la-calerilla.json). */
     gallery: {
-      puestos: { src: '/images/calerilla-puestos.jpg', ratio: 4 / 3, lead: true },
       atardecer: { src: '/images/calerilla-hero.jpg', ratio: 3 / 2, wide: true },
       valle: { src: '/images/calerilla-valle.jpg', ratio: 4 / 3 },
       camino: { src: '/images/calerilla-camino.jpg', ratio: 4 / 3 },
       cazadoras: { src: '/images/calerilla-cazadoras.jpg', ratio: 3 / 4 },
+      puestos: { src: '/images/calerilla-puestos.jpg', ratio: 4 / 3 },
       cobro: { src: '/images/calerilla-perro-cobro.jpg', ratio: 3 / 4 },
-      temporada: { src: '/images/calerilla-temporada.jpg', ratio: 4 / 3, position: 'center 35%', wide: true },
+      temporada: { src: '/images/calerilla-temporada.jpg', ratio: 4 / 3, position: 'center 35%' },
       comida: { src: '/images/calerilla-comida-grupo.jpg', ratio: 3 / 4 },
       plato: { src: '/images/calerilla-plato-caza.jpg', ratio: 3 / 4 },
       quesos: { src: '/images/calerilla-tabla-quesos.jpg', ratio: 3 / 4 },
