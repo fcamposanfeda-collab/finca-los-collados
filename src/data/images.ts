@@ -61,6 +61,8 @@ const imagesRaw = {
       cobro: { src: '/images/calerilla-perro-cobro.jpg', ratio: 3 / 4 },
       temporada: { src: '/images/calerilla-temporada.jpg', ratio: 4 / 3, position: 'center 35%' },
       grupo: { src: '/images/calerilla-grupo-casa.jpg', ratio: 8 / 5, wide: true },
+      puesto: { src: '/images/calerilla-puesto-escopeta.jpg', ratio: 3 / 4 },
+      percha: { src: '/images/calerilla-percha.jpg', ratio: 3 / 4 },
       comida: { src: '/images/calerilla-comida-grupo.jpg', ratio: 3 / 4 },
       plato: { src: '/images/calerilla-plato-caza.jpg', ratio: 3 / 4 },
       quesos: { src: '/images/calerilla-tabla-quesos.jpg', ratio: 3 / 4 },

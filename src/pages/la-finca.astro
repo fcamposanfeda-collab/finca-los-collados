@@ -24,7 +24,8 @@ const slides = images.laFinca.gallery.map((src, index) => ({
   src,
   alt: galleryAlts[galleryKeys[index]] ?? '',
 }));
-/** Las mismas fotos, textos y orden que la galería de /la-calerilla. */
+/** Textos y orden de la galería de /la-calerilla, sin las fotos que solo van en las páginas de caza. */
+const huntingOnly: (keyof typeof images.laCalerilla.gallery)[] = ['grupo', 'puesto', 'percha'];
 const huntingGallery = (
   copy['la-calerilla'] as {
     gallery: { groups: { photos: { id: keyof typeof images.laCalerilla.gallery; alt: string }[] }[] };
@@ -38,7 +39,7 @@ const huntingPositions: Partial<Record<keyof typeof images.laCalerilla.gallery, 
   quesos: 'center top',
 };
 const huntingSlides = huntingGallery.groups.flatMap((group) =>
-  group.photos.map(({ id, alt }) => ({
+  group.photos.filter(({ id }) => !huntingOnly.includes(id)).map(({ id, alt }) => ({
     src: images.laCalerilla.gallery[id].src,
     alt,
     objectPosition: huntingPositions[id],

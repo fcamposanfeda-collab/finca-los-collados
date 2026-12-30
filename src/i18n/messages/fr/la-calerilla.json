@@ -104,9 +104,19 @@
             "alt": "Chien d’arrêt marron avec une perdrix dans la gueule"
           },
           {
+            "id": "puesto",
+            "caption": "Poste n° 3",
+            "alt": "Fusil en main devant un poste de branchages portant la plaque n° 3 de La Calerilla"
+          },
+          {
             "id": "temporada",
             "caption": "Le tableau, en fin de journée",
             "alt": "Groupe de chasseurs derrière le tableau de perdrix, entre deux drapeaux espagnols"
+          },
+          {
+            "id": "percha",
+            "caption": "Le porte-gibier",
+            "alt": "Chasseur portant plusieurs perdrix rouges au porte-gibier, sur le terrain"
           },
           {
             "id": "grupo",

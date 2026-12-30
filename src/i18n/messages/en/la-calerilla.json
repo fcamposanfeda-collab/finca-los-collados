@@ -104,9 +104,19 @@
             "alt": "Brown pointing dog with a partridge in its mouth"
           },
           {
+            "id": "puesto",
+            "caption": "Butt no. 3",
+            "alt": "Shotgun in hand at a brushwood butt with La Calerilla's no. 3 tag"
+          },
+          {
             "id": "temporada",
             "caption": "The bag at the end of the day",
             "alt": "Group of guns behind the partridge bag, between two Spanish flags"
+          },
+          {
+            "id": "percha",
+            "caption": "The bag",
+            "alt": "Hunter carrying several red-legged partridges on game carriers in the field"
           },
           {
             "id": "grupo",
