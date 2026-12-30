@@ -104,9 +104,19 @@
             "alt": "Perro de muestra marrón con una perdiz en la boca"
           },
           {
+            "id": "puesto",
+            "caption": "Puesto n.º 3",
+            "alt": "Escopeta en la mano ante un puesto de ramas con la chapa n.º 3 de La Calerilla"
+          },
+          {
             "id": "temporada",
             "caption": "El tapiz, al final de la jornada",
             "alt": "Grupo de cazadores tras el tapiz de perdices, entre dos banderas de España"
+          },
+          {
+            "id": "percha",
+            "caption": "La percha",
+            "alt": "Cazador con varias perdices rojas colgadas de las perchas, en el campo"
           },
           {
             "id": "grupo",

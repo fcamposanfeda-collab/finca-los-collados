@@ -740,6 +740,56 @@
       }
     ]
   },
+  "/images/calerilla-puesto-escopeta.jpg": {
+    "width": 768,
+    "height": 1024,
+    "fallback": "/images/opt/calerilla-puesto-escopeta/768.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/calerilla-puesto-escopeta/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/calerilla-puesto-escopeta/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/calerilla-puesto-escopeta/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/calerilla-puesto-escopeta/768.webp"
+      }
+    ]
+  },
+  "/images/calerilla-percha.jpg": {
+    "width": 780,
+    "height": 1040,
+    "fallback": "/images/opt/calerilla-percha/780.jpg",
+    "avif": [
+      {
+        "w": 480,
+        "src": "/images/opt/calerilla-percha/480.avif"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/calerilla-percha/768.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 480,
+        "src": "/images/opt/calerilla-percha/480.webp"
+      },
+      {
+        "w": 768,
+        "src": "/images/opt/calerilla-percha/768.webp"
+      }
+    ]
+  },
   "/images/calerilla-comida-grupo.jpg": {
     "width": 1200,
     "height": 1600,
