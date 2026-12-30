@@ -48,7 +48,9 @@ function withBasis(photos: GalleryPhoto[]) {
         <div class="hunting-gallery__group">
           <h3 class="hunting-gallery__heading">{group.title}</h3>
           <div class="hunting-gallery__row">
-            {withBasis(group.photos).map((photo) => (
+            {withBasis(group.photos).map((photo, index, all) => (
+              <>
+                {all.length > 4 && index === 3 && <span class="hunting-gallery__break" />}
               <figure
                 class="hunting-gallery__item"
                 style={`--ratio: ${photo.ratio}; --basis: ${photo.basis}; --pos: ${photo.position ?? 'center'}`}
@@ -60,6 +62,7 @@ function withBasis(photos: GalleryPhoto[]) {
                 />
                 <figcaption>{photo.caption}</figcaption>
               </figure>
+              </>
             ))}
           </div>
         </div>
@@ -124,6 +127,10 @@ function withBasis(photos: GalleryPhoto[]) {
     color: var(--color-muted);
   }
 
+  .hunting-gallery__break {
+    display: none;
+  }
+
   .hunting-gallery__cta {
     margin: 2.5rem 0 0;
   }
@@ -134,8 +141,14 @@ function withBasis(photos: GalleryPhoto[]) {
     }
 
     .hunting-gallery__row {
-      flex-wrap: nowrap;
       gap: 1rem;
+    }
+
+    /* Groups of more than four go in two rows: three photos and the rest. */
+    .hunting-gallery__break {
+      display: block;
+      flex: 0 0 100%;
+      margin-top: -1rem;
     }
 
     /* Growing in proportion to the ratio keeps every photo in the row at the same height. */

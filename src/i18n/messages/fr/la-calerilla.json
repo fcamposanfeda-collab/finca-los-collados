@@ -107,6 +107,11 @@
             "id": "temporada",
             "caption": "Le tableau, en fin de journée",
             "alt": "Groupe de chasseurs derrière le tableau de perdrix, entre deux drapeaux espagnols"
+          },
+          {
+            "id": "grupo",
+            "caption": "Le groupe devant la maison de La Calerilla",
+            "alt": "Groupe de chasseurs derrière le tableau de perdrix, la maison rouge de La Calerilla en arrière-plan"
           }
         ]
       },
