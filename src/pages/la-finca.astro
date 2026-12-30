@@ -16,7 +16,7 @@ const page = copy['la-finca'] as {
   cta: { title: string; text: string };
   calerilla: { title: string; paragraphs: string[]; button: string };
   highlightsTitle: string;
-  alts: { culturas: string; calerilla: string; closing: string };
+  alts: { culturas: string; closing: string };
 };
 const galleryAlts = (copy.images as { gallery: Record<string, string> }).gallery;
 const galleryKeys = ['jardines', 'porche', 'salon', 'entrada', 'paisaje', 'edificaciones', 'olivar'] as const;
@@ -24,6 +24,26 @@ const slides = images.laFinca.gallery.map((src, index) => ({
   src,
   alt: galleryAlts[galleryKeys[index]] ?? '',
 }));
+/** Las mismas fotos, textos y orden que la galería de /la-calerilla. */
+const huntingGallery = (
+  copy['la-calerilla'] as {
+    gallery: { groups: { photos: { id: keyof typeof images.laCalerilla.gallery; alt: string }[] }[] };
+  }
+).gallery;
+/** Encuadre en formato cuadrado, para no cortar la casa, el perro ni el sello de los platos. */
+const huntingPositions: Partial<Record<keyof typeof images.laCalerilla.gallery, string>> = {
+  atardecer: '90% center',
+  cobro: 'center 10%',
+  plato: 'center top',
+  quesos: 'center top',
+};
+const huntingSlides = huntingGallery.groups.flatMap((group) =>
+  group.photos.map(({ id, alt }) => ({
+    src: images.laCalerilla.gallery[id].src,
+    alt,
+    objectPosition: huntingPositions[id],
+  })),
+);
 ---
 
 <ContentPage
@@ -70,7 +90,9 @@ const slides = images.laFinca.gallery.map((src, index) => ({
         {page.calerilla.paragraphs.map((p) => <p>{p}</p>)}
         <a href={href('la-calerilla')} class="btn">{page.calerilla.button}</a>
       </div>
-      <TextImageMedia src={images.laCalerilla.campo} alt={page.alts.calerilla} />
+      <div class="text-image__media">
+        <ImageCarousel slides={huntingSlides} id="la-finca-calerilla" aspect="square" />
+      </div>
     </div>
   </section>
 

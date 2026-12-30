@@ -12,7 +12,7 @@ export type CarouselSlide = {
 
 interface Props {
   slides: CarouselSlide[];
-  aspect?: 'landscape' | 'wide';
+  aspect?: 'landscape' | 'wide' | 'square';
   id?: string;
   autoplayInterval?: number;
   variant?: 'default' | 'gallery';
@@ -256,6 +256,10 @@ const { t } = useI18n(Astro);
     min-height: 16rem;
   }
 
+  .image-carousel--square .image-carousel__viewport {
+    aspect-ratio: 1;
+  }
+
   .image-carousel--wide .image-carousel__viewport {
     aspect-ratio: 16 / 9;
     min-height: 14rem;
@@ -339,6 +343,12 @@ const { t } = useI18n(Astro);
     padding: 0.375rem 0.625rem;
     border-radius: 999px;
     background: rgb(0 0 0 / 0.35);
+  }
+
+  @media (max-width: 480px) {
+    .image-carousel__dots {
+      gap: 0.125rem;
+    }
   }
 
   .image-carousel__dot {
