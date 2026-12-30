@@ -107,6 +107,11 @@
             "id": "temporada",
             "caption": "El tapiz, al final de la jornada",
             "alt": "Grupo de cazadores tras el tapiz de perdices, entre dos banderas de España"
+          },
+          {
+            "id": "grupo",
+            "caption": "El grupo, ante la casa de La Calerilla",
+            "alt": "Grupo de cazadores tras el tapiz de perdices, con la casa roja de La Calerilla detrás"
           }
         ]
       },
